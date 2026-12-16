@@ -51,6 +51,10 @@ Em Osasco, espera-se folha vigente e AC expirada, mas assinatura X.509 conferent
 
 Os hashes esperados estão em [casos.json](casos.json), transcritos das páginas originais 03–05 do [relatório R1](https://github.com/adilmarchagas-lab/auditoria-eleicoes-2026/blob/9a13eca206e998ec44c26b3f877fd263af54261f/consulta-r1/V7_RELATORIO_EDICAO_PUBLICA_CANDIDATA_R1.pdf). O programa procura os certificados pelo emissor e compara os hashes depois, em vez de simplesmente localizar o hash esperado.
 
+## Registro de execução real
+
+Em 16/12/2026, os dois pilotos foram reexecutados internamente com os VSCs preservados e a AC histórica: 28/28 controles aprovados. Consulte os [JSONs e o registro de execução](resultados/README.md). A nova obtenção direta no TSE e a reprodução por terceiros continuam pendentes.
+
 ## Limites e próximos passos
 
 O piloto NÃO verifica assinaturas de conteúdo do VSC, votos, raiz antiga, revogação histórica, SW/CEPESC ou os 120 conteúdos auxiliares ausentes. Não é uma homologação nacional e não reexecuta 199.942 casos. O programa não prova autenticidade da fonte declarada. Os dados de entrada devem ser obtidos e preservados pelo próprio executor. Uma execução sintética demonstra funcionamento do código, não confirma evidências eleitorais.
