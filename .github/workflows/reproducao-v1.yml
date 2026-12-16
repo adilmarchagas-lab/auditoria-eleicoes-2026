@@ -1,0 +1,29 @@
+name: Testes do módulo de reprodução V1
+on:
+  push:
+    paths:
+      - 'reproducao-v1/**'
+      - '.github/workflows/reproducao-v1.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Conferir manifesto original e estrutura R1
+        working-directory: consulta-r1
+        run: |
+          sha256sum --strict -c SHA256SUMS.txt
+          sha512sum --strict -c SHA512SUMS.txt
+          python3 VERIFICAR_BASE_V7.py V7_CANDIDATOS_DADOS.zip
+      - name: Instalar dependência do piloto
+        working-directory: reproducao-v1
+        run: python3 -m pip install -r requirements.txt
+      - name: Testes sintéticos (não reexecutam dados eleitorais)
+        working-directory: reproducao-v1
+        run: |
+          python3 -m unittest -v test_piloto.py
+          python3 -m json.tool casos.json > /dev/null
+          python3 -m json.tool REPRODUCAO_V7.ipynb > /dev/null

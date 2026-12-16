@@ -1,0 +1,104 @@
+{
+  "schema": "V7_REPRODUCAO_PILOTO_V1",
+  "fonte": "Relatório R1, páginas originais 03–05, edição de 15/12/2026",
+  "relatorio": "https://github.com/adilmarchagas-lab/auditoria-eleicoes-2026/blob/9a13eca206e998ec44c26b3f877fd263af54261f/consulta-r1/V7_RELATORIO_EDICAO_PUBLICA_CANDIDATA_R1.pdf",
+  "ac": {
+    "der_sha256": "dc20a4c3b8aef01794b80efe8e143e1fbf719707e00bb0d4ba8865191dc2731d",
+    "not_before": "2011-07-22T21:59:57+00:00",
+    "not_after": "2026-07-18T21:59:57+00:00",
+    "serial": 3
+  },
+  "casos": [
+    {
+      "id": "osasco",
+      "uf": "SP",
+      "turno": 1,
+      "municipio": "Osasco",
+      "codigo": "67890",
+      "zona": 277,
+      "secao": 1,
+      "vsc_sha256": "c48aeccb780db6d6c2bcfb8dd2c64df9e6b4c0148ecfa82c4b3a7c74c8aab340",
+      "der_sha256": "651d667e8c57aa2d7b9e622de28ae47690808d9072da531d65d379db76390e8d",
+      "offset": 61657,
+      "serial": 3344500,
+      "not_before": "2016-08-24T08:06:24+00:00",
+      "not_after": "2030-05-03T08:06:24+00:00",
+      "posterior": false
+    },
+    {
+      "id": "pariconha",
+      "uf": "AL",
+      "turno": 1,
+      "municipio": "Pariconha",
+      "codigo": "27022",
+      "zona": 39,
+      "secao": 128,
+      "vsc_sha256": "c6a6cfe208071cf3271d3ab475b0913fc032747f7a35f23f3236159f806f9e9f",
+      "der_sha256": "db755f88b15a5d09b8bc842d4eafc9ae1d12d2fb4b7d26fb209ad6939a31b090",
+      "offset": 61657,
+      "serial": 3453122,
+      "not_before": "2026-09-09T17:29:06+00:00",
+      "not_after": "2037-12-31T23:00:00+00:00",
+      "posterior": true
+    }
+  ],
+  "casos_iniciais": [
+    [
+      "BA",
+      2,
+      "Ibotirama",
+      173,
+      235,
+      "2013-07-31"
+    ],
+    [
+      "ES",
+      1,
+      "Serra",
+      53,
+      211,
+      "2013-07-30"
+    ],
+    [
+      "ES",
+      2,
+      "Santa Maria de Jetibá",
+      9,
+      85,
+      "2016-06-14"
+    ],
+    [
+      "MA",
+      2,
+      "São José de Ribamar",
+      47,
+      609,
+      "2013-08-16"
+    ],
+    [
+      "PB",
+      2,
+      "Santa Rita",
+      2,
+      254,
+      "2016-07-29"
+    ],
+    [
+      "RS",
+      1,
+      "Sarandi",
+      83,
+      44,
+      "2013-07-30"
+    ],
+    [
+      "SP",
+      1,
+      "Franca",
+      291,
+      346,
+      "2016-08-31"
+    ]
+  ],
+  "nota": "Casos iniciais: catálogo histórico V6.2, não reexecutados por este piloto. Os hashes são referências declaradas na auditoria, não uma autenticação da origem."
+}

@@ -24,6 +24,14 @@ Os identificadores legados não equivalem a certificados DER distintos. Os regis
 - [Carta aberta do OIE — versão integral revisada e consulta pública](https://adilmarchagas-lab.github.io/auditoria-eleicoes-2026/carta-aberta/) · 16/12/2026.
 - [Texto integral no repositório](carta-aberta/CARTA_ABERTA_OIE_2026.txt).
 
+## Reprodução técnica independente — V1
+
+- [Ambiente público de reprodução](https://adilmarchagas-lab.github.io/auditoria-eleicoes-2026/reproducao-v1/)
+- [Manual, código e casos piloto](reproducao-v1/README.md)
+- [Abrir notebook Colab](https://colab.research.google.com/github/adilmarchagas-lab/auditoria-eleicoes-2026/blob/main/reproducao-v1/REPRODUCAO_V7.ipynb)
+
+Piloto com dois casos e arquivos originais fornecidos pelo executor; não é reprodução nacional nem homologação integral.
+
 ## Acervo e reprodução
 
 - [Arquivos publicados no GitHub](https://github.com/adilmarchagas-lab/auditoria-eleicoes-2026/tree/main/consulta-r1)
