@@ -7,7 +7,7 @@
 **199.942/199.942 registros do recorte R1 reproduzidos após reconciliação.** Execução original: 199.840 sem divergência, 102 divergências exclusivas de representação DER; 102/102 reconciliadas, zero persistentes e inconclusos. Controles históricos: 3.199.086/3.199.188. 599.884 hashes inscritos e 599.884 assinaturas de conteúdo conferentes. 48 grupos processados, 2.020 checkpoints. Não constitui homologação integral, nem verificação de todos os votos.
 
 - [Relatório de fechamento e dados](fechamento/README.md)
-- [Pacote de evidências ZIP](https://drive.google.com/file/d/1QfFy70mwxHjH-zmBUuf-G-OKRaMdDXJE/view) — SHA-256 `64e12806c4ab753f32b1948282fd7918f4679a1b3e4d7123e5d273096922825e`
+- [Pacote de evidências ZIP](https://raw.githubusercontent.com/adilmarchagas-lab/auditoria-eleicoes-2026/c01e1b27d235e8dba98eecb67540de9d68342c75/reproducao-v1/fechamento/RECONCILIACAO_102.zip) — SHA-256 `64e12806c4ab753f32b1948282fd7918f4679a1b3e4d7123e5d273096922825e`
 - [Portal atualizado](https://adilmarchagas-lab.github.io/auditoria-eleicoes-2026/reproducao-v1/)
 
 ## O que este ambiente faz

@@ -62,7 +62,7 @@ A reconciliação exige igualdade das medidas de VSC e conteúdos primários, id
 - Motor congelado: commit `42ca1137433786befc736157ee078d0c08396435`; SHA-256 composto `c842eb2e978791460042546564c6438836486112c3ce559cfe87acb89880177a`.
 - Base R1: commit `9a13eca206e998ec44c26b3f877fd263af54261f`; SHA-256 ZIP `f6c47be4772e79ddd9fa4adcc772c20878370e4a0462cfa001ead69705a8198b`.
 - Referência AC DER: SHA-256 `dc20a4c3b8aef01794b80efe8e143e1fbf719707e00bb0d4ba8865191dc2731d`. Cópia histórica de espelho, sem autenticação da cadeia superior.
-- [Pacote original de reconciliação](https://drive.google.com/file/d/1QfFy70mwxHjH-zmBUuf-G-OKRaMdDXJE/view): 6.798.610 bytes, 414 membros, 413 arquivos manifestados, 102 JSONs individuais e 306 evidências (VSC, campo integral e DER). SHA-256 `64e12806c4ab753f32b1948282fd7918f4679a1b3e4d7123e5d273096922825e`.
+- [Pacote original de reconciliação](https://raw.githubusercontent.com/adilmarchagas-lab/auditoria-eleicoes-2026/c01e1b27d235e8dba98eecb67540de9d68342c75/reproducao-v1/fechamento/RECONCILIACAO_102.zip): 6.798.610 bytes, 414 membros, 413 arquivos manifestados, 102 JSONs individuais e 306 evidências (VSC, campo integral e DER). SHA-256 `64e12806c4ab753f32b1948282fd7918f4679a1b3e4d7123e5d273096922825e`.
 - SHA-512 do ZIP: `e68d381f49755972394eea72b087b3b990b72abd2711318d18c56c63843c4bac8b44e6084ca7ed60e84b5a9244787e4d1cf18831999e032f2b49ea0eec884834`.
 
 A conferência complementar local verificou o CRC do pacote, todos os 413 hashes, os vínculos dos 102 JSONs com o catálogo e manifesto de checkpoints, igualdade das medidas entre execução original e reexecução, hashes dos VSCs, DER e campos completos, pares entre turnos e os 102 elos X.509 contra a referência histórica. Os 2.020 checkpoints foram reconferidos pelo Colab; não estão incluídos integralmente no pacote público, que preserva o manifesto de seus hashes. A conferência local não foi uma terceira releitura dos arquivos BU/RDV/LOG primários nem uma verificação independente por terceiros.
@@ -77,8 +77,12 @@ Continuam fora do fechamento a autenticação da raiz antiga e da cadeia superio
 
 ## 6. Reprodução e consulta
 
-1. Baixe o [ZIP](https://drive.google.com/file/d/1QfFy70mwxHjH-zmBUuf-G-OKRaMdDXJE/view) e execute `python verificar_fechamento.py /caminho/RECONCILIACAO_102.zip` nesta pasta. Com `--ac ../sete-casos/referencias/acurna.pem` e a dependência cryptography instalada, o verificador também testa os elos X.509 dos 102 DER.
+1. Baixe o [ZIP](https://raw.githubusercontent.com/adilmarchagas-lab/auditoria-eleicoes-2026/c01e1b27d235e8dba98eecb67540de9d68342c75/reproducao-v1/fechamento/RECONCILIACAO_102.zip) e execute `python verificar_fechamento.py /caminho/RECONCILIACAO_102.zip` nesta pasta. Com `--ac ../sete-casos/referencias/acurna.pem` e a dependência cryptography instalada, o verificador também testa os elos X.509 dos 102 DER.
 2. Para reproduzir diretamente a partir das fontes: [Colab nacional](https://colab.research.google.com/github/adilmarchagas-lab/auditoria-eleicoes-2026/blob/main/reproducao-v1/nacional/NACIONAL_AUTOMATICO.ipynb), [Colab de reconciliação](https://colab.research.google.com/github/adilmarchagas-lab/auditoria-eleicoes-2026/blob/main/reproducao-v1/nacional/RECONCILIACAO_102_RETOMADA.ipynb). As fontes e versões são fixadas pelo motor original; preservar as saídas e os erros.
 3. Consulte [manual e código](../README.md) e registre divergências nas Issues, sem publicar dados pessoais.
 
 Este complemento não substitui nem modifica a edição R1, seus nove arquivos ou o motor congelado. A divulgação do pacote de evidências inclui arquivos VSC públicos de origem, não logs brutos ou títulos de eleitores. Nenhuma licença adicional foi atribuída automaticamente.
+
+## Disponibilidade autônoma no GitHub
+
+O ZIP original está versionado no [commit de publicação](https://github.com/adilmarchagas-lab/auditoria-eleicoes-2026/blob/c01e1b27d235e8dba98eecb67540de9d68342c75/reproducao-v1/fechamento/RECONCILIACAO_102.zip). O download não depende de conta ou acesso ao Google Drive. Os 16 fragmentos de transferência foram reagrupados pelo GitHub Actions, com SHA-256, SHA-512, CRC e 413 hashes internos conferidos. [Registro da montagem](https://github.com/adilmarchagas-lab/auditoria-eleicoes-2026/actions/runs/49895151789). O Drive é somente um espelho; a reprodução nacional em Colab continua usando armazenamento de checkpoints conforme as instruções do notebook.

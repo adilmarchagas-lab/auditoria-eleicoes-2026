@@ -1,0 +1,18 @@
+name: Integridade do fechamento V7
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install cryptography==46.0.3
+      - name: Conferir ZIP original, manifesto e elos X.509
+        working-directory: reproducao-v1/fechamento
+        run: |
+          echo 'e68d381f49755972394eea72b087b3b990b72abd2711318d18c56c63843c4bac8b44e6084ca7ed60e84b5a9244787e4d1cf18831999e032f2b49ea0eec884834  RECONCILIACAO_102.zip' | sha512sum -c -
+          python verificar_fechamento.py RECONCILIACAO_102.zip --ac ../sete-casos/referencias/acurna.pem
