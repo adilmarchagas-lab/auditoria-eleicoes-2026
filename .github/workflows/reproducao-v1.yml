@@ -48,3 +48,15 @@ jobs:
         run: |
           python3 -m unittest discover -s nacional -p 'test_nacional.py' -v
           python3 -m json.tool nacional/REPRODUCAO_NACIONAL.ipynb > /dev/null
+
+      - name: Sintaxe do notebook nacional automático
+        working-directory: reproducao-v1
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          nb=json.loads(Path('nacional/NACIONAL_AUTOMATICO.ipynb').read_text())
+          for i,c in enumerate(nb['cells']):
+              if c['cell_type']=='code': compile(''.join(c['source']),f'celula_{i}','exec')
+          print('Sintaxe das células OK')
+          PY
