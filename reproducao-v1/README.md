@@ -72,3 +72,7 @@ A resposta do TSE de 27/11/2026 está transcrita no relatório R1, seção insti
 Abra uma [Issue](https://github.com/adilmarchagas-lab/auditoria-eleicoes-2026/issues) informando commit, versão Python/cryptography, fonte e data de obtenção, hashes de entrada, resultado e descrição de divergências. Não envie logs brutos, dados de eleitores ou documentos privados. Use o [modelo de registro](MODELO_REPRODUCAO.md). Nenhuma licença aberta adicional foi atribuída automaticamente.
 
 Testes sintéticos: `python -m unittest -v test_piloto.py`, dentro desta pasta.
+
+## Etapa 3 — 98 prioridades
+
+[Colab e método](98-prioridades/README.md). 3430 controles previstos. Nova execução real pendente.
