@@ -57,7 +57,7 @@ Em 16/12/2026, os dois pilotos foram reexecutados internamente com os VSCs prese
 
 ## Etapa 2 — sete casos iniciais
 
-[Colab, catálogo e código de reprodução](sete-casos/README.md). Referências históricas reconciliadas; execução real pendente. O módulo usa Range estrito e verifica 15 controles por caso.
+[Colab, catálogo e código de reprodução](sete-casos/README.md). V1.1 reportada: 101/105 controles; diagnóstico complementar reconciliou 4/4 diferenças de representação, totalizando 105/105 no escopo. V1.2 incorpora os controles de representação; reexecução integral pendente. O módulo usa Range estrito e verifica 15 controles por caso.
 
 ## Limites e próximos passos
 

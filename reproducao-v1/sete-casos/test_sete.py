@@ -32,6 +32,29 @@ class SeteTests(unittest.TestCase):
         cat=json.loads((root/"casos.json").read_text())
         self.assertEqual(sha256(der(ac)),cat["ac_der_sha256"])
         self.assertEqual(sha256(b),"5ccf7c696458bd643d773e9b5b0385ad209bac2b5b5ee657a5f00c5a1e15e271")
+    def test_representacao(self):
+        from reproduzir_sete import conferir_representacao
+        from verificar_piloto import sha256,der
+        p=PilotTests("test_link");p.setUp()
+        raw=der(p.leaf)
+        def enc(tag,b):
+            n=len(b)
+            k=n.to_bytes(max(1,(n.bit_length()+7)//8),"big")
+            return bytes([tag])+ (bytes([n]) if n<128 else bytes([128+len(k)])+k)+b
+        def vsc(extra):
+            return enc(0x30,enc(0x30,b"")+enc(0x30,enc(0x81,raw+extra))+enc(0x30,b""))
+        for suffix in (b"",b"\x00"):
+            blob=raw+suffix
+            ref={"sha256_campo_original":sha256(blob),"sha256_der_delimitado":sha256(raw),
+                 "bytes_adicionais_hex":suffix.hex(),"bytes_campo_original":len(blob),"bytes_der":len(raw)}
+            data=vsc(suffix)
+            _,ok=conferir_representacao(data,data.index(raw),raw,ref,sha256(blob))
+            self.assertTrue(ok)
+            bad=vsc(b"\x01")
+            _,ok=conferir_representacao(bad,bad.index(raw),raw,ref,sha256(blob))
+            self.assertFalse(ok)
+            with self.assertRaises(ValueError):
+                conferir_representacao(data,data.index(raw)+1,raw,ref,sha256(blob))
     def test_catalog(self):
         c=json.loads(Path(__file__).with_name("casos.json").read_text())
         self.assertEqual(len(c["casos"]),7)

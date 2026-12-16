@@ -1,0 +1,56 @@
+{
+  "schema": "V7_SETE_CASOS_RECONCILIACAO_DER_V1",
+  "origem": "Saída Colab V1.1 e diagnóstico complementar fornecidos pelo executor em 16/12/2026; transcrição, não arquivos JSON originais",
+  "commit_v11": "a163df6b49bdd2083a7ea422a3dc8a431d4bb947",
+  "execucao_utc": "2026-12-16T05:03:47.120619+00:00",
+  "diagnostico_arquivo": "DIAGNOSTICO_DER_20261216T050708492825.json",
+  "controles_v11": 101,
+  "controles_previstos": 105,
+  "reconciliados_diagnostico": 4,
+  "casos": {
+    "BA_T2_Z173_S235": {
+      "sha256_campo_original": "47e7b7e3a37ac894480b74c2dd12ea1c54a60e699a29f52d4002cb24a82b5447",
+      "sha256_der_delimitado": "2529052cee6d402f53de09863fde8ec22300329cdc2b9eef0210f02b0f7ef834",
+      "bytes_adicionais_hex": "00",
+      "bytes_campo_original": 946,
+      "bytes_der": 945
+    },
+    "ES_T1_Z53_S211": {
+      "sha256_campo_original": "2f2ac6dfe21b7fa743afb0e2559b79ec9d113114f63e8ef0a07803d2edca8942",
+      "sha256_der_delimitado": "2f2ac6dfe21b7fa743afb0e2559b79ec9d113114f63e8ef0a07803d2edca8942",
+      "bytes_adicionais_hex": ""
+    },
+    "ES_T2_Z9_S85": {
+      "sha256_campo_original": "2a339b6fb8c841940c1f10d21cca363c19d7445b54022c1ee8522189ae41cd4b",
+      "sha256_der_delimitado": "2a339b6fb8c841940c1f10d21cca363c19d7445b54022c1ee8522189ae41cd4b",
+      "bytes_adicionais_hex": ""
+    },
+    "MA_T2_Z47_S609": {
+      "sha256_campo_original": "4e691c805cf106186858c0874b814f4e4f699dfbe0882c8ae9ce51e159da16e9",
+      "sha256_der_delimitado": "544284b290aae5d32b7603527ce06782483a6a8b351fcc587b2f17ae5db33875",
+      "bytes_adicionais_hex": "00",
+      "bytes_campo_original": 946,
+      "bytes_der": 945
+    },
+    "PB_T2_Z2_S254": {
+      "sha256_campo_original": "04f3f12935c9351c2f0af2e51d612270c188a5269ac221f11f149c2049d048b8",
+      "sha256_der_delimitado": "04f3f12935c9351c2f0af2e51d612270c188a5269ac221f11f149c2049d048b8",
+      "bytes_adicionais_hex": ""
+    },
+    "RS_T1_Z83_S44": {
+      "sha256_campo_original": "e859453ec09c7ccdf799c75b0a9d37dd04ba707d294f738e1c49045573e5deea",
+      "sha256_der_delimitado": "f9423a8509528dee7b31a0bf99659caf0009f088e97da378bac61f786ae4356d",
+      "bytes_adicionais_hex": "00",
+      "bytes_campo_original": 946,
+      "bytes_der": 945
+    },
+    "SP_T1_Z291_S346": {
+      "sha256_campo_original": "2bd69bb482626bee30cab5794908b7723d15a358e962e71fe08b3427c4390c03",
+      "sha256_der_delimitado": "c128796c1f716539b5bb23a06b93a66f471e8cd37581a8e701ccf7b130b988df",
+      "bytes_adicionais_hex": "00",
+      "bytes_campo_original": 946,
+      "bytes_der": 945
+    }
+  },
+  "homologacao_integral": false
+}

@@ -20,3 +20,9 @@ O resultado é um JSON por caso, RESUMO.json e SHA256SUMS.txt. Falhas e divergê
 ## Correção V1.1
 
 A primeira execução Colab (16/12/2026) retornou 0/7, AC vazia e 7 casos não concluídos. A causa específica não consta no resumo recebido. A V1.1 remove a dependência do download remoto da AC, preserva a pinagem e exibe erros individuais. Nenhuma verificação eleitoral foi aprovada por aquela execução.
+
+## Reconciliação DER — V1.2 (16/12/2026)
+
+A execução V1.1 reportada pelo executor obteve 3/7 e 101/105, sem erros de acesso. Quatro diferenças de SHA-256 foram investigadas em nova leitura dos mesmos VSCs. Em Ibotirama, São José de Ribamar, Sarandi e Franca, o campo HW certificadoDigital continha 946 bytes, dos quais 945 pertencem ao objeto DER e um byte final 00. Os hashes de ambos os intervalos foram reproduzidos. Não se atribui uma finalidade ao byte adicional. Os sete VSCs e elos X.509 conferiram segundo as saídas recebidas. Resultado reconciliado: 7/7 e 105/105 considerando o diagnóstico complementar, não uma execução V1.2 ainda. O JSON [reconciliacao_der.json](reconciliacao_der.json) é a transcrição estruturada das referências e do diagnóstico recebido, não os arquivos originais de saída do Colab.
+
+A V1.2 mantém casos.json intacto e compara separadamente os dois hashes, o sufixo exato e os comprimentos observados, como subcontroles do controle composto de representação. Nenhum byte divergente é aceito por normalização genérica. A execução integral V1.2 e a incorporação dos ZIPs originais de resultado permanecem pendentes. A validação da cadeia superior, revogação, software, conteúdo dos VSCs e votos não integra este escopo.
