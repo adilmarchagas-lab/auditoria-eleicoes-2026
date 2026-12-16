@@ -1,0 +1,145 @@
+{
+  "schema": "V7_SETE_CASOS_V12_RESULTADO_REPORTADO",
+  "creditos": "Desenvolvimento Adilmar Chagas",
+  "proveniencia": "Transcrição da saída de execução Colab fornecida pelo executor; ZIP original ainda não recebido nem verificado.",
+  "commit_executado": "fccd8cffeec10c16db6982e90b296ef0ee071b43",
+  "versao_verificador": "1.2",
+  "data_utc": "2026-12-16T05:11:06.585433+00:00",
+  "python": "3.13.18",
+  "cryptography": "46.0.3",
+  "ac": {
+    "modo": "REFERENCIA_PUBLICA_PRESERVADA",
+    "url": "https://raw.githubusercontent.com/alissonlinneker/DataUrnas-BR/main/data/certificados/ac/acurna.pem",
+    "blob_git_publico": "b302a4c3fd9a03ff4712724b11d2371984e51ac3",
+    "sha256_arquivo": "5ccf7c696458bd643d773e9b5b0385ad209bac2b5b5ee657a5f00c5a1e15e271",
+    "sha256_der": "dc20a4c3b8aef01794b80efe8e143e1fbf719707e00bb0d4ba8865191dc2731d",
+    "origem_autenticada_pelo_tse": false,
+    "cadeia_superior_autenticada": false
+  },
+  "esperados": 7,
+  "reproduzidos": 7,
+  "divergencias": 0,
+  "nao_concluidos": 0,
+  "controles_aprovados": 105,
+  "controles_previstos": 105,
+  "subcontroles_representacao_positivos_reportados": 28,
+  "representacoes": [
+    {
+      "id": "BA_T2_Z173_S235",
+      "sha256_campo_original": "47e7b7e3a37ac894480b74c2dd12ea1c54a60e699a29f52d4002cb24a82b5447",
+      "sha256_der_delimitado": "2529052cee6d402f53de09863fde8ec22300329cdc2b9eef0210f02b0f7ef834",
+      "bytes_adicionais_hex": "00",
+      "bytes_campo_original": 946,
+      "bytes_der": 945,
+      "bytes_adicionais": 1,
+      "subcontroles": {
+        "hash_campo_historico": true,
+        "hash_der_delimitado": true,
+        "sufixo_exato": true,
+        "comprimentos": true
+      }
+    },
+    {
+      "id": "ES_T1_Z53_S211",
+      "sha256_campo_original": "2f2ac6dfe21b7fa743afb0e2559b79ec9d113114f63e8ef0a07803d2edca8942",
+      "sha256_der_delimitado": "2f2ac6dfe21b7fa743afb0e2559b79ec9d113114f63e8ef0a07803d2edca8942",
+      "bytes_adicionais_hex": "",
+      "bytes_campo_original": 946,
+      "bytes_der": 946,
+      "bytes_adicionais": 0,
+      "subcontroles": {
+        "hash_campo_historico": true,
+        "hash_der_delimitado": true,
+        "sufixo_exato": true,
+        "comprimentos": true
+      }
+    },
+    {
+      "id": "ES_T2_Z9_S85",
+      "sha256_campo_original": "2a339b6fb8c841940c1f10d21cca363c19d7445b54022c1ee8522189ae41cd4b",
+      "sha256_der_delimitado": "2a339b6fb8c841940c1f10d21cca363c19d7445b54022c1ee8522189ae41cd4b",
+      "bytes_adicionais_hex": "",
+      "bytes_campo_original": 946,
+      "bytes_der": 946,
+      "bytes_adicionais": 0,
+      "subcontroles": {
+        "hash_campo_historico": true,
+        "hash_der_delimitado": true,
+        "sufixo_exato": true,
+        "comprimentos": true
+      }
+    },
+    {
+      "id": "MA_T2_Z47_S609",
+      "sha256_campo_original": "4e691c805cf106186858c0874b814f4e4f699dfbe0882c8ae9ce51e159da16e9",
+      "sha256_der_delimitado": "544284b290aae5d32b7603527ce06782483a6a8b351fcc587b2f17ae5db33875",
+      "bytes_adicionais_hex": "00",
+      "bytes_campo_original": 946,
+      "bytes_der": 945,
+      "bytes_adicionais": 1,
+      "subcontroles": {
+        "hash_campo_historico": true,
+        "hash_der_delimitado": true,
+        "sufixo_exato": true,
+        "comprimentos": true
+      }
+    },
+    {
+      "id": "PB_T2_Z2_S254",
+      "sha256_campo_original": "04f3f12935c9351c2f0af2e51d612270c188a5269ac221f11f149c2049d048b8",
+      "sha256_der_delimitado": "04f3f12935c9351c2f0af2e51d612270c188a5269ac221f11f149c2049d048b8",
+      "bytes_adicionais_hex": "",
+      "bytes_campo_original": 946,
+      "bytes_der": 946,
+      "bytes_adicionais": 0,
+      "subcontroles": {
+        "hash_campo_historico": true,
+        "hash_der_delimitado": true,
+        "sufixo_exato": true,
+        "comprimentos": true
+      }
+    },
+    {
+      "id": "RS_T1_Z83_S44",
+      "sha256_campo_original": "e859453ec09c7ccdf799c75b0a9d37dd04ba707d294f738e1c49045573e5deea",
+      "sha256_der_delimitado": "f9423a8509528dee7b31a0bf99659caf0009f088e97da378bac61f786ae4356d",
+      "bytes_adicionais_hex": "00",
+      "bytes_campo_original": 946,
+      "bytes_der": 945,
+      "bytes_adicionais": 1,
+      "subcontroles": {
+        "hash_campo_historico": true,
+        "hash_der_delimitado": true,
+        "sufixo_exato": true,
+        "comprimentos": true
+      }
+    },
+    {
+      "id": "SP_T1_Z291_S346",
+      "sha256_campo_original": "2bd69bb482626bee30cab5794908b7723d15a358e962e71fe08b3427c4390c03",
+      "sha256_der_delimitado": "c128796c1f716539b5bb23a06b93a66f471e8cd37581a8e701ccf7b130b988df",
+      "bytes_adicionais_hex": "00",
+      "bytes_campo_original": 946,
+      "bytes_der": 945,
+      "bytes_adicionais": 1,
+      "subcontroles": {
+        "hash_campo_historico": true,
+        "hash_der_delimitado": true,
+        "sufixo_exato": true,
+        "comprimentos": true
+      }
+    }
+  ],
+  "zip_original": "SETE_20261216T051011799659.zip",
+  "zip_recebido": false,
+  "homologacao_integral": false,
+  "limites": [
+    "cadeia superior",
+    "revogação histórica",
+    "SW/CEPESC",
+    "assinaturas de conteúdo VSC",
+    "validade dos votos",
+    "SHA integral dos ZIPs"
+  ],
+  "observacao": "Nos três casos sem sufixo, o subcontrole de comprimentos não tem referência histórica explícita na V1.2; os comprimentos de 946 bytes foram reportados na execução. Os subcontroles não devem ser somados aos 105 como controles independentes."
+}
