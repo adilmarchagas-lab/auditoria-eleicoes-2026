@@ -19,6 +19,11 @@ Auditoria independente dos arquivos eleitorais dos dois turnos. Esta edição do
 
 Os identificadores legados não equivalem a certificados DER distintos. Os registros seção-turno não equivalem a urnas físicas distintas ou votos inválidos. O campo notBefore não prova a data efetiva de emissão. O vencimento não comprova fraude, adulteração ou nulidade de votos. A raiz antiga, revogação histórica e autenticação SW/CEPESC permanecem com ressalvas.
 
+## Carta aberta à sociedade brasileira
+
+- [Carta aberta do OIE — texto para locução e consulta pública](https://adilmarchagas-lab.github.io/auditoria-eleicoes-2026/carta-aberta/) · 16/12/2026.
+- [Texto integral no repositório](carta-aberta/CARTA_ABERTA_OIE_2026.txt).
+
 ## Acervo e reprodução
 
 - [Arquivos publicados no GitHub](https://github.com/adilmarchagas-lab/auditoria-eleicoes-2026/tree/main/consulta-r1)

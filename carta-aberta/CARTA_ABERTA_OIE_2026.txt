@@ -1,0 +1,101 @@
+CARTA ABERTA À SOCIEDADE BRASILEIRA
+
+OIE — Observatório Independente Eleitoral
+
+Brasileiras e brasileiros,
+
+Eu, Jesseel de Mizael, representante e porta-voz do OIE — Observatório Independente Eleitoral, iniciativa da sociedade civil dedicada à transparência e à integridade do processo eleitoral brasileiro, venho a público apresentar os resultados de uma ampla auditoria independente, desenvolvida por um de nossos integrantes, Adilmar Chagas.
+
+O trabalho foi realizado a partir dos próprios arquivos disponibilizados pela Justiça Eleitoral e está consolidado em um relatório técnico de 316 páginas.
+
+Ao longo dessa investigação, foi constatado que uma autoridade certificadora, denominada AC URNA, teve seu certificado digital utilizado mesmo após o vencimento.
+
+Mas o que isso significa?
+
+De maneira simplificada, os certificados digitais fazem parte de uma estrutura de segurança utilizada para verificar a autenticidade e a integridade dos arquivos produzidos pelas urnas eletrônicas.
+
+Assim como outros documentos que possuem prazo de validade, esses certificados também apresentam datas de início e de término de vigência.
+
+O certificado da autoridade certificadora AC URNA venceu em 18 de julho de 2026.
+
+Portanto, 78 dias antes do primeiro turno e 99 dias antes do segundo turno das eleições, considerando a diferença entre as datas.
+
+A dimensão dessa constatação merece atenção.
+
+Dos 998.414 registros eleitorais inventariados, foram identificados:
+
+- 99.985 registros associados à AC URNA vencida no primeiro turno;
+- 99.957 no segundo turno;
+- Totalizando 199.942 ocorrências, distribuídas por 23 unidades da Federação e pelo exterior.
+
+Isso representa aproximadamente 20% de todo o universo inventariado.
+
+Nas seções do recorte original da investigação, foi registrado o comparecimento de mais de 25 milhões de eleitores no primeiro turno e mais de 26 milhões no segundo turno.
+
+Esses números representam a dimensão do universo examinado, e não uma quantidade de votos comprovadamente comprometidos.
+
+Outro ponto merece especial atenção.
+
+A auditoria identificou 98 ocorrências em que os certificados individuais apresentavam uma data de início de validade posterior ao próprio vencimento da autoridade certificadora à qual estavam vinculados.
+
+Essa situação exige esclarecimentos técnicos adicionais, embora a data de início de validade, isoladamente, não comprove quando esses certificados foram efetivamente emitidos.
+
+Diante dessas constatações, foi encaminhado ao Tribunal Superior Eleitoral um pedido formal de esclarecimentos.
+
+Em 27 de novembro de 2026, a área técnica do TSE respondeu que não houve renovação nem substituição do certificado AC URNA.
+
+Informou, ainda, que o certificado foi utilizado após seu vencimento em caráter excepcional, sem que fossem identificados comprometimentos à autenticidade, à integridade ou à validação criptográfica dos arquivos produzidos pelos equipamentos.
+
+Temos, portanto, o reconhecimento do próprio Tribunal Superior Eleitoral de que houve utilização excepcional desse certificado após o vencimento.
+
+Entretanto, existe uma distinção técnica fundamental que precisa ser compreendida.
+
+Uma assinatura digital pode continuar matematicamente correta mesmo depois do vencimento de um certificado.
+
+Isso, por si só, não significa que todos os requisitos de validade da cadeia de certificação tenham sido atendidos.
+
+A RFC 5280, referência técnica internacional sobre certificação digital, considera, entre outros critérios, a verificação da assinatura, o prazo de validade, a situação de revogação e a identificação da autoridade emissora.
+
+É justamente diante dessa distinção que apresentamos os seguintes questionamentos:
+
+Por que o certificado não foi renovado ou substituído antes das eleições?
+
+Qual fundamentação técnica e normativa autorizou sua utilização em caráter excepcional?
+
+Quais avaliações de risco fundamentaram essa decisão?
+
+E por que foram identificados certificados individuais com início declarado de validade posterior ao vencimento da própria autoridade certificadora?
+
+Durante a investigação, foram realizadas diversas tentativas de acesso à documentação técnica indicada pelo TSE.
+
+Parte dos documentos foi recuperada. Entretanto, outros arquivos necessários à conclusão integral da auditoria não puderam ser obtidos, inclusive em razão de erros de acesso e de conexão segura.
+
+Essas dificuldades estão devidamente documentadas no relatório.
+
+É importante esclarecer que as verificações matemáticas aprofundadas das assinaturas examinadas não identificaram divergências.
+
+Até o presente estágio da investigação, não foi comprovada fraude eleitoral, adulteração de votos ou nulidade da votação.
+
+O que permanece pendente é a validação independente e integral da cadeia de certificação, assim como o esclarecimento das condições que fundamentaram a utilização excepcional do certificado vencido.
+
+Não buscamos antecipar conclusões.
+
+Buscamos respostas.
+
+O relatório técnico completo, o resumo executivo, a base de dados e os respectivos mecanismos de conferência de integridade já estão disponíveis publicamente.
+
+Qualquer cidadão, pesquisador ou especialista poderá consultar, examinar e questionar os resultados apresentados.
+
+Nosso compromisso não é com interesses partidários.
+
+É com os fatos, a transparência e a verdade.
+
+A sociedade brasileira tem o direito de conhecer os procedimentos que envolvem seu processo eleitoral.
+
+Tem o direito de questionar.
+
+E, sobretudo, tem o direito de receber respostas claras, fundamentadas e verificáveis.
+
+OIE — Observatório Independente Eleitoral.
+
+16 de dezembro de 2026.
