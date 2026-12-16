@@ -1,0 +1,22 @@
+AUDITORIA ELEIÇÕES 2026 — V7 | CONSULTA R1
+Desenvolvimento Adilmar Chagas | Preparação: 15/12/2026
+
+Cópia preparada para revisão e eventual abertura pública. Não é homologação integral. A classificação como candidata nos documentos históricos foi preservada. Não confundir registros seção-turno com equipamentos físicos ou votos.
+
+CONTEÚDO
+- Resumo executivo V6 e relatório R1 de 316 páginas, com ressalvas e anexos históricos.
+- V7_CANDIDATOS_DADOS.zip: base de 199.942 registros associados à AC URNA expirada, 98 ocorrências temporais, distribuição UF/turno, resumo e manifesto. A base não é o universo completo de 998.414 registros.
+- AC_URNA_RESUMO_UF_TURNO.csv: cópia idêntica do resumo contido no ZIP.
+- VERIFICAR_BASE_V7.py: verificador autônomo, Python 3, biblioteca padrão; não executa os motores históricos nem verifica novamente as assinaturas eleitorais.
+- QA_BASE_RECONFERIDA.json: saída da execução do verificador nesta preparação.
+- SHA256SUMS.txt e SHA512SUMS.txt: hashes dos arquivos desta pasta (excluídos os próprios manifestos).
+
+REPRODUÇÃO
+Baixe os arquivos em uma pasta separada. Execute:
+python VERIFICAR_BASE_V7.py V7_CANDIDATOS_DADOS.zip
+Compare os hashes com uma referência confiável divulgada separadamente. A integridade não prova autenticidade, autoria, veracidade ou data de criação.
+
+LIMITES
+Os 101.756 hashes nacionais distintos usam representação legada. As 98 prioridades não provam a data efetiva de emissão. O vencimento não demonstra fraude, adulteração ou nulidade dos votos. A cadeia superior antiga, a revogação histórica e a autenticação SW/CEPESC permanecem com ressalvas; 120 conteúdos auxiliares não foram recuperados. A resposta do TSE de 27/11/2026 é a registrada no relatório; a situação posterior do recurso não foi reconsultada nesta preparação.
+
+Esta pasta é um recorte inicial, não o pacote integral V5. Os oito motores históricos, dois módulos do TSE, 158 VSCs e 58 DER permanecem no acervo privado, aguardando revisão de conteúdo e autorização de redistribuição. Nenhuma licença aberta foi atribuída automaticamente. O verificador próprio é fornecido para leitura e conferência do pacote; não há declaração de licença aberta. Não há dados de eleitores nos campos exportados pela base examinada. A triagem de privacidade não substitui a aprovação humana do relatório e dos arquivos antes da publicação.

@@ -1,0 +1,28 @@
+{
+  "status": "INTEGRIDADE_E_ESTRUTURA_CONFERIDAS",
+  "arquivos_conferidos": 5,
+  "crc": "OK",
+  "registros": 199942,
+  "chaves_duplicadas": 0,
+  "hashes_legados_distintos": 101756,
+  "tipos": {
+    "VOTA": 199884,
+    "SA": 58
+  },
+  "turnos": {
+    "1": 99985,
+    "2": 99957
+  },
+  "prioridades": 98,
+  "prioridades_distintos": 54,
+  "prioridades_turnos": {
+    "1": 45,
+    "2": 53
+  },
+  "uf_turno": 56,
+  "homologacao_integral": false,
+  "publicado": false,
+  "manifesto_sha256": "5909f0e8835d8551d3710f198d447ba97fffcf2c4b388a96eb64db7c1b0ef2f3",
+  "zip_sha256": "f6c47be4772e79ddd9fa4adcc772c20878370e4a0462cfa001ead69705a8198b",
+  "zip_sha512": "3b6eb797015f57272a61684ef56d655e0063ed21c5612873abea98b7ae0b540f72bf1376111c784cd0adfbdbd8b60a2ea2070202e1006da9e8e27f3e89322227"
+}
