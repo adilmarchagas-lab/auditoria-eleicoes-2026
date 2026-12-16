@@ -34,7 +34,7 @@ class RangeReader(io.RawIOBase):
             return self.cache[i]
         a=i*self.block; b=min(self.size,a+self.block)-1
         if a>b: return b""
-        with self.session.get(self.url,headers={"Range":f"bytes={a}-{b}","If-Match":self.etag,"Accept-Encoding":"identity"},stream=True,timeout=(15,90)) as r:
+        with self.session.get(self.url,headers={"Range":f"bytes={a}-{b}","If-Match":self.etag,"Accept-Encoding":"identity","User-Agent":"Mozilla/5.0 (Auditoria-Eleicoes-2026-V7-Reproducao)"},stream=True,timeout=(25,180)) as r:
             if r.status_code!=206 or r.headers.get("Content-Range")!=f"bytes {a}-{b}/{self.size}" or r.headers.get("ETag")!=self.etag:
                 raise IOError(f"Range/ETag divergente: HTTP {r.status_code}; {r.headers.get('Content-Range')}; {r.headers.get('ETag')}")
             data=r.raw.read(b-a+2)
@@ -89,7 +89,7 @@ def run_case(case,cat,data,acbytes,ac,source):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--ac",help="PEM ou DER próprio; se omitido, espelho secundário pinado")
+    p.add_argument("--ac",help="PEM ou DER próprio; se omitido, referência pública preservada")
     p.add_argument("--origem-ac",default="",help="Descrição/URL da origem do certificado local")
     p.add_argument("--local",type=pathlib.Path,help="Pasta contendo VSCs com nome oficial ou ZIPs estaduais oficiais")
     p.add_argument("--sem-remoto",action="store_true")
@@ -101,18 +101,16 @@ def main():
         if a.ac:
             acbytes,ac=load_ac(a.ac); ac_source={"modo":"LOCAL","origem_declarada":a.origem_ac or "não informada"}
         else:
-            if a.sem_remoto: raise ValueError("Forneça --ac no modo sem remoto")
-            with requests.get(MIRROR,stream=True,timeout=(15,45)) as resp:
-                resp.raise_for_status()
-                acbytes=resp.raw.read(65537)
-            if len(acbytes)>65536: raise ValueError("AC excede limite")
-            from cryptography import x509
-            ac=x509.load_pem_x509_certificate(acbytes)
-            ac_source={"modo":"ESPELHO_SECUNDARIO","url":MIRROR}
+            # Referência pública preservada; elimina dependência de download externo da AC.
+            acbytes,ac=load_ac(ROOT/"referencias"/"acurna.pem")
+            ac_source={"modo":"REFERENCIA_PUBLICA_PRESERVADA","url":MIRROR,"blob_git_publico":"b302a4c3fd9a03ff4712724b11d2371984e51ac3","origem_autenticada_pelo_tse":False}
         if sha256(der(ac))!=cat["ac_der_sha256"]: raise ValueError("DER da AC diverge da referência histórica")
         ac_source.update(sha256_arquivo=sha256(acbytes),sha256_der=sha256(der(ac)),cadeia_superior_autenticada=False)
         ac_error=None
-    except Exception as e: ac_error=f"{type(e).__name__}: {e}"
+    except Exception as e:
+        ac_error=f"{type(e).__name__}: {e}"
+        ac_source.update(status="NAO_CONCLUIDO",erro=ac_error)
+    print("AC:",json.dumps(ac_source,ensure_ascii=False),flush=True)
     for case in cat["casos"]:
         try:
             if ac_error: raise RuntimeError("AC indisponível: "+ac_error)
@@ -122,8 +120,8 @@ def main():
             result={"id":case["id"],"municipio":case["municipio"],"status":"NAO_CONCLUIDO","erro":f"{type(e).__name__}: {e}","homologacao_integral":False}
         results.append(result)
         (a.out/(case["id"]+".json")).write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-        print(case["id"],result["status"],flush=True)
-    summary={"schema":cat["schema"],"data_utc":dt.datetime.now(dt.timezone.utc).isoformat(),"python":platform.python_version(),"cryptography":cryptography.__version__,"ac":ac_source,"esperados":7,"reproduzidos":sum(x["status"]=="REPRODUZIDO_NO_ESCOPO" for x in results),"divergencias":sum(x["status"]=="DIVERGENCIA" for x in results),"nao_concluidos":sum(x["status"]=="NAO_CONCLUIDO" for x in results),"controles_aprovados":sum(sum(x.get("controles",{}).values()) for x in results),"controles_previstos":7*15,"homologacao_integral":False,"limites":["cadeia superior","revogação histórica","SW/CEPESC","assinaturas de conteúdo VSC","validade dos votos","SHA integral dos ZIPs"],"resultados":results}
+        print(case["id"],result["status"],result.get("erro",""),flush=True)
+    summary={"schema":cat["schema"],"data_utc":dt.datetime.now(dt.timezone.utc).isoformat(),"python":platform.python_version(),"cryptography":cryptography.__version__,"ac":ac_source,"erros_por_caso":{x["id"]:x["erro"] for x in results if "erro" in x},"esperados":7,"reproduzidos":sum(x["status"]=="REPRODUZIDO_NO_ESCOPO" for x in results),"divergencias":sum(x["status"]=="DIVERGENCIA" for x in results),"nao_concluidos":sum(x["status"]=="NAO_CONCLUIDO" for x in results),"controles_aprovados":sum(sum(x.get("controles",{}).values()) for x in results),"controles_previstos":7*15,"homologacao_integral":False,"limites":["cadeia superior","revogação histórica","SW/CEPESC","assinaturas de conteúdo VSC","validade dos votos","SHA integral dos ZIPs"],"resultados":results}
     (a.out/"RESUMO.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     lines=[sha256(f.read_bytes())+"  "+f.name for f in sorted(a.out.glob("*.json"))]
     (a.out/"SHA256SUMS.txt").write_text("\n".join(lines)+"\n",encoding="utf-8")

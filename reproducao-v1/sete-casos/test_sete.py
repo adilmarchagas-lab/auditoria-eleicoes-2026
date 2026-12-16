@@ -25,6 +25,13 @@ class SeteTests(unittest.TestCase):
     def test_range_reject_200(self):
         with RangeReader("https://example.invalid",10,'"pin"',FakeSession(b"0123456789",200),block=4) as rr:
             with self.assertRaises(IOError):rr.read(2)
+    def test_referencia_publica(self):
+        from verificar_piloto import load_ac,der,sha256
+        root=Path(__file__).parent
+        b,ac=load_ac(root/"referencias"/"acurna.pem")
+        cat=json.loads((root/"casos.json").read_text())
+        self.assertEqual(sha256(der(ac)),cat["ac_der_sha256"])
+        self.assertEqual(sha256(b),"5ccf7c696458bd643d773e9b5b0385ad209bac2b5b5ee657a5f00c5a1e15e271")
     def test_catalog(self):
         c=json.loads(Path(__file__).with_name("casos.json").read_text())
         self.assertEqual(len(c["casos"]),7)
