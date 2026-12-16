@@ -13,13 +13,15 @@ Auditoria independente dos arquivos eleitorais dos dois turnos. Esta edição do
 | Primeiro turno | 99.985 |
 | Segundo turno | 99.957 |
 | Ocorrências temporais prioritárias | 98 |
-| DER distintos nas 98 ocorrências | 54 |
+| Identificadores legados distintos na base | 101.756 |
+| Identificadores legados distintos nas 98 ocorrências | 54 |
 | Fontes históricas reconferidas | 37 |
 
-Os registros seção-turno não equivalem a urnas físicas distintas ou votos inválidos. O campo notBefore não prova a data efetiva de emissão. O vencimento não comprova fraude, adulteração ou nulidade de votos. A raiz antiga, revogação histórica e autenticação SW/CEPESC permanecem com ressalvas.
+Os identificadores legados não equivalem a certificados DER distintos. Os registros seção-turno não equivalem a urnas físicas distintas ou votos inválidos. O campo notBefore não prova a data efetiva de emissão. O vencimento não comprova fraude, adulteração ou nulidade de votos. A raiz antiga, revogação histórica e autenticação SW/CEPESC permanecem com ressalvas.
 
 ## Acervo e reprodução
 
+- [Arquivos publicados no GitHub](https://github.com/adilmarchagas-lab/auditoria-eleicoes-2026/tree/main/consulta-r1)
 - [Espelho público no Google Drive](https://drive.google.com/drive/folders/1k41hETtt4GiILeO0O65Gk4cAMQgbgc2h) — nove arquivos da edição R1.
 - [Relatório técnico R1 (316 páginas)](https://drive.google.com/file/d/1cSj7icKC5WZJsHPTzkGd88h1Lqkgsm4V/view)
 - [Resumo executivo](https://drive.google.com/file/d/1nZj-Px44HPX0wO4i0sH2vC6PS5-NxBaE/view)
