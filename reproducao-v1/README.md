@@ -2,6 +2,14 @@
 
 **Desenvolvimento Adilmar Chagas · 16/12/2026.** Módulo complementar, separado da edição R1 original.
 
+## Fechamento nacional — complemento V1 (16/12/2026)
+
+**199.942/199.942 registros do recorte R1 reproduzidos após reconciliação.** Execução original: 199.840 sem divergência, 102 divergências exclusivas de representação DER; 102/102 reconciliadas, zero persistentes e inconclusos. Controles históricos: 3.199.086/3.199.188. 599.884 hashes inscritos e 599.884 assinaturas de conteúdo conferentes. 48 grupos processados, 2.020 checkpoints. Não constitui homologação integral, nem verificação de todos os votos.
+
+- [Relatório de fechamento e dados](fechamento/README.md)
+- [Pacote de evidências ZIP](https://drive.google.com/file/d/1QfFy70mwxHjH-zmBUuf-G-OKRaMdDXJE/view) — SHA-256 `64e12806c4ab753f32b1948282fd7918f4679a1b3e4d7123e5d273096922825e`
+- [Portal atualizado](https://adilmarchagas-lab.github.io/auditoria-eleicoes-2026/reproducao-v1/)
+
 ## O que este ambiente faz
 
 1. **Base publicada:** o verificador R1 confere hashes, estrutura, contagens de 199.942 registros e 98 prioridades. Não demonstra, sozinho, que a classificação de cada seção está correta na fonte.
@@ -63,7 +71,7 @@ Em 16/12/2026, os dois pilotos foram reexecutados internamente com os VSCs prese
 
 O piloto NÃO verifica assinaturas de conteúdo do VSC, votos, raiz antiga, revogação histórica, SW/CEPESC ou os 120 conteúdos auxiliares ausentes. Não é uma homologação nacional e não reexecuta 199.942 casos. O programa não prova autenticidade da fonte declarada. Os dados de entrada devem ser obtidos e preservados pelo próprio executor. Uma execução sintética demonstra funcionamento do código, não confirma evidências eleitorais.
 
-O recorte público R1 não contém o universo completo de 998.414 registros, nem os oito motores históricos, dois módulos do TSE e binários amostrais privados. Não são republicados sem revisão de privacidade e autorização. A V1 estabelece um novo caminho para a reprodução; a extensão aos sete casos iniciais, às 98 prioridades e ao censo nacional exige reconciliação com os arquivos primários e testes adicionais.
+O recorte público R1 não contém o universo completo de 998.414 registros, nem os oito motores históricos, dois módulos do TSE e binários amostrais privados. Não são republicados sem revisão de privacidade e autorização. A V1 evoluiu dos pilotos à reprodução do recorte R1, com reconciliação concluída. A busca independente sobre todo o inventário ainda exige trabalho adicional.
 
 A resposta do TSE de 27/11/2026 está transcrita no relatório R1, seção institucional. Não se disponibiliza aqui o e-mail original com dados pessoais. Para conferência externa, o relato institucional não substitui acesso a uma cópia autenticada e anonimizada da resposta.
 
@@ -75,10 +83,10 @@ Testes sintéticos: `python -m unittest -v test_piloto.py`, dentro desta pasta.
 
 ## Etapa 3 — 98 prioridades
 
-[Colab e método](98-prioridades/README.md). V1 reportada: 3425/3430, 93/98 casos, 98 elos e blocos, 294 assinaturas individuais. Cinco sufixos 0000 reextraídos do acervo histórico. V1.1 reportada em 16/12/2026: 98/98 casos, 3430/3430 controles, zero divergências. [Registro transcrito](98-prioridades/resultado_v11_reportado.json); ZIP original e confirmação do commit executado pendentes. Reprodução nacional pendente.
+[Colab e método](98-prioridades/README.md). V1 reportada: 3425/3430, 93/98 casos, 98 elos e blocos, 294 assinaturas individuais. Cinco sufixos 0000 reextraídos do acervo histórico. V1.1 reportada em 16/12/2026: 98/98 casos, 3430/3430 controles, zero divergências. [Registro transcrito](98-prioridades/resultado_v11_reportado.json); ZIP original e confirmação do commit executado pendentes. A reprodução nacional do recorte foi concluída em etapa posterior.
 
 ## Etapa 4 — nacional
 
-[Motor e piloto TO](nacional/README.md). Reprodução do recorte R1 por checkpoints; TO reportado: 18/18 e 288/288 controles, 54 assinaturas individuais, sem divergências. [Registro transcrito](nacional/resultado_TO_reportado.json); ZIP original pendente. Próximo lote: [ZZ](nacional/LOTE02_ZZ.ipynb), 2.620 casos incluindo 58 SA, execução pendente.
+[Motor e piloto TO](nacional/README.md). Reprodução do recorte R1 por checkpoints; TO reportado: 18/18 e 288/288 controles, 54 assinaturas individuais, sem divergências. [Registro transcrito](nacional/resultado_TO_reportado.json); ZIP original pendente. O grupo ZZ integra a execução nacional concluída; 2.620 casos, incluindo 58 SA.
 
-[Colab nacional automático](nacional/NACIONAL_AUTOMATICO.ipynb): percorre grupos pendentes, retoma checkpoints no Drive e consolida o recorte quando completo. Motor congelado do piloto TO; execução automática real pendente.
+[Colab nacional automático](nacional/NACIONAL_AUTOMATICO.ipynb): percorre grupos pendentes, retoma checkpoints no Drive e consolida o recorte quando completo. Motor congelado do piloto TO; execução automática concluída em 16/12/2026. [Fechamento e reconciliação](fechamento/README.md).

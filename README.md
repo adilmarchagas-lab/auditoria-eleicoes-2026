@@ -4,6 +4,14 @@
 
 Auditoria independente dos arquivos eleitorais dos dois turnos. Esta edição documenta resultados, metodologia, evidências e ressalvas. Não constitui homologação integral.
 
+## Fechamento nacional — complemento V1 (16/12/2026)
+
+**199.942/199.942 registros do recorte R1 reproduzidos após reconciliação.** Execução original: 199.840 sem divergência, 102 divergências exclusivas de representação DER; 102/102 reconciliadas, zero persistentes e inconclusos. Controles históricos: 3.199.086/3.199.188. 599.884 hashes inscritos e 599.884 assinaturas de conteúdo conferentes. 48 grupos processados, 2.020 checkpoints. Não constitui homologação integral, nem verificação de todos os votos.
+
+- [Relatório de fechamento e dados](reproducao-v1/fechamento/README.md)
+- [Pacote de evidências ZIP](https://drive.google.com/file/d/1QfFy70mwxHjH-zmBUuf-G-OKRaMdDXJE/view) — SHA-256 `64e12806c4ab753f32b1948282fd7918f4679a1b3e4d7123e5d273096922825e`
+- [Portal atualizado](https://adilmarchagas-lab.github.io/auditoria-eleicoes-2026/reproducao-v1/)
+
 ## Resultados consolidados
 
 | Indicador | Quantidade |
@@ -17,7 +25,7 @@ Auditoria independente dos arquivos eleitorais dos dois turnos. Esta edição do
 | Identificadores legados distintos nas 98 ocorrências | 54 |
 | Fontes históricas reconferidas | 37 |
 
-Os identificadores legados não equivalem a certificados DER distintos. Os registros seção-turno não equivalem a urnas físicas distintas ou votos inválidos. O campo notBefore não prova a data efetiva de emissão. O vencimento não comprova fraude, adulteração ou nulidade de votos. A raiz antiga, revogação histórica e autenticação SW/CEPESC permanecem com ressalvas.
+Os identificadores legados não devem ser confundidos com hashes DER; a recontagem nacional observou 101.756 valores distintos em cada categoria. Os registros seção-turno não equivalem a urnas físicas distintas ou votos inválidos. O campo notBefore não prova a data efetiva de emissão. O vencimento não comprova fraude, adulteração ou nulidade de votos. A raiz antiga, revogação histórica e autenticação SW/CEPESC permanecem com ressalvas.
 
 ## Carta aberta à sociedade brasileira
 
@@ -30,12 +38,12 @@ Os identificadores legados não equivalem a certificados DER distintos. Os regis
 - [Manual, código e casos piloto](reproducao-v1/README.md)
 - [Abrir notebook Colab](https://colab.research.google.com/github/adilmarchagas-lab/auditoria-eleicoes-2026/blob/main/reproducao-v1/REPRODUCAO_V7.ipynb)
 
-Piloto com dois casos e arquivos originais fornecidos pelo executor; não é reprodução nacional nem homologação integral.
+Os pilotos foram a etapa inicial; a reprodução nacional do recorte R1 e sua reconciliação foram concluídas. A reprodução por terceiros permanece aberta.
 
 ## Acervo e reprodução
 
 - [Arquivos publicados no GitHub](https://github.com/adilmarchagas-lab/auditoria-eleicoes-2026/tree/main/consulta-r1)
-- [Espelho público no Google Drive](https://drive.google.com/drive/folders/1k41hETtt4GiILeO0O65Gk4cAMQgbgc2h) — nove arquivos da edição R1.
+- [Espelho público no Google Drive](https://drive.google.com/drive/folders/1k41hETtt4GiILeO0O65Gk4cAMQgbgc2h) — nove arquivos originais da edição R1 e subpasta separada do complemento V1.
 - [Relatório técnico R1 (316 páginas)](https://drive.google.com/file/d/1cSj7icKC5WZJsHPTzkGd88h1Lqkgsm4V/view)
 - [Resumo executivo](https://drive.google.com/file/d/1nZj-Px44HPX0wO4i0sH2vC6PS5-NxBaE/view)
 - [Base ZIP](https://drive.google.com/file/d/1WsV5_XvEfXK7DiOrondOVFyzTd1_32Tt/view)
