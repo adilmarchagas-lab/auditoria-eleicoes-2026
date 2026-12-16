@@ -8,4 +8,12 @@ O VSC é comparado com SHA256 histórico. O certificado é extraído pelo campo 
 
 Checkpoints de 100 registros por UF-turno, vinculados aos hashes da base, motor, AC e catálogo. Envelope SHA256 e chaves exatas conferidas ao retomar. Lotes completos são reutilizados; lotes incompletos ou divergentes são refeitos preservando o arquivo anterior. Apenas a última tentativa íntegra é consolidada. Alterações de motor criam namespace distinto. Não executar dois processos na mesma pasta simultaneamente. Use --todos --so-consolidar após reunir os checkpoints num único diretório; não confunda resultado selecionado com nacional. ZIP de exportação inclui checkpoints consolidados, resumo, COMMIT_EXECUTADO.txt e SHA256SUMS. O Colab exige uma exportação nova, sem reaproveitar silenciosamente um ZIP anterior. Checkpoints não substituem fontes primárias, não autenticação externa.
 
-Limites: cadeia superior, revogação histórica, SW/CEPESC, validade dos votos, esquema HW não autenticado pelo TSE, SHA integral dos ZIPs. notBefore não prova emissão nem instalação. Não é homologação integral. Testes automatizados sintéticos e de estrutura da base não constituem execução dos dados eleitorais. Piloto real pendente.
+Limites: cadeia superior, revogação histórica, SW/CEPESC, validade dos votos, esquema HW não autenticado pelo TSE, SHA integral dos ZIPs. notBefore não prova emissão nem instalação. Não é homologação integral. Testes automatizados sintéticos e de estrutura da base não constituem execução dos dados eleitorais. O resultado reportado do piloto consta abaixo.
+
+## Lote 01 — Tocantins: execução reportada
+
+Em 16/12/2026 às 06:17:33 UTC, o executor reportou 18/18 registros (9 por turno), 288/288 controles, 18 elos X.509, 18 blocos HW e 54 assinaturas e hashes de conteúdo, sem divergências. [Registro transcrito](resultado_TO_reportado.json). Commit reportado 42ca1137433786befc736157ee078d0c08396435; o ZIP original ainda não foi recebido. Não constitui homologação integral.
+
+## Lote 02 — exterior (ZZ)
+
+[Colab ZZ](https://colab.research.google.com/github/adilmarchagas-lab/auditoria-eleicoes-2026/blob/main/reproducao-v1/nacional/LOTE02_ZZ.ipynb). Mantém o motor do piloto congelado no commit acima; Drive ativo por padrão para recuperação de checkpoints. Ambos os turnos: 2.620 registros, 2.562 VOTA e 58 SA; 7.918 assinaturas/hashes de conteúdo e 42.036 controles previstos. Escolhemos ZZ antes de SE por permitir testar os 58 SA do recorte e por seus ZIPs relativamente pequenos. Resultado ainda não executado. O notebook tenta importar o ZIP TO, se disponível, verificando manifesto e envelopes; caso contrário, preserve-o para posterior consolidação. Não use múltiplos processos no mesmo diretório.

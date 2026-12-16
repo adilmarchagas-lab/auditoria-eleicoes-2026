@@ -1,0 +1,65 @@
+{
+  "schema": "V7_NACIONAL_TO_RESULTADO_REPORTADO_V1",
+  "creditos": "Desenvolvimento Adilmar Chagas",
+  "proveniencia": "Transcrição do resumo fornecido pelo executor; ZIP original e checkpoints não recebidos para conferência independente.",
+  "schema_original": "V7_REPRODUCAO_NACIONAL_V1",
+  "data_utc": "2026-12-16T06:17:33.424403+00:00",
+  "python": "3.13.18",
+  "cryptography": "46.0.3",
+  "engine_sha256": "c842eb2e978791460042546564c6438836486112c3ce559cfe87acb89880177a",
+  "base_sha256": "f6c47be4772e79ddd9fa4adcc772c20878370e4a0462cfa001ead69705a8198b",
+  "ac_der_sha256": "dc20a4c3b8aef01794b80efe8e143e1fbf719707e00bb0d4ba8865191dc2731d",
+  "universo": 199942,
+  "grupos_selecionados": [
+    "TO_1",
+    "TO_2"
+  ],
+  "esperados": 18,
+  "reproduzidos": 18,
+  "divergencias": 0,
+  "nao_concluidos": 0,
+  "a_processar": 0,
+  "controles_previstos": 288,
+  "assinaturas_previstas": 54,
+  "controles_aprovados": 288,
+  "controles_executados": 288,
+  "elos_x509": 18,
+  "blocos_hw": 18,
+  "assinaturas_arquivos": 54,
+  "hashes_inscritos": 54,
+  "prioridades_posteriores": 0,
+  "hashes_legados_distintos_observados": 9,
+  "der_distintos_observados": 9,
+  "sufixos": {
+    "SEM_BYTES": 12,
+    "00": 4,
+    "0000": 2
+  },
+  "grupos": {
+    "TO_1": {
+      "esperados": 9,
+      "REPRODUZIDO_NO_ESCOPO": 9,
+      "a_processar": 0
+    },
+    "TO_2": {
+      "esperados": 9,
+      "REPRODUZIDO_NO_ESCOPO": 9,
+      "a_processar": 0
+    }
+  },
+  "reproducao_recorte_completa": false,
+  "homologacao_integral": false,
+  "limites": [
+    "recorte R1, não rastreio de todos os VSCs nacionais",
+    "cadeia superior e revogação histórica",
+    "SW/CEPESC",
+    "SHA integral dos ZIPs",
+    "validade dos votos",
+    "conteúdos não incluídos no escopo (HASH.DAT, MR.VER e outros)",
+    "notBefore não prova emissão ou instalação",
+    "assinaturas HW verificadas segundo método do projeto"
+  ],
+  "commit_executado": "42ca1137433786befc736157ee078d0c08396435",
+  "zip_original": "V7_NACIONAL_TO_1_TO_2_EXPORT_1797401853427016664.zip",
+  "zip_recebido": false
+}

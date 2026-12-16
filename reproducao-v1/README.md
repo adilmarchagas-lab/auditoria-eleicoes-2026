@@ -79,4 +79,4 @@ Testes sintéticos: `python -m unittest -v test_piloto.py`, dentro desta pasta.
 
 ## Etapa 4 — nacional
 
-[Motor e piloto TO](nacional/README.md). Reprodução do recorte R1 por checkpoints; 18 ocorrências previstas no piloto, execução real pendente.
+[Motor e piloto TO](nacional/README.md). Reprodução do recorte R1 por checkpoints; TO reportado: 18/18 e 288/288 controles, 54 assinaturas individuais, sem divergências. [Registro transcrito](nacional/resultado_TO_reportado.json); ZIP original pendente. Próximo lote: [ZZ](nacional/LOTE02_ZZ.ipynb), 2.620 casos incluindo 58 SA, execução pendente.
