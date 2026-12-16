@@ -1,0 +1,165 @@
+{
+  "schema": "V7_REPRODUCAO_SETE_CASOS_V1",
+  "creditos": "Desenvolvimento Adilmar Chagas",
+  "origem_referencias": "V3_CONTROLE_FONTES + V5.8 + V6.1/V6.2 (registros históricos reconciliados, não resultados novos)",
+  "ac_der_sha256": "dc20a4c3b8aef01794b80efe8e143e1fbf719707e00bb0d4ba8865191dc2731d",
+  "ac_serial": 3,
+  "ac_not_before": "2011-07-22T21:59:57+00:00",
+  "ac_not_after": "2026-07-18T21:59:57+00:00",
+  "casos": [
+    {
+      "id": "BA_T2_Z173_S235",
+      "uf": "BA",
+      "turno": 2,
+      "municipio": "IBOTIRAMA",
+      "codigo_municipio": 35653,
+      "zona": 173,
+      "secao": 235,
+      "membro": "o03221ba3565301730235-vota.vsc",
+      "bytes": 62609,
+      "vsc_sha256": "700e433b1c3f9b523fc0700a965f2292adebeca50d2722b02cc78dba1ac5653c",
+      "vsc_sha512": "a9bc15b54f372b6ecb239b9de8f04aa267980ae238c218fd30124216ed3a6196dfde166073426240013d0c4f2e673929bec81305fb65fa6be7abcb2e8e1de4f1",
+      "der_sha256": "47e7b7e3a37ac894480b74c2dd12ea1c54a60e699a29f52d4002cb24a82b5447",
+      "serial": 2572499,
+      "not_before": "2013-07-31T23:36:26+00:00",
+      "not_after": "2027-04-09T23:36:26+00:00",
+      "fonte_zip": {
+        "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_BA.zip",
+        "size": 9211995695,
+        "etag": "\"22513e62f-65ec3ef23d300\""
+      }
+    },
+    {
+      "id": "ES_T1_Z53_S211",
+      "uf": "ES",
+      "turno": 1,
+      "municipio": "SERRA",
+      "codigo_municipio": 56995,
+      "zona": 53,
+      "secao": 211,
+      "membro": "o03220es5699500530211-vota.vsc",
+      "bytes": 62609,
+      "vsc_sha256": "2c839757af05ad4ac9c8e640f995780cdd9df6703a8f927a60550d0134932fc5",
+      "vsc_sha512": "cb823fa0af1b0de915e4df2d86206541fe32952e3c361e90c225f691ac2422f4768c5ca8f9dd4f5c8c985b518bcaa4bb897cacb245dfe409ec81f8c5f1335eb0",
+      "der_sha256": "2f2ac6dfe21b7fa743afb0e2559b79ec9d113114f63e8ef0a07803d2edca8942",
+      "serial": 2549232,
+      "not_before": "2013-07-30T05:45:01+00:00",
+      "not_after": "2027-04-08T05:45:01+00:00",
+      "fonte_zip": {
+        "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_ES.zip",
+        "size": 1799395069,
+        "etag": "\"6b4096fd-65e733b746e00\""
+      }
+    },
+    {
+      "id": "ES_T2_Z9_S85",
+      "uf": "ES",
+      "turno": 2,
+      "municipio": "SANTA MARIA DE JETIBÁ",
+      "codigo_municipio": 57932,
+      "zona": 9,
+      "secao": 85,
+      "membro": "o03221es5793200090085-vota.vsc",
+      "bytes": 62609,
+      "vsc_sha256": "c33ba225294276b8949997b34c59e4c4c8f4eeb73eab23623f85e1e3e0570e0a",
+      "vsc_sha512": "e320a58b4d2f50dcea5a76f8cefb00d0a69256e619772956ae1a6a8efee0e97216bff5cc117f9939bc1331313670b22283567032f8fef248b2672d2e078d387e",
+      "der_sha256": "2a339b6fb8c841940c1f10d21cca363c19d7445b54022c1ee8522189ae41cd4b",
+      "serial": 2859191,
+      "not_before": "2016-06-14T02:55:04+00:00",
+      "not_after": "2030-02-21T02:55:04+00:00",
+      "fonte_zip": {
+        "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_ES.zip",
+        "size": 2416165761,
+        "etag": "\"9003c381-65ec40ebafb80\""
+      }
+    },
+    {
+      "id": "MA_T2_Z47_S609",
+      "uf": "MA",
+      "turno": 2,
+      "municipio": "SÃO JOSÉ DE RIBAMAR",
+      "codigo_municipio": 8893,
+      "zona": 47,
+      "secao": 609,
+      "membro": "o03221ma0889300470609-vota.vsc",
+      "bytes": 62609,
+      "vsc_sha256": "c89578363a8b4ef99c176a661e03b173832c3badb1da1a90e0f9b6a2a4c0d999",
+      "vsc_sha512": "04e5d7cdd4f10298d4e4207533ce08bf5eb16f52eb931939adac0766d014f3096e830e93cf0c6d3b67e6382bdfb7c63260379b7a31d6d580c6f958b550e1b592",
+      "der_sha256": "4e691c805cf106186858c0874b814f4e4f699dfbe0882c8ae9ce51e159da16e9",
+      "serial": 2620769,
+      "not_before": "2013-08-16T00:41:01+00:00",
+      "not_after": "2027-04-25T00:41:01+00:00",
+      "fonte_zip": {
+        "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_MA.zip",
+        "size": 4254857478,
+        "etag": "\"fd9bf906-65ec431100b80\""
+      }
+    },
+    {
+      "id": "PB_T2_Z2_S254",
+      "uf": "PB",
+      "turno": 2,
+      "municipio": "SANTA RITA",
+      "codigo_municipio": 21750,
+      "zona": 2,
+      "secao": 254,
+      "membro": "o03221pb2175000020254-vota.vsc",
+      "bytes": 62611,
+      "vsc_sha256": "ba2da61b8d3fe90d06d93cf72b7e0711fcf1addc2f02e30489a7f5b6bbd4c092",
+      "vsc_sha512": "3375368bc54d1dc3f720ff773fbdb77dff3bb64a70be8d9cbfe0df6763933fd1d6ef6cbea635c805aa84e533e7f1f9df7d19f09fff463bd88763344e03e45802",
+      "der_sha256": "04f3f12935c9351c2f0af2e51d612270c188a5269ac221f11f149c2049d048b8",
+      "serial": 3135559,
+      "not_before": "2016-07-29T09:24:10+00:00",
+      "not_after": "2030-04-07T09:24:10+00:00",
+      "fonte_zip": {
+        "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_PB.zip",
+        "size": 2678479040,
+        "etag": "\"9fa658c0-65ec497e174c0\""
+      }
+    },
+    {
+      "id": "RS_T1_Z83_S44",
+      "uf": "RS",
+      "turno": 1,
+      "municipio": "SARANDI",
+      "codigo_municipio": 89036,
+      "zona": 83,
+      "secao": 44,
+      "membro": "o03220rs8903600830044-vota.vsc",
+      "bytes": 62613,
+      "vsc_sha256": "db3b70e3c561c336e2ab928c5d211ad6714c82341631d13ab4adaf5dca6203ff",
+      "vsc_sha512": "0a885e5115b9ba8516a0d739216ae05d34dd67bd1d9bec441e32eebb003de51edd02aeae2bbab3767884d2f39de6eeec2323275d9e1a8675cb8e097183f4d711",
+      "der_sha256": "e859453ec09c7ccdf799c75b0a9d37dd04ba707d294f738e1c49045573e5deea",
+      "serial": 2554642,
+      "not_before": "2013-07-30T06:29:39+00:00",
+      "not_after": "2027-04-08T06:29:39+00:00",
+      "fonte_zip": {
+        "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_RS.zip",
+        "size": 5183300321,
+        "etag": "\"134f2e2e1-65e73cb942e80\""
+      }
+    },
+    {
+      "id": "SP_T1_Z291_S346",
+      "uf": "SP",
+      "turno": 1,
+      "municipio": "FRANCA",
+      "codigo_municipio": 64254,
+      "zona": 291,
+      "secao": 346,
+      "membro": "o03220sp6425402910346-vota.vsc",
+      "bytes": 62611,
+      "vsc_sha256": "f562709346954440ebe6eab4b0581927569bf515b58b23e2edc69b1ed269950f",
+      "vsc_sha512": "299c66784f8f1aff56db66218070150bf0da3d8f5938d0c0343c0bce829d6b8c7d8004e053d79e9f9289bcf7867b232fa9e9995b1cbcf6f718decc9bc084e423",
+      "der_sha256": "2bd69bb482626bee30cab5794908b7723d15a358e962e71fe08b3427c4390c03",
+      "serial": 3381375,
+      "not_before": "2016-08-31T13:48:35+00:00",
+      "not_after": "2030-05-10T13:48:35+00:00",
+      "fonte_zip": {
+        "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_SP.zip",
+        "size": 20134436001,
+        "etag": "\"4b01b1ca1-65e740ab33d40\""
+      }
+    }
+  ]
+}

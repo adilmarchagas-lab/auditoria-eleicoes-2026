@@ -55,6 +55,10 @@ Os hashes esperados estão em [casos.json](casos.json), transcritos das páginas
 
 Em 16/12/2026, os dois pilotos foram reexecutados internamente com os VSCs preservados e a AC histórica: 28/28 controles aprovados. Consulte os [JSONs e o registro de execução](resultados/README.md). A nova obtenção direta no TSE e a reprodução por terceiros continuam pendentes.
 
+## Etapa 2 — sete casos iniciais
+
+[Colab, catálogo e código de reprodução](sete-casos/README.md). Referências históricas reconciliadas; execução real pendente. O módulo usa Range estrito e verifica 15 controles por caso.
+
 ## Limites e próximos passos
 
 O piloto NÃO verifica assinaturas de conteúdo do VSC, votos, raiz antiga, revogação histórica, SW/CEPESC ou os 120 conteúdos auxiliares ausentes. Não é uma homologação nacional e não reexecuta 199.942 casos. O programa não prova autenticidade da fonte declarada. Os dados de entrada devem ser obtidos e preservados pelo próprio executor. Uma execução sintética demonstra funcionamento do código, não confirma evidências eleitorais.

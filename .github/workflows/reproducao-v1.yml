@@ -27,3 +27,11 @@ jobs:
           python3 -m unittest -v test_piloto.py
           python3 -m json.tool casos.json > /dev/null
           python3 -m json.tool REPRODUCAO_V7.ipynb > /dev/null
+
+      - name: Testes sintéticos da etapa dos sete casos
+        working-directory: reproducao-v1
+        run: |
+          python3 -m pip install requests==2.32.5
+          PYTHONPATH=.:sete-casos python3 -m unittest discover -s sete-casos -p 'test_sete.py' -v
+          python3 -m json.tool sete-casos/casos.json > /dev/null
+          python3 -m json.tool sete-casos/SETE_CASOS.ipynb > /dev/null

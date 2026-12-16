@@ -1,0 +1,33 @@
+import io, json, unittest, zipfile
+from pathlib import Path
+from reproduzir_sete import RangeReader,zip_member,run_case
+from test_piloto import PilotTests
+class FakeResp:
+    def __init__(self,data,a,b,etag,status=206):
+        self.status_code=status
+        self.headers={"Content-Range":f"bytes {a}-{b}/{len(data)}","ETag":etag}
+        self.raw=io.BytesIO(data[a:b+1])
+    def __enter__(self):return self
+    def __exit__(self,*a):pass
+class FakeSession:
+    def __init__(self,data,status=206):self.data=data;self.status=status
+    def get(self,url,headers,**kw):
+        a,b=map(int,headers["Range"][6:].split("-"))
+        return FakeResp(self.data,a,b,'"pin"',self.status)
+    def close(self):pass
+class SeteTests(unittest.TestCase):
+    def test_zip_range(self):
+        buf=io.BytesIO()
+        with zipfile.ZipFile(buf,"w",zipfile.ZIP_DEFLATED) as z:z.writestr("abc.vsc",b"synthetic")
+        b=buf.getvalue()
+        with RangeReader("https://example.invalid",len(b),'"pin"',FakeSession(b),block=32) as rr:
+            with zipfile.ZipFile(rr) as z:self.assertEqual(zip_member(z,{"membro":"abc.vsc"}),b"synthetic")
+    def test_range_reject_200(self):
+        with RangeReader("https://example.invalid",10,'"pin"',FakeSession(b"0123456789",200),block=4) as rr:
+            with self.assertRaises(IOError):rr.read(2)
+    def test_catalog(self):
+        c=json.loads(Path(__file__).with_name("casos.json").read_text())
+        self.assertEqual(len(c["casos"]),7)
+        self.assertEqual(len({x["id"] for x in c["casos"]}),7)
+        self.assertTrue(all(len(x["vsc_sha512"])==128 for x in c["casos"]))
+if __name__=="__main__":unittest.main()
