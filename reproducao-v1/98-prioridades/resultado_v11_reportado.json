@@ -1,0 +1,49 @@
+{
+  "schema": "V7_REPRODUCAO_98_V11_RESULTADO_REPORTADO",
+  "creditos": "Desenvolvimento Adilmar Chagas",
+  "proveniencia": "Transcrição da saída do Colab fornecida pelo executor; não substitui os JSONs individuais e o ZIP original, ainda não recebidos. Commit de referência da versão publicada; COMMIT_EXECUTADO.txt ainda não recebido.",
+  "commit_referencia": "b37d5738c132576ddae0ba8d7d92c5fe47bcc703",
+  "schema_original": "V7_REPRODUCAO_98_V1",
+  "versao_verificador": "1.1",
+  "data_utc": "2026-12-16T05:58:19.342625+00:00",
+  "python": "3.13.18",
+  "cryptography": "46.0.3",
+  "catalogo_sha256": "b3b16931ac2a40027a0df9727bc49a8055adc1c573f81f8f9f0cd600cdac0609",
+  "ac_der_sha256": "dc20a4c3b8aef01794b80efe8e143e1fbf719707e00bb0d4ba8865191dc2731d",
+  "ac_raiz_autenticada": false,
+  "esperados": 98,
+  "universo": 98,
+  "reproduzidos": 98,
+  "divergencias": 0,
+  "nao_concluidos": 0,
+  "controles_aprovados": 3430,
+  "controles_previstos": 3430,
+  "elos_x509": 98,
+  "blocos_hw": 98,
+  "assinaturas_arquivos": 294,
+  "hashes_inscritos": 294,
+  "certificados_historicos_distintos": 54,
+  "der_delimitados_distintos": 54,
+  "representacoes": {
+    "AMBOS": 56,
+    "CAMPO_ORIGINAL": 42
+  },
+  "sufixos": {
+    "SEM_BYTES": 56,
+    "00": 37,
+    "0000": 5
+  },
+  "homologacao_integral": false,
+  "limites": [
+    "cadeia superior",
+    "revogação histórica",
+    "SW/CEPESC",
+    "validade dos votos",
+    "SHA integral dos ZIPs",
+    "esquema HW independente não autenticado pelo TSE",
+    "notBefore não prova emissão nem instalação"
+  ],
+  "pendencias": [],
+  "zip_original": "PRIORIDADES98_20261216T055536757738.zip",
+  "zip_recebido": false
+}

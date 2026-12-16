@@ -75,4 +75,4 @@ Testes sintéticos: `python -m unittest -v test_piloto.py`, dentro desta pasta.
 
 ## Etapa 3 — 98 prioridades
 
-[Colab e método](98-prioridades/README.md). V1 reportada: 3425/3430, 93/98 casos, 98 elos e blocos, 294 assinaturas individuais. Cinco sufixos 0000 reextraídos do acervo histórico. V1.1 fixa referências exatas; reexecução integral pendente.
+[Colab e método](98-prioridades/README.md). V1 reportada: 3425/3430, 93/98 casos, 98 elos e blocos, 294 assinaturas individuais. Cinco sufixos 0000 reextraídos do acervo histórico. V1.1 reportada em 16/12/2026: 98/98 casos, 3430/3430 controles, zero divergências. [Registro transcrito](98-prioridades/resultado_v11_reportado.json); ZIP original e confirmação do commit executado pendentes. Reprodução nacional pendente.
