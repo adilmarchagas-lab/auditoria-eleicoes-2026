@@ -42,3 +42,9 @@ jobs:
           python3 -m unittest discover -s 98-prioridades -p 'test_98.py' -v
           python3 -m json.tool 98-prioridades/catalogo.json > /dev/null
           python3 -m json.tool 98-prioridades/REPRODUCAO_98.ipynb > /dev/null
+
+      - name: Testes do motor nacional e estrutura da base R1
+        working-directory: reproducao-v1
+        run: |
+          python3 -m unittest discover -s nacional -p 'test_nacional.py' -v
+          python3 -m json.tool nacional/REPRODUCAO_NACIONAL.ipynb > /dev/null

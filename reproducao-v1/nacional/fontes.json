@@ -1,0 +1,483 @@
+{
+  "schema": "V7_REPRODUCAO_NACIONAL_V1",
+  "creditos": "Desenvolvimento Adilmar Chagas",
+  "referencia_catalogos": "Etapa 18C, FONTES.json dos lotes 01–18; valores dos 21 grupos da etapa 98 confrontados",
+  "base_sha256": "f6c47be4772e79ddd9fa4adcc772c20878370e4a0462cfa001ead69705a8198b",
+  "ac_der_sha256": "dc20a4c3b8aef01794b80efe8e143e1fbf719707e00bb0d4ba8865191dc2731d",
+  "fontes": {
+    "TO_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_TO.zip",
+      "catalogo_sha256": "0668569ed4991c96f60d4513a2d7f106e0bc43262d77ec8350242b52bedb0fe3"
+    },
+    "TO_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_TO.zip",
+      "catalogo_sha256": "d1cf284b520be7c1e27a89901eebd7f342c636e81a859d62e2f6612b2b0b3e70"
+    },
+    "SE_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_SE.zip",
+      "catalogo_sha256": "29e61f8de752ac7224b23cf93e2af7c63f5190554cdc8e95362e4578d4ff5bf3"
+    },
+    "SE_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_SE.zip",
+      "catalogo_sha256": "aeaf8b0fea9dacd86d3a2c2561f7f2c740c28a526f57eab144d7ef5d5ffc6754"
+    },
+    "MS_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_MS.zip",
+      "catalogo_sha256": "c50865b29e1d5e78d74d95402f45c417fa9763310278941257fbdbc2b492c722"
+    },
+    "MS_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_MS.zip",
+      "catalogo_sha256": "22e1b5ea46c4d9d7f0229d21fba2b5b5a4cc570fa02351eaffaa1080b26fd0cc"
+    },
+    "DF_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_DF.zip",
+      "catalogo_sha256": "133bb955c8f9113617feb1641f5128578a4f9c6599336a46439c6e3ff5a10f78"
+    },
+    "DF_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_DF.zip",
+      "catalogo_sha256": "f6c6c77a4a377c59d242336aa663e9f9b26e3e97303ece216f6c45152f6843fa"
+    },
+    "MT_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_MT.zip",
+      "catalogo_sha256": "b70d95c2d942fef485a49ee3773dbacf6fdcaee71c3122392a232366fcfd5931"
+    },
+    "MT_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_MT.zip",
+      "catalogo_sha256": "b4ed6804f1504a39c0d7a677055370cd404206f2a456973097fab6ea27617b51"
+    },
+    "RN_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_RN.zip",
+      "catalogo_sha256": "c38683a6ab9b9798cdb32367b45082947644869e18accf7ff985fe40186fcd5f"
+    },
+    "RN_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_RN.zip",
+      "catalogo_sha256": "baaf987e33696d74db5a2bcf7c12e7df4f28da6f0389250466900f20db6623cd"
+    },
+    "AL_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_AL.zip",
+      "catalogo_sha256": "c04315ba6df3aa37abaa31022304d71c158331a3b43421c88aa6ecbd0ec656c9"
+    },
+    "AL_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_AL.zip",
+      "catalogo_sha256": "137f0011b2cfed41bc20d39da60c79b38f157da809bb89486b400fcf3932701c"
+    },
+    "PI_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_PI.zip",
+      "catalogo_sha256": "97168523b817dedee8c9527ae5068e367277d286e325b7c41d6cf7175e93800b"
+    },
+    "PI_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_PI.zip",
+      "catalogo_sha256": "6efd21335b996f706b2c6a32460f49f3ceb3149f0db20cdb4958ba00773a8ddb"
+    },
+    "ES_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_ES.zip",
+      "catalogo_sha256": "8d7232aee69e5b8b8503ef6518f3251586db659975481cee40b1f59b6dc2e362"
+    },
+    "ES_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_ES.zip",
+      "catalogo_sha256": "ef2df1a8b28f63c6f8e90b4b13bffd5fc3bc7c57b740f1627c4f45e0e24449b8"
+    },
+    "PB_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_PB.zip",
+      "catalogo_sha256": "68c88f986578597d4fe970d84d928d706ea3d02c2afc207dc8a9a46444259da8"
+    },
+    "PB_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_PB.zip",
+      "catalogo_sha256": "7b79b6925ed24ebd759e7d32a2b7b7de4678d9b252ff9fa81bf5eda4019f4bfd"
+    },
+    "GO_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_GO.zip",
+      "catalogo_sha256": "1d34f8330866a43830d1aca11945cd9d8b4530293481245b6c4fa328b3446312"
+    },
+    "GO_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_GO.zip",
+      "catalogo_sha256": "a46a11989d6fc05dd39a0baf6f79484021c6f04a71f966544a46da1155c1decb"
+    },
+    "MA_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_MA.zip",
+      "catalogo_sha256": "39e6418239d6b12440d7e70f4f2493a1e921d3693e5922df7c7d3c0152fb25cf"
+    },
+    "MA_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_MA.zip",
+      "catalogo_sha256": "868424675290ad1c27b82b36cfb642d033d41344fe8123e8a73c146c9d1c8992"
+    },
+    "CE_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_CE.zip",
+      "catalogo_sha256": "00f0397e13bd18bcd5fb14a5a1cb8ec5c1366f2b5b32c4efc13762415d29fde1"
+    },
+    "CE_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_CE.zip",
+      "catalogo_sha256": "15a70f50a673f5bab2e3352c82c490debd07dcfd46fbf057d0750a3e60fed76d"
+    },
+    "AM_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_AM.zip",
+      "catalogo_sha256": "4dabfa16dacce70ec0e790120d89dde39d6bc073a1157c409366bc305c518935"
+    },
+    "AM_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_AM.zip",
+      "catalogo_sha256": "5547d9229ed4bc5d9e4764c5ed64bd32f8e624ae8954af9ec6bdc66d71e8672a"
+    },
+    "PE_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_PE.zip",
+      "catalogo_sha256": "a6a28f73f427b22facde879ff69a122a43e79eb4f0c7de6a9feb6a65f1234524"
+    },
+    "PE_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_PE.zip",
+      "catalogo_sha256": "80d70dc2b3c25c508317b4fde7a8b5c58f77c2082e09b319bc1b910fc9575528"
+    },
+    "SC_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_SC.zip",
+      "catalogo_sha256": "d094f1ea7bfe527c1e0cab2b1b92027c722b75712ad4324aa5bb9236c0ed9b45"
+    },
+    "SC_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_SC.zip",
+      "catalogo_sha256": "9633037fddf7426756d9fd340ff5e505a3c57e0af24b613da3026919cbc7d3fd"
+    },
+    "PA_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_PA.zip",
+      "catalogo_sha256": "ac734bbe80312642f69c0e4f8748e4633a7d6068763fc0b0d401d04b01f98910"
+    },
+    "PA_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_PA.zip",
+      "catalogo_sha256": "2979e566388e449796bb702868b44c8a430b4bfd48362c0114ea3e8ad77386f1"
+    },
+    "RS_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_RS.zip",
+      "catalogo_sha256": "4042bdbb0b7283429289db1caf87dc814df8fcaebd1bc45fb2b83beaa8308c71"
+    },
+    "RS_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_RS.zip",
+      "catalogo_sha256": "9713a22f9dbfc25e4bd1df20da1aa4d2652562c6c4f9ade260b4676003872f4e"
+    },
+    "PR_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_PR.zip",
+      "catalogo_sha256": "aac8c02ab4576f0d47644918cda5898794abfbaf876d8404ef40041b3feea678"
+    },
+    "PR_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_PR.zip",
+      "catalogo_sha256": "f323187518a9f62d4a0f4f84547158eee5444508439ace68d0fe737476c54731"
+    },
+    "BA_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_BA.zip",
+      "catalogo_sha256": "c9c4f0dca3df717d5c3c4be806744538fdf4e1aeda2c2d6e16a347eff47baf46"
+    },
+    "BA_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_BA.zip",
+      "catalogo_sha256": "0255368f01409019670d2e33b4b908975487239422c5393a7d052172f1318871"
+    },
+    "ZZ_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_ZZ.zip",
+      "catalogo_sha256": "689109b76ca82998944c1dad59eef467cd95821d18c229e3d0776a48d7301f43"
+    },
+    "ZZ_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_ZZ.zip",
+      "catalogo_sha256": "709757a23123d417f06222186bdc33362d6c9537c0a8e20a5d641949ffbd66ec"
+    },
+    "SP_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_SP.zip",
+      "catalogo_sha256": "36ccdb2a8a8bd8e296523e89207529655ad2398924010efc61068a42d63cf668"
+    },
+    "SP_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_SP.zip",
+      "catalogo_sha256": "27ad37f2dda35c87ca9d7c7301ae3eb6e96b017505adc9f7785f1859958bc914"
+    },
+    "MG_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_MG.zip",
+      "catalogo_sha256": "07b02ca0dfa2c2cb03ce6dd9d9f7e84e8d095ed3762427bde595e5e316232c0f"
+    },
+    "MG_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_MG.zip",
+      "catalogo_sha256": "56c1c6d7c21ac9cad75845a993ae5b3731551044f3e3eafd58e04d7dbfff3f29"
+    },
+    "RJ_1": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_RJ.zip",
+      "catalogo_sha256": "368130f8116a3771d2025663020f52cffa06e7821f8b3f30a82db8b2dbe0cbe8"
+    },
+    "RJ_2": {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_RJ.zip",
+      "catalogo_sha256": "20d906a1d6e8c24043ee3a23d753147d7620578a932f6bb93c2dc94ff4724ceb"
+    }
+  },
+  "totais": {
+    "AC_1": {
+      "vota": 0,
+      "sa": 0,
+      "total": 0
+    },
+    "AC_2": {
+      "vota": 0,
+      "sa": 0,
+      "total": 0
+    },
+    "AL_1": {
+      "vota": 1495,
+      "sa": 0,
+      "total": 1495
+    },
+    "AL_2": {
+      "vota": 1495,
+      "sa": 0,
+      "total": 1495
+    },
+    "AM_1": {
+      "vota": 2174,
+      "sa": 0,
+      "total": 2174
+    },
+    "AM_2": {
+      "vota": 2174,
+      "sa": 0,
+      "total": 2174
+    },
+    "AP_1": {
+      "vota": 0,
+      "sa": 0,
+      "total": 0
+    },
+    "AP_2": {
+      "vota": 0,
+      "sa": 0,
+      "total": 0
+    },
+    "BA_1": {
+      "vota": 7989,
+      "sa": 0,
+      "total": 7989
+    },
+    "BA_2": {
+      "vota": 7989,
+      "sa": 0,
+      "total": 7989
+    },
+    "CE_1": {
+      "vota": 4283,
+      "sa": 0,
+      "total": 4283
+    },
+    "CE_2": {
+      "vota": 4283,
+      "sa": 0,
+      "total": 4283
+    },
+    "DF_1": {
+      "vota": 1373,
+      "sa": 0,
+      "total": 1373
+    },
+    "DF_2": {
+      "vota": 1373,
+      "sa": 0,
+      "total": 1373
+    },
+    "ES_1": {
+      "vota": 2482,
+      "sa": 0,
+      "total": 2482
+    },
+    "ES_2": {
+      "vota": 2482,
+      "sa": 0,
+      "total": 2482
+    },
+    "GO_1": {
+      "vota": 2780,
+      "sa": 0,
+      "total": 2780
+    },
+    "GO_2": {
+      "vota": 2780,
+      "sa": 0,
+      "total": 2780
+    },
+    "MA_1": {
+      "vota": 3620,
+      "sa": 0,
+      "total": 3620
+    },
+    "MA_2": {
+      "vota": 3620,
+      "sa": 0,
+      "total": 3620
+    },
+    "MG_1": {
+      "vota": 9081,
+      "sa": 0,
+      "total": 9081
+    },
+    "MG_2": {
+      "vota": 9081,
+      "sa": 0,
+      "total": 9081
+    },
+    "MS_1": {
+      "vota": 1175,
+      "sa": 0,
+      "total": 1175
+    },
+    "MS_2": {
+      "vota": 1175,
+      "sa": 0,
+      "total": 1175
+    },
+    "MT_1": {
+      "vota": 1422,
+      "sa": 0,
+      "total": 1422
+    },
+    "MT_2": {
+      "vota": 1422,
+      "sa": 0,
+      "total": 1422
+    },
+    "PA_1": {
+      "vota": 4522,
+      "sa": 0,
+      "total": 4522
+    },
+    "PA_2": {
+      "vota": 4522,
+      "sa": 0,
+      "total": 4522
+    },
+    "PB_1": {
+      "vota": 2556,
+      "sa": 0,
+      "total": 2556
+    },
+    "PB_2": {
+      "vota": 2556,
+      "sa": 0,
+      "total": 2556
+    },
+    "PE_1": {
+      "vota": 4555,
+      "sa": 0,
+      "total": 4555
+    },
+    "PE_2": {
+      "vota": 4555,
+      "sa": 0,
+      "total": 4555
+    },
+    "PI_1": {
+      "vota": 2040,
+      "sa": 0,
+      "total": 2040
+    },
+    "PI_2": {
+      "vota": 2040,
+      "sa": 0,
+      "total": 2040
+    },
+    "PR_1": {
+      "vota": 5869,
+      "sa": 0,
+      "total": 5869
+    },
+    "PR_2": {
+      "vota": 5869,
+      "sa": 0,
+      "total": 5869
+    },
+    "RJ_1": {
+      "vota": 8299,
+      "sa": 0,
+      "total": 8299
+    },
+    "RJ_2": {
+      "vota": 8299,
+      "sa": 0,
+      "total": 8299
+    },
+    "RN_1": {
+      "vota": 1477,
+      "sa": 0,
+      "total": 1477
+    },
+    "RN_2": {
+      "vota": 1477,
+      "sa": 0,
+      "total": 1477
+    },
+    "RO_1": {
+      "vota": 0,
+      "sa": 0,
+      "total": 0
+    },
+    "RO_2": {
+      "vota": 0,
+      "sa": 0,
+      "total": 0
+    },
+    "RR_1": {
+      "vota": 0,
+      "sa": 0,
+      "total": 0
+    },
+    "RR_2": {
+      "vota": 0,
+      "sa": 0,
+      "total": 0
+    },
+    "RS_1": {
+      "vota": 4608,
+      "sa": 0,
+      "total": 4608
+    },
+    "RS_2": {
+      "vota": 4608,
+      "sa": 0,
+      "total": 4608
+    },
+    "SC_1": {
+      "vota": 4069,
+      "sa": 0,
+      "total": 4069
+    },
+    "SC_2": {
+      "vota": 4069,
+      "sa": 0,
+      "total": 4069
+    },
+    "SE_1": {
+      "vota": 926,
+      "sa": 0,
+      "total": 926
+    },
+    "SE_2": {
+      "vota": 926,
+      "sa": 0,
+      "total": 926
+    },
+    "SP_1": {
+      "vota": 21871,
+      "sa": 0,
+      "total": 21871
+    },
+    "SP_2": {
+      "vota": 21843,
+      "sa": 0,
+      "total": 21843
+    },
+    "TO_1": {
+      "vota": 9,
+      "sa": 0,
+      "total": 9
+    },
+    "TO_2": {
+      "vota": 9,
+      "sa": 0,
+      "total": 9
+    },
+    "ZZ_1": {
+      "vota": 1281,
+      "sa": 29,
+      "total": 1310
+    },
+    "ZZ_2": {
+      "vota": 1281,
+      "sa": 29,
+      "total": 1310
+    }
+  }
+}
