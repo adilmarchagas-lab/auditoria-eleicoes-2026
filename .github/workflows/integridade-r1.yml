@@ -1,0 +1,24 @@
+name: Conferência de integridade R1
+on:
+  push:
+    paths:
+      - 'consulta-r1/**'
+      - '.github/workflows/integridade-r1.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Conferir manifestos SHA-256 e SHA-512
+        working-directory: consulta-r1
+        run: |
+          set -eu
+          sha256sum --strict -c SHA256SUMS.txt
+          sha512sum --strict -c SHA512SUMS.txt
+          echo 'f6c47be4772e79ddd9fa4adcc772c20878370e4a0462cfa001ead69705a8198b  V7_CANDIDATOS_DADOS.zip' | sha256sum --strict -c -
+      - name: Conferir estrutura do ZIP
+        working-directory: consulta-r1
+        run: python3 VERIFICAR_BASE_V7.py V7_CANDIDATOS_DADOS.zip
