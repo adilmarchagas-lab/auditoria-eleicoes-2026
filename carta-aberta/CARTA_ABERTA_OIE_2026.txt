@@ -22,31 +22,45 @@ Portanto, 78 dias antes do primeiro turno e 99 dias antes do segundo turno das e
 
 A dimensão dessa constatação merece atenção.
 
-Dos 998.414 registros eleitorais inventariados, foram identificados:
+Dos 998.414 registros eleitorais por seção e turno inventariados, foram identificados:
 
 - 99.985 registros associados à AC URNA vencida no primeiro turno;
 - 99.957 no segundo turno;
 - Totalizando 199.942 ocorrências, distribuídas por 23 unidades da Federação e pelo exterior.
 
-Isso representa aproximadamente 20% de todo o universo inventariado.
+Isso representa 20,03% de todo o universo inventariado. Esses registros não correspondem a uma contagem de urnas físicas distintas.
 
 Nas seções do recorte original da investigação, foi registrado o comparecimento de mais de 25 milhões de eleitores no primeiro turno e mais de 26 milhões no segundo turno.
 
-Esses números representam a dimensão do universo examinado, e não uma quantidade de votos comprovadamente comprometidos.
+Esses números representam o comparecimento registrado no recorte original de 199.884 ocorrências. Não representam uma quantidade de votos comprometidos ou inválidos.
 
 Outro ponto merece especial atenção.
 
-A auditoria identificou 98 ocorrências em que os certificados individuais apresentavam uma data de início de validade posterior ao próprio vencimento da autoridade certificadora à qual estavam vinculados.
+A auditoria identificou 98 ocorrências em que os certificados individuais apresentavam uma data declarada de início de validade posterior ao próprio vencimento da autoridade certificadora à qual estavam vinculados.
 
 Essa situação exige esclarecimentos técnicos adicionais, embora a data de início de validade, isoladamente, não comprove quando esses certificados foram efetivamente emitidos.
 
-Diante dessas constatações, foi encaminhado ao Tribunal Superior Eleitoral um pedido formal de esclarecimentos.
+Nossa investigação começou com a análise de 22 seções eleitorais. Em sete delas, identificamos certificados individuais associados à AC URNA expirada. Os outros quinze estavam associados a autoridades intermediárias cujos certificados estavam vigentes nas datas eleitorais.
+
+Os sete casos iniciais foram identificados nas seguintes seções:
+
+- Ibotirama (BA), zona 173, seção 235, segundo turno;
+- Serra (ES), zona 53, seção 211, primeiro turno;
+- Santa Maria de Jetibá (ES), zona 9, seção 85, segundo turno;
+- São José de Ribamar (MA), zona 47, seção 609, segundo turno;
+- Santa Rita (PB), zona 2, seção 254, segundo turno;
+- Sarandi (RS), zona 83, seção 44, primeiro turno;
+- Franca (SP), zona 291, seção 346, primeiro turno.
+
+Em 13 de novembro de 2026, com base nesse levantamento preliminar, encaminhamos ao Tribunal Superior Eleitoral um pedido formal de informações e documentação técnica.
 
 Em 27 de novembro de 2026, a área técnica do TSE respondeu que não houve renovação nem substituição do certificado AC URNA.
 
 Informou, ainda, que o certificado foi utilizado após seu vencimento em caráter excepcional, sem que fossem identificados comprometimentos à autenticidade, à integridade ou à validação criptográfica dos arquivos produzidos pelos equipamentos.
 
-Temos, portanto, o reconhecimento do próprio Tribunal Superior Eleitoral de que houve utilização excepcional desse certificado após o vencimento.
+Temos, portanto, o reconhecimento do próprio Tribunal Superior Eleitoral de que houve utilização excepcional desse certificado após o vencimento. Essa resposta diz respeito ao uso do certificado da autoridade certificadora, não a uma validação individual das sete seções nem dos totais nacionais posteriormente identificados.
+
+Com a ampliação da investigação no Brasil e no exterior, chegamos às 199.942 ocorrências mencionadas anteriormente.
 
 Entretanto, existe uma distinção técnica fundamental que precisa ser compreendida.
 
@@ -54,7 +68,7 @@ Uma assinatura digital pode continuar matematicamente correta mesmo depois do ve
 
 Isso, por si só, não significa que todos os requisitos de validade da cadeia de certificação tenham sido atendidos.
 
-A RFC 5280, referência técnica internacional sobre certificação digital, considera, entre outros critérios, a verificação da assinatura, o prazo de validade, a situação de revogação e a identificação da autoridade emissora.
+A RFC 5280, referência técnica internacional sobre certificação digital, considera, entre outros critérios convencionais de validação de uma cadeia de certificados, a verificação da assinatura, o prazo de validade, a situação de revogação e a identificação da autoridade emissora. A política específica aplicada pelo TSE e a fundamentação da excepcionalidade são questões que ainda precisam ser esclarecidas.
 
 É justamente diante dessa distinção que apresentamos os seguintes questionamentos:
 
@@ -66,17 +80,27 @@ Quais avaliações de risco fundamentaram essa decisão?
 
 E por que foram identificados certificados individuais com início declarado de validade posterior ao vencimento da própria autoridade certificadora?
 
-Durante a investigação, foram realizadas diversas tentativas de acesso à documentação técnica indicada pelo TSE.
+Nos quatro demais quesitos da resposta, o TSE indicou o mesmo endereço eletrônico para consulta aos certificados, políticas de certificação, listas de certificados revogados e demais arquivos, sem encaminhá-los em anexo.
 
-Parte dos documentos foi recuperada. Entretanto, outros arquivos necessários à conclusão integral da auditoria não puderam ser obtidos, inclusive em razão de erros de acesso e de conexão segura.
+Apesar da solicitação formal e das diversas tentativas de acesso aos endereços indicados pelo próprio Tribunal, não conseguimos obter toda a documentação necessária para concluir integralmente a auditoria. Parte dos documentos foi recuperada por outros meios, mas persistiram erros de acesso e de conexão segura, incluindo o erro 403 (acesso negado). Em 28 de novembro de 2026, foi apresentado recurso administrativo.
 
-Essas dificuldades estão devidamente documentadas no relatório.
+Entre as etapas que não conseguimos concluir estão:
 
-É importante esclarecer que as verificações matemáticas aprofundadas das assinaturas examinadas não identificaram divergências.
+- A autenticação do certificado raiz antigo (AC RAIZ UE), que constitui a base de confiança da cadeia: o exemplar recuperado não correspondeu ao resumo digital SHA-512 publicado oficialmente;
+- A verificação histórica da revogação dos certificados: a lista recuperada da raiz antiga não abrangia as datas das eleições de 2026;
+- A validação criptográfica das assinaturas digitais dos softwares (SW/CEPESC), por falta de material suficiente para realizar essa verificação independente.
 
-Até o presente estágio da investigação, não foi comprovada fraude eleitoral, adulteração de votos ou nulidade da votação.
+Além disso, não foram recuperados 120 conteúdos auxiliares necessários à conferência dos arquivos, apesar da análise de 296 catálogos ZIP. As assinaturas sobre os resumos digitais examinados conferiram matematicamente, mas não foi possível recalcular os resumos dos conteúdos originais ausentes.
 
-O que permanece pendente é a validação independente e integral da cadeia de certificação, assim como o esclarecimento das condições que fundamentaram a utilização excepcional do certificado vencido.
+Essas limitações estão devidamente documentadas no relatório. Não significam que os arquivos sejam falsos nem demonstram bloqueio deliberado por parte do Tribunal.
+
+É importante esclarecer que as assinaturas de hardware examinadas no escopo aprofundado conferiram matematicamente. Essa constatação é distinta da validação integral da cadeia de certificação e da autenticação das assinaturas de software.
+
+Assim como a investigação não apresentou elementos suficientes para comprovar fraude, adulteração de votos ou nulidade da votação, as limitações documentais e de acesso também impediram que nossa auditoria concluísse uma validação criptográfica integral e independente dos arquivos eleitorais associados a essas ocorrências, inclusive daqueles que registram os votos.
+
+Isso não significa que os votos sejam inválidos, que nenhuma verificação dos resultados seja possível ou que a Justiça Eleitoral não tenha realizado suas próprias verificações. Significa que a validação integral pretendida por esta auditoria independente permanece pendente.
+
+O que buscamos é esclarecer a conformidade da utilização excepcional do certificado vencido e obter os elementos necessários para concluir as verificações restantes.
 
 Não buscamos antecipar conclusões.
 

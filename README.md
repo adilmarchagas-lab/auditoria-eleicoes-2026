@@ -21,7 +21,7 @@ Os identificadores legados não equivalem a certificados DER distintos. Os regis
 
 ## Carta aberta à sociedade brasileira
 
-- [Carta aberta do OIE — texto para locução e consulta pública](https://adilmarchagas-lab.github.io/auditoria-eleicoes-2026/carta-aberta/) · 16/12/2026.
+- [Carta aberta do OIE — versão integral revisada e consulta pública](https://adilmarchagas-lab.github.io/auditoria-eleicoes-2026/carta-aberta/) · 16/12/2026.
 - [Texto integral no repositório](carta-aberta/CARTA_ABERTA_OIE_2026.txt).
 
 ## Acervo e reprodução
