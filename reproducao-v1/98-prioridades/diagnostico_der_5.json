@@ -1,0 +1,68 @@
+{
+  "schema": "V7_REPRODUCAO_98_DIAGNOSTICO_DER_V1",
+  "creditos": "Desenvolvimento Adilmar Chagas",
+  "origem": "Nova leitura local dos cinco VSCs do acervo histórico 18D2; não nova aquisição TSE. SHA256/SHA512 VSC confrontados com histórico e manifesto, hash do campo original, DER delimitado, serial, datas, assinatura X.509 contra AC pública preservada.",
+  "python": "3.13.5",
+  "cryptography": "46.0.4",
+  "commit_v1": "0d681e643feafcd46bd1982223fb5d380224fdc8",
+  "ac_der_sha256": "dc20a4c3b8aef01794b80efe8e143e1fbf719707e00bb0d4ba8865191dc2731d",
+  "casos": {
+    "PE_2_25330_41_173": {
+      "cidade": "RIACHO DAS ALMAS",
+      "vsc_sha256": "e6faffb08a9e347cb3a2c03391504d2fedd6972c607aa80b3a078c5aaf9b3e50",
+      "sha256_campo_original": "17b354e1283f3345b0749cef728fa8bd7172558e42ee53f4ed5a04f8d7326b6d",
+      "sha256_der_delimitado": "2929c12306e42e57f78ab92d0a05852dc009a70ff4f9bc05ad8994f7fdb4ee0b",
+      "bytes_campo_original": 946,
+      "bytes_der": 944,
+      "bytes_adicionais_hex": "0000",
+      "serial": 3453015,
+      "elo_x509": true
+    },
+    "SP_1_64777_394_197": {
+      "cidade": "GUARULHOS",
+      "vsc_sha256": "64a000dd1558127de1153872eeb7251123568ce4c1f277dbfc86b54c9b5245d0",
+      "sha256_campo_original": "8c783265fc97a691bf02045209acf6a23920ee550246f3fe4eefe45312d7dcd2",
+      "sha256_der_delimitado": "164dec7e014748b2851be3df7bd754794b227c54ddd7b686a90253026fa9d9bd",
+      "bytes_campo_original": 946,
+      "bytes_der": 944,
+      "bytes_adicionais_hex": "0000",
+      "serial": 3452899,
+      "elo_x509": true
+    },
+    "SP_1_65471_52_47": {
+      "cidade": "ITAPETININGA",
+      "vsc_sha256": "dd267d490f5d7220fce73e026bfc19fd930781552a049a93d7201e61fe4170e6",
+      "sha256_campo_original": "83498e009ac8bcbdb1ab68e7add9b94233bfdefdfe6b6c0e4dddee389766034d",
+      "sha256_der_delimitado": "aa00778f2111908f93cc095105d9cd2d06aeea01f26b86c7e75eaabe8329b052",
+      "bytes_campo_original": 946,
+      "bytes_der": 944,
+      "bytes_adicionais_hex": "0000",
+      "serial": 3453237,
+      "elo_x509": true
+    },
+    "SP_2_64777_394_197": {
+      "cidade": "GUARULHOS",
+      "vsc_sha256": "b67651cb6d84eaf1fdf8206a99c6526baf951ed7f007ed3de80ace8c8da66e72",
+      "sha256_campo_original": "8c783265fc97a691bf02045209acf6a23920ee550246f3fe4eefe45312d7dcd2",
+      "sha256_der_delimitado": "164dec7e014748b2851be3df7bd754794b227c54ddd7b686a90253026fa9d9bd",
+      "bytes_campo_original": 946,
+      "bytes_der": 944,
+      "bytes_adicionais_hex": "0000",
+      "serial": 3452899,
+      "elo_x509": true
+    },
+    "SP_2_65471_52_47": {
+      "cidade": "ITAPETININGA",
+      "vsc_sha256": "6ba58750227aea56514d529dd9f0e0008e4dbcdfcc3d06ebcd0c7672be01557b",
+      "sha256_campo_original": "83498e009ac8bcbdb1ab68e7add9b94233bfdefdfe6b6c0e4dddee389766034d",
+      "sha256_der_delimitado": "aa00778f2111908f93cc095105d9cd2d06aeea01f26b86c7e75eaabe8329b052",
+      "bytes_campo_original": 946,
+      "bytes_der": 944,
+      "bytes_adicionais_hex": "0000",
+      "serial": 3453237,
+      "elo_x509": true
+    }
+  },
+  "distintos_der": 3,
+  "homologacao_integral": false
+}

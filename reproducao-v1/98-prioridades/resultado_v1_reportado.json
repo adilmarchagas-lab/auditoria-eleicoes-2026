@@ -1,0 +1,77 @@
+{
+  "schema": "V7_REPRODUCAO_98_V1_RESULTADO_REPORTADO",
+  "proveniencia": "Transcrição da saída Colab informada pelo executor; ZIP original não recebido.",
+  "commit_referencia": "0d681e643feafcd46bd1982223fb5d380224fdc8",
+  "data_utc": "2026-12-16T05:51:02.657275+00:00",
+  "python": "3.13.18",
+  "cryptography": "46.0.3",
+  "catalogo_sha256": "b3b16931ac2a40027a0df9727bc49a8055adc1c573f81f8f9f0cd600cdac0609",
+  "ac_der_sha256": "dc20a4c3b8aef01794b80efe8e143e1fbf719707e00bb0d4ba8865191dc2731d",
+  "ac_raiz_autenticada": false,
+  "esperados": 98,
+  "universo": 98,
+  "reproduzidos": 93,
+  "divergencias": 5,
+  "nao_concluidos": 0,
+  "controles_aprovados": 3425,
+  "controles_previstos": 3430,
+  "elos_x509": 98,
+  "blocos_hw": 98,
+  "assinaturas_arquivos": 294,
+  "hashes_inscritos": 294,
+  "certificados_historicos_distintos": 54,
+  "der_delimitados_distintos": 54,
+  "representacoes": {
+    "AMBOS": 56,
+    "CAMPO_ORIGINAL": 42
+  },
+  "sufixos": {
+    "SEM_BYTES": 56,
+    "00": 37,
+    "0000": 5
+  },
+  "pendencias": [
+    {
+      "id": "PE_2_25330_41_173",
+      "controles": [
+        "sufixo_controlado"
+      ]
+    },
+    {
+      "id": "SP_1_64777_394_197",
+      "controles": [
+        "sufixo_controlado"
+      ]
+    },
+    {
+      "id": "SP_1_65471_52_47",
+      "controles": [
+        "sufixo_controlado"
+      ]
+    },
+    {
+      "id": "SP_2_64777_394_197",
+      "controles": [
+        "sufixo_controlado"
+      ]
+    },
+    {
+      "id": "SP_2_65471_52_47",
+      "controles": [
+        "sufixo_controlado"
+      ]
+    }
+  ],
+  "zip_original": "PRIORIDADES98_20261216T054354974558.zip",
+  "zip_recebido": false,
+  "homologacao_integral": false,
+  "limites": [
+    "cadeia superior",
+    "revogação histórica",
+    "SW/CEPESC",
+    "validade dos votos",
+    "SHA integral dos ZIPs",
+    "esquema HW independente não autenticado pelo TSE",
+    "notBefore não prova emissão nem instalação"
+  ]
+}

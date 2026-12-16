@@ -86,6 +86,18 @@ def open_source(spec,local):
         size=int(m[1])
     return RangeReader(spec["url"],size,etag),{"modo":"TSE_HTTP_RANGE","url":spec["url"],"etag_observado":etag,"zip_bytes":size,"sha_integral_zip":False}
 
+# As cinco ocorrências de 2 bytes foram reextraídas do acervo histórico.
+def sufixo_confere(case,representation,vsc_sha256,refs):
+    ref=refs.get(case["id"])
+    extra=representation["bytes_adicionais_hex"]
+    if ref is None:
+        return extra in ("","00")
+    return (vsc_sha256==ref["vsc_sha256"]
+            and case["cert_sha256_historico"]==ref["sha256_campo_original"]
+            and all(representation[k]==ref[k] for k in (
+                "sha256_campo_original","sha256_der_delimitado","bytes_campo_original",
+                "bytes_der","bytes_adicionais_hex")))
+
 def process(case,z,idx,ac,source):
     raw={}; measured={}; checks={}
     for typ in FILES:
@@ -109,7 +121,8 @@ def process(case,z,idx,ac,source):
         "bytes_campo_original":len(blob),"bytes_der":len(cert_der),"bytes_adicionais_hex":extra.hex(),
         "referencia_historica":expected,
         "referencia_corresponde":"AMBOS" if field_hash==der_hash==expected else "CAMPO_ORIGINAL" if field_hash==expected else "DER_DELIMITADO" if der_hash==expected else "NENHUM"}
-    checks.update(cert_hash_historico=expected in (field_hash,der_hash),sufixo_controlado=extra in (b"",b"\x00"),
+    refs=json.loads((ROOT/"diagnostico_der_5.json").read_text(encoding="utf-8"))["casos"]
+    checks.update(cert_hash_historico=expected in (field_hash,der_hash),sufixo_controlado=sufixo_confere(case,representation,measured["vota.vsc"]["sha256"],refs),
         serial=leaf.serial_number==case["serial"],not_before=leaf.not_valid_before_utc.isoformat()==case["not_before"],
         not_after=leaf.not_valid_after_utc.isoformat()==case["not_after"],
         inicio_posterior_ac=leaf.not_valid_before_utc>ac.not_valid_after_utc,
@@ -181,7 +194,7 @@ def main():
             if isinstance(reader,RangeReader):reader.close()
     checks=[x.get("controles",{}) for x in results]
     distinct=lambda key:len({x["representacao"][key] for x in results if "representacao" in x})
-    summary={"schema":cat["schema"],"data_utc":dt.datetime.now(dt.timezone.utc).isoformat(),"python":platform.python_version(),"cryptography":cryptography.__version__,
+    summary={"schema":cat["schema"],"versao_verificador":"1.1","data_utc":dt.datetime.now(dt.timezone.utc).isoformat(),"python":platform.python_version(),"cryptography":cryptography.__version__,
       "catalogo_sha256":sha256((ROOT/"catalogo.json").read_bytes()),"ac_der_sha256":sha256(der(ac)),"ac_raiz_autenticada":False,
       "esperados":sum(len(v) for k,v in groups.items() if not a.grupo or k in a.grupo),"universo":98,
       "reproduzidos":sum(x["status"]=="REPRODUZIDO_NO_ESCOPO" for x in results),"divergencias":sum(x["status"]=="DIVERGENCIA" for x in results),

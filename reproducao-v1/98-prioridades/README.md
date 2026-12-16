@@ -10,4 +10,12 @@ A obtenção remota usa URLs oficiais no padrão dos ZIPs de totalização, sond
 
 Meta: 98/98, 3430/3430 controles, 98 elos, 98 blocos, 294 hashes inscritos e 294 assinaturas individuais. Não constitui homologação integral; não autentica a raiz, revogação, SW/CEPESC ou votos. notBefore é início declarado de validade, não prova emissão ou instalação.
 
-O Colab gera JSONs por caso, resumo, SHA256SUMS e commit. Use grupos opcionais para ensaios; não confunda lote parcial com resultado integral. Não publica arquivos brutos. Os resultados reais ainda não foram executados nesta nova etapa.
+O Colab gera JSONs por caso, resumo, SHA256SUMS e commit. Use grupos opcionais para ensaios; não confunda lote parcial com resultado integral. Não publica arquivos brutos. A execução real V1 está registrada abaixo.
+
+## Execução V1 e reconciliação DER — 16/12/2026
+
+A execução reportada do Colab obteve 93/98, 3425/3430 controles, 98 elos, 98 blocos, 294 assinaturas HW e 294 hashes inscritos, sem interrupções. Cinco casos falharam exclusivamente no controle sufixo_controlado: a V1 aceitava somente vazio ou 00. Distribuição observada: 56 sem sufixo, 37 com 00, cinco com 0000. O [registro transcrito](resultado_v1_reportado.json) não substitui o ZIP original, ainda não recebido.
+
+Os cinco VSCs foram recuperados do acervo histórico e reextraídos localmente, conferindo SHA256, SHA512, hash histórico do campo, serial, datas e assinatura X.509 contra a AC preservada. Em todos: campo 946 bytes, DER 944 bytes, sufixo exatamente 0000. São três certificados distintos. [Diagnóstico e referências congeladas](diagnostico_der_5.json). Não atribuímos uma finalidade ao sufixo, nem inferimos adulteração. Não foram reexecutadas localmente as assinaturas de conteúdo dos cinco; estas constam da execução reportada.
+
+A V1.1 não flexibiliza o sufixo genericamente. Nos cinco casos identificados, exige SHA256 VSC e coincidência dos dois hashes, dos dois comprimentos e do sufixo exato. Nos demais mantém a regra V1. O catálogo histórico permanece idêntico. Testes negativos cobrem sufixos e hashes incompatíveis. Nova execução integral V1.1 pendente; não se declara 3430/3430 até recebê-la. Todas as ressalvas anteriores permanecem.

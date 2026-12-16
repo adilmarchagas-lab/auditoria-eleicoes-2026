@@ -75,4 +75,4 @@ Testes sintéticos: `python -m unittest -v test_piloto.py`, dentro desta pasta.
 
 ## Etapa 3 — 98 prioridades
 
-[Colab e método](98-prioridades/README.md). 3430 controles previstos. Nova execução real pendente.
+[Colab e método](98-prioridades/README.md). V1 reportada: 3425/3430, 93/98 casos, 98 elos e blocos, 294 assinaturas individuais. Cinco sufixos 0000 reextraídos do acervo histórico. V1.1 fixa referências exatas; reexecução integral pendente.
