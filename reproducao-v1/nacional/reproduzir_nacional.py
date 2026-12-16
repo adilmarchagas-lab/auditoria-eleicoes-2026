@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """V7 nacional — Desenvolvimento Adilmar Chagas. Reprodução do recorte R1, não censo independente."""
-import argparse, collections, csv, datetime as dt, hashlib, io, json, os, pathlib, platform, re, sys, time, zipfile, zlib
+import argparse, collections, csv, datetime as dt, hashlib, io, json, os, pathlib, platform, re, subprocess, sys, time, zipfile, zlib
 import cryptography
 from cryptography import x509
 ROOT=pathlib.Path(__file__).resolve().parent
@@ -219,12 +219,15 @@ def main():
     if not a.so_consolidar:
         for g in selected:run_group(g,groups[g],root,a.local,ac,engine)
     res,used=consolidate(groups,root,engine,selected)
+    res["commit_executado"]=subprocess.check_output(["git","rev-parse","HEAD"],cwd=REPO,text=True).strip()
     folder=root/("EXPORT_"+str(time.time_ns()));folder.mkdir()
     atomic(folder/"RESUMO.json",json.dumps(res,ensure_ascii=False,indent=2).encode()+b"\n")
     # O ZIP exporta os checkpoints efetivamente consolidados, sem brutos eleitorais.
+    atomic(folder/"COMMIT_EXECUTADO.txt",(res["commit_executado"]+"\n").encode())
     with zipfile.ZipFile(folder/"RESULTADOS.zip","w",compression=zipfile.ZIP_DEFLATED) as z:
         z.write(folder/"RESUMO.json","RESUMO.json")
-        hashes=[sha256((folder/"RESUMO.json").read_bytes())+"  RESUMO.json"]
+        z.write(folder/"COMMIT_EXECUTADO.txt","COMMIT_EXECUTADO.txt")
+        hashes=[sha256((folder/f).read_bytes())+"  "+f for f in ("RESUMO.json","COMMIT_EXECUTADO.txt")]
         for f in used:
             n=str(f.relative_to(root));z.write(f,n);hashes.append(sha256(f.read_bytes())+"  "+n)
         z.writestr("SHA256SUMS.txt","\n".join(hashes)+"\n")
