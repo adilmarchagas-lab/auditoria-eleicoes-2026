@@ -4,6 +4,10 @@
 **Desenvolvimento Adilmar Chagas**  
 Complemento técnico V1 · 16 de dezembro de 2026
 
+## Atualização documental — etapa 18K (17/12/2026)
+
+A DPC-PC AC URNA v1, versão 1.1, recebida após o fechamento, prevê reconhecimento excepcional do certificado após o vencimento nominal para modelos legados em operação oficial (itens 4.5.2 e 6.3.2). A previsão precisa integrar a interpretação dos resultados; o vencimento isolado não demonstra ausência de autorização. O Parecer CTTI nº 388, a vigência da política, o alcance sobre novas emissões e a revogação histórica ainda estão em apuração. [Nota complementar 18K](https://github.com/adilmarchagas-lab/auditoria-eleicoes-2026/tree/main/reproducao-v1/conformidade-18k).
+
 ## 1. Conclusão e alcance
 
 A execução nacional do projeto reproduziu os 199.942 registros seção-turno previamente selecionados na edição R1 por associação à referência AC URNA expirada. O recorte inclui 99.985 registros no primeiro turno e 99.957 no segundo, 199.884 VOTA e 58 SA, distribuídos em 48 grupos UF-turno não vazios. A R1 inventariou 998.414 registros seção-turno; o presente trabalho não repetiu a seleção sobre todo esse universo nem constitui uma auditoria de todos os votos. A proporção de 20,03% refere-se ao inventário R1, não a equipamentos físicos distintos.

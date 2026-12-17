@@ -4,6 +4,10 @@
 
 Auditoria independente dos arquivos eleitorais dos dois turnos. Esta edição documenta resultados, metodologia, evidências e ressalvas. Não constitui homologação integral.
 
+## Atualização documental — etapa 18K (17/12/2026)
+
+A DPC-PC AC URNA v1, versão 1.1, recebida após o fechamento, prevê reconhecimento excepcional do certificado após o vencimento nominal para modelos legados em operação oficial (itens 4.5.2 e 6.3.2). A previsão precisa integrar a interpretação dos resultados; o vencimento isolado não demonstra ausência de autorização. O Parecer CTTI nº 388, a vigência da política, o alcance sobre novas emissões e a revogação histórica ainda estão em apuração. [Nota complementar 18K](https://github.com/adilmarchagas-lab/auditoria-eleicoes-2026/tree/main/reproducao-v1/conformidade-18k).
+
 ## Fechamento nacional — complemento V1 (16/12/2026)
 
 **199.942/199.942 registros do recorte R1 reproduzidos após reconciliação.** Execução original: 199.840 sem divergência, 102 divergências exclusivas de representação DER; 102/102 reconciliadas, zero persistentes e inconclusos. Controles históricos: 3.199.086/3.199.188. 599.884 hashes inscritos e 599.884 assinaturas de conteúdo conferentes. 48 grupos processados, 2.020 checkpoints. Não constitui homologação integral, nem verificação de todos os votos.
