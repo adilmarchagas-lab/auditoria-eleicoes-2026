@@ -1,0 +1,174 @@
+{
+  "status": "FECHAMENTO_COMPUTACIONAL_COM_RESSALVAS",
+  "turnos": {
+    "1": {
+      "A_brutos": 1,
+      "A_eventos_prioridade": 1,
+      "A_fora_dia": 4,
+      "A_secoes": 1,
+      "A_secoes_entre_mesma_sessao_principal": 0,
+      "A_secoes_entre_ou_depois": 1,
+      "A_secoes_multiplos": 0,
+      "A_secoes_pos_encerramento_principal": 0,
+      "A_secoes_prioridade": 1,
+      "A_unicos": 1,
+      "B_brutos": 0,
+      "B_fora_dia": 0,
+      "B_secoes": 0,
+      "B_secoes_entre_mesma_sessao_principal": 0,
+      "B_secoes_entre_ou_depois": 0,
+      "B_secoes_multiplos": 0,
+      "B_secoes_pos_encerramento_principal": 0,
+      "B_secoes_prioridade": 0,
+      "B_unicos": 0,
+      "SA_inventario": 31,
+      "ambas_secoes": 0,
+      "app_RED_secoes": 50,
+      "app_SA_secoes": 0,
+      "bu_bweb_CONFERE": 52,
+      "bu_rdv_REVER": 52,
+      "foco": 52,
+      "frases_sem_parse": 0,
+      "inventario": 499207,
+      "lidas": 499176,
+      "log_bweb_CONFERE": 499167,
+      "log_bweb_REVER": 9,
+      "rdv_bweb_CONFERE": 52,
+      "secoes_com_ressalva": 73,
+      "sem_registro_dia": 0,
+      "vinculo_log_nao_confere": 0
+    },
+    "2": {
+      "A_brutos": 531987,
+      "A_eventos_prioridade": 19956,
+      "A_fora_dia": 1102696,
+      "A_secoes": 497702,
+      "A_secoes_entre_mesma_sessao_principal": 0,
+      "A_secoes_entre_ou_depois": 12651,
+      "A_secoes_multiplos": 23352,
+      "A_secoes_pos_encerramento_principal": 0,
+      "A_secoes_prioridade": 12984,
+      "A_unicos": 531983,
+      "B_brutos": 212,
+      "B_eventos_prioridade": 212,
+      "B_fora_dia": 475,
+      "B_secoes": 212,
+      "B_secoes_entre_mesma_sessao_principal": 0,
+      "B_secoes_entre_ou_depois": 0,
+      "B_secoes_multiplos": 0,
+      "B_secoes_pos_encerramento_principal": 0,
+      "B_secoes_prioridade": 212,
+      "B_unicos": 212,
+      "SA_inventario": 29,
+      "ambas_secoes": 212,
+      "app_RED_secoes": 16,
+      "app_SA_secoes": 0,
+      "bu_bweb_CONFERE": 13199,
+      "bu_bweb_INCOMPLETO": 3,
+      "bu_rdv_CONFERE": 13199,
+      "bu_rdv_INCOMPLETO": 3,
+      "foco": 13202,
+      "frases_sem_parse": 0,
+      "inventario": 499207,
+      "lidas": 499178,
+      "log_bweb_CONFERE": 499171,
+      "log_bweb_REVER": 7,
+      "rdv_bweb_CONFERE": 13199,
+      "rdv_bweb_INCOMPLETO": 3,
+      "secoes_com_ressalva": 23,
+      "sem_registro_dia": 0,
+      "vinculo_log_nao_confere": 0
+    }
+  },
+  "universo": {
+    "SA": 60,
+    "VOTA": 998354,
+    "lotes": 56
+  },
+  "integridade_r3_anterior": {
+    "crc_sha256": "CONFERE",
+    "lotes": 56,
+    "produtos": 292,
+    "sha256": "19cdeee97e18a57dcca836771ee1282e969293d8dec79ff799789963d1f6e6c1",
+    "utc": "2026-12-20T08:00:13+00:00"
+  },
+  "fontes": [
+    {
+      "etapa": "R3",
+      "arquivo": "V7_18N2_RESULTADOS.zip",
+      "sha256": "19cdeee97e18a57dcca836771ee1282e969293d8dec79ff799789963d1f6e6c1",
+      "produtos": 292,
+      "verificacao": "Verificado integralmente pela N4; neste fechamento, conferidos os 56 fechamentos e agregados do Drive contra a N4, sem baixar novamente o ZIP."
+    },
+    {
+      "etapa": "N4",
+      "arquivo": "V7_18N4_REVISAO_POS_R3.zip",
+      "sha256": "45866e2dd154bdf375ba62420239829f68dc2edd99c681d1dbb3e12e850cfc77",
+      "produtos": 12,
+      "verificacao": "CRC e SHA-256 do ZIP e dos produtos verificados neste fechamento."
+    },
+    {
+      "etapa": "N5",
+      "arquivo": "V7_18N5_REVISAO_RESIDUAL.zip",
+      "sha256": "c91b5118430971d54f71df19eac17584248618cc1785265986adcc8abcec9d4e",
+      "produtos": 12,
+      "verificacao": "CRC e SHA-256 do ZIP e dos produtos verificados neste fechamento."
+    },
+    {
+      "etapa": "N6",
+      "arquivo": "V7_18N6_CRONOLOGIA_8.zip",
+      "sha256": "ae593c87e28ca919f7ae77ad42de47785027632a418251b7d062fd8f3585789c",
+      "produtos": 14,
+      "verificacao": "CRC e SHA-256 do ZIP e dos produtos verificados neste fechamento."
+    }
+  ],
+  "temporal": {
+    "classe_entre_mesma_sessao_2t_A": 39,
+    "eventos_recorte": 20169,
+    "pos_encerramento_estrito_2t_A": 0,
+    "recontagem": "CONFERE",
+    "secoes_entre_apos_2t_A": 12651,
+    "secoes_estritas_2t_A": 0
+  },
+  "normalizacao": {
+    "ajustes": 1072,
+    "bu_bweb_cargos_comuns": {
+      "CONFERE": 96
+    },
+    "bu_rdv_antes": {
+      "CONFERE": 23,
+      "REVER": 73
+    },
+    "bu_rdv_depois": {
+      "CONFERE": 96
+    },
+    "casos": 96,
+    "casos_sem_cargo_comum_adicional": 3,
+    "fonte_normativa": "https://sintse.tse.jus.br/documentos/2026/Mar/4/diario-da-justica-eletronico-tse-edicao-extraordinaria/resolucao-no-23-751-de-26-de-fevereiro-de-2026-dispoe-sobre-os-atos-gerais-do-processo-eleitoral#page=50",
+    "rdv_bweb_cargos_comuns": {
+      "CONFERE": 96
+    },
+    "regra": "Somente legenda já classificada no RDV nos cargos proporcionais; prefixo partidário de dois dígitos; nada é alterado no bruto."
+  },
+  "logs": {
+    "CONFIRMACAO_PRESIDENTE_COMPATIVEL_LOG_COMPUTADO_DIVERGE": 7,
+    "DIFERENCA_LOG_NAO_EXPLICADA": 8,
+    "URNA_EFETIVADA_COMPATIVEL_DIVERGENCIA_BRUTA_PRESERVADA": 1
+  },
+  "identidade": {
+    "RESULTADO_BU_RDV_BWEB_MESMA_URNA; REGISTROS_COMPUTADO_OUTRA_URNA; REGISTROS_OUTRA_URNA_EM_ARQUIVOS_HISTORICOS; MARCOS_TECNICOS_PRESENTES": 26
+  },
+  "residual": {
+    "casos": 8,
+    "bweb": 1831,
+    "log": 1725,
+    "diferenca": -106,
+    "mr_A": 10,
+    "fases": {
+      "INICIO_ANTES_PRIMEIRO_VOTO": 4,
+      "SEM_VOTOS_NO_FRAGMENTO": 5,
+      "APOS_ULTIMO_VOTO_SEM_ENCERRAMENTO_PREVIO": 1
+    }
+  },
+  "comprovacao": "Sem inferência causal de interferência eletromagnética ou alteração de votos. Quesitos externos em aberto. Diferenças de representação e de registros são distintas."
+}

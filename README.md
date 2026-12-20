@@ -59,3 +59,11 @@ A edição preserva os arquivos R1 sem alterar seus bytes. Para reproduzir, baix
 ## Escopo da publicação
 
 A versão de consulta não inclui o acervo privado, os oito motores históricos, as duas dependências do TSE nem os binários amostrais. Não foi atribuída licença aberta automaticamente. Correções e contribuições técnicas podem ser apresentadas nas Issues, sem divulgar dados pessoais. O relatório registra a resposta institucional do TSE de 27/11/2026; o andamento posterior do recurso não foi reconferido nesta edição.
+
+## Auditoria nacional da mídia de resultado — MR (18N.7 R2)
+
+- [Relatório técnico integrado da OIE (12 páginas)](reproducao-mr-v1/documentos/V7_18N7_RELATORIO_INTEGRADO_OIE_MR_R2.pdf) · [texto e metodologia](reproducao-mr-v1/RELATORIO.md).
+- [Acervo de reprodução MR](reproducao-mr-v1/README.md) · [dados](reproducao-mr-v1/dados/) · [verificador SHA-256 e recontagem](reproducao-mr-v1/VERIFICAR_MR.py) · [notebooks](reproducao-mr-v1/codigo/).
+- [Relatório OIE anterior, preservado](reproducao-mr-v1/documentos/Relatorio_MR_2026_vertical.pdf) · [confronto dos 28 lotes](reproducao-mr-v1/dados/COMPARACAO_OIE_UF_2T.csv).
+
+A leitura de 998.354 seções-turno VOTA identificou 497.702 seções com a mensagem A no segundo turno (99,70%) e 531.983 eventos únicos. O fechamento é computacional com ressalvas: oito casos mantêm diferenças de mensagens de LOG, não votos perdidos; causa operacional indeterminada. A publicação não certifica a eleição nem demonstra interferência ou alteração de votos. A reexecução integral requer os insumos originais; o verificador local recalcula a referência tabular e os agregados públicos.

@@ -1,0 +1,33 @@
+﻿uf;turno;municipio_tse;zona;secao;chave;item;lote;questao
+;;;0183;0175;3993401830175;1;BA1;Disponibilizar registros operacionais da seção, atas e registros de atendimento técnico e a cadeia de geração do LOG, BU, RDV e BWEB.
+;;;0183;0175;3993401830175;2;BA1;Explicar documentalmente a diferença entre o total do comparecimento BWEB e a contagem de mensagens literais de voto computado no acervo público, sem pressupor alteração de votos.
+;;;0183;0175;3993401830175;3;BA1;"Identificar as urnas original, substituta e efetivada; fornecer registro de substituição, motivo, horário técnico e eventual recuperação de resultados."
+;;;0173;0235;3565301730235;1;BA2;Disponibilizar registros operacionais da seção, atas e registros de atendimento técnico e a cadeia de geração do LOG, BU, RDV e BWEB.
+;;;0173;0235;3565301730235;2;BA2;Explicar documentalmente a diferença entre o total do comparecimento BWEB e a contagem de mensagens literais de voto computado no acervo público, sem pressupor alteração de votos.
+;;;0173;0235;3565301730235;3;BA2;"Identificar as urnas original, substituta e efetivada; fornecer registro de substituição, motivo, horário técnico e eventual recuperação de resultados."
+;;;0173;0235;3565301730235;4;BA2;"Explicar por que os fragmentos históricos de outro equipamento publicados não contêm eventos literais de voto computado; informar se há outros fragmentos e como foram preservados."
+;;;0173;0235;3565301730235;5;BA2;Esclarecer os erros de MR A/B, sua origem, diagnóstico, reinicializações, tratamento e se há evidência técnica de relação com a integridade dos registros.
+;;;0173;0235;3565301730235;6;BA2;"Esclarecer os recuos de relógio registrados; informar diferenças de relógio, inicialização e ordem física de gravação."
+;;;0047;0609;0889300470609;1;MA2;Disponibilizar registros operacionais da seção, atas e registros de atendimento técnico e a cadeia de geração do LOG, BU, RDV e BWEB.
+;;;0047;0609;0889300470609;2;MA2;Explicar documentalmente a diferença entre o total do comparecimento BWEB e a contagem de mensagens literais de voto computado no acervo público, sem pressupor alteração de votos.
+;;;0047;0609;0889300470609;3;MA2;"Identificar as urnas original, substituta e efetivada; fornecer registro de substituição, motivo, horário técnico e eventual recuperação de resultados."
+;;;0047;0609;0889300470609;4;MA2;"Explicar por que os fragmentos históricos de outro equipamento publicados não contêm eventos literais de voto computado; informar se há outros fragmentos e como foram preservados."
+;;;0047;0609;0889300470609;5;MA2;Esclarecer os erros de MR A/B, sua origem, diagnóstico, reinicializações, tratamento e se há evidência técnica de relação com a integridade dos registros.
+;;;0087;0184;5897100870184;1;RJ1;Disponibilizar registros operacionais da seção, atas e registros de atendimento técnico e a cadeia de geração do LOG, BU, RDV e BWEB.
+;;;0087;0184;5897100870184;2;RJ1;Explicar documentalmente a diferença entre o total do comparecimento BWEB e a contagem de mensagens literais de voto computado no acervo público, sem pressupor alteração de votos.
+;;;0087;0184;5897100870184;3;RJ1;"Esclarecer os recuos de relógio registrados; informar diferenças de relógio, inicialização e ordem física de gravação."
+;;;0029;0028;1603900290028;1;RN1;Disponibilizar registros operacionais da seção, atas e registros de atendimento técnico e a cadeia de geração do LOG, BU, RDV e BWEB.
+;;;0029;0028;1603900290028;2;RN1;Explicar documentalmente a diferença entre o total do comparecimento BWEB e a contagem de mensagens literais de voto computado no acervo público, sem pressupor alteração de votos.
+;;;0029;0028;1603900290028;3;RN1;"Identificar as urnas original, substituta e efetivada; fornecer registro de substituição, motivo, horário técnico e eventual recuperação de resultados."
+;;;0083;0044;8903600830044;1;RS1;Disponibilizar registros operacionais da seção, atas e registros de atendimento técnico e a cadeia de geração do LOG, BU, RDV e BWEB.
+;;;0083;0044;8903600830044;2;RS1;Explicar documentalmente a diferença entre o total do comparecimento BWEB e a contagem de mensagens literais de voto computado no acervo público, sem pressupor alteração de votos.
+;;;0083;0044;8903600830044;3;RS1;"Identificar as urnas original, substituta e efetivada; fornecer registro de substituição, motivo, horário técnico e eventual recuperação de resultados."
+;;;0083;0044;8903600830044;4;RS1;Explicar o mecanismo de duplicação/cópia dos registros entre fragmentos e se a deduplicação por igualdade de linha é adequada para esta seção.
+;;;0017;0191;8906000170191;1;RS2;Disponibilizar registros operacionais da seção, atas e registros de atendimento técnico e a cadeia de geração do LOG, BU, RDV e BWEB.
+;;;0017;0191;8906000170191;2;RS2;Explicar documentalmente a diferença entre o total do comparecimento BWEB e a contagem de mensagens literais de voto computado no acervo público, sem pressupor alteração de votos.
+;;;0017;0191;8906000170191;3;RS2;"Identificar as urnas original, substituta e efetivada; fornecer registro de substituição, motivo, horário técnico e eventual recuperação de resultados."
+;;;0017;0191;8906000170191;4;RS2;Esclarecer os erros de MR A/B, sua origem, diagnóstico, reinicializações, tratamento e se há evidência técnica de relação com a integridade dos registros.
+;;;0002;0035;7107200020035;1;SP1;Disponibilizar registros operacionais da seção, atas e registros de atendimento técnico e a cadeia de geração do LOG, BU, RDV e BWEB.
+;;;0002;0035;7107200020035;2;SP1;Explicar documentalmente a diferença entre o total do comparecimento BWEB e a contagem de mensagens literais de voto computado no acervo público, sem pressupor alteração de votos.
+;;;0002;0035;7107200020035;3;SP1;"Identificar as urnas original, substituta e efetivada; fornecer registro de substituição, motivo, horário técnico e eventual recuperação de resultados."
+;;;0002;0035;7107200020035;4;SP1;"Explicar por que os fragmentos históricos de outro equipamento publicados não contêm eventos literais de voto computado; informar se há outros fragmentos e como foram preservados."

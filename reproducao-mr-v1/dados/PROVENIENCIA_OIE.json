@@ -1,0 +1,37 @@
+{
+  "credito": "Desenvolvimento Adilmar Chagas • OIE. Relatórios anteriores da equipe OIE, com fonte declarada BRFacts e logs TSE.",
+  "documentos_originais": [
+    {
+      "arquivo": "Relatorio_MR_2026_vertical.pdf",
+      "sha256": "75c40364fe1c3ce48ae57555bfb9dfaf347e3f6fd6549a939b9aa2828f4f3775",
+      "publicado": "documentos/Relatorio_MR_2026_vertical.pdf",
+      "observacao": "Original de 09/12/2026; não substitui a edição integrada."
+    },
+    {
+      "arquivo": "MR_531987_ocorrencias_nacionais_2T_2026.pdf",
+      "sha256": "c2b9fff7c8580a108fe5e4ec75e560980739fbdb82b4fe5bcb4b0e4798d8d7ec",
+      "publicado": "Referência estruturada extraída integralmente, ZIP reconstruível em referencia/",
+      "observacao": "PDF de 5.283 páginas mantido no acervo OIE; conteúdo do inventário tabular disponibilizado."
+    }
+  ],
+  "referencia_zip": {
+    "arquivo": "V7_18N2_REFERENCIA_INVENTARIO_MR.zip",
+    "sha256": "8771e3f8722dc96fba283d634064a80bb5c793631dcd388255608b1cb7d2b548",
+    "bytes": 9296943,
+    "partes": 16
+  },
+  "comparacao": {
+    "lotes_oie": 28,
+    "lotes_conferem": 28,
+    "campos_por_lote": 3,
+    "registros_pdf": 531987,
+    "mesma_linha_arquivo": 531987,
+    "fase_diferente": 0
+  },
+  "originais_nao_republicados": [
+    "Guias de treinamento JE-Connect: não integram a demonstração empírica desta edição e não se presume autorização de redistribuição.",
+    "Acervo R3 integral e logs DAT/RDV brutos: não republicados; fonte pública TSE e hashes no acervo.",
+    "ZIPs internos N4–N6: derivados públicos selecionados, sem cronologia individual de votos nem autenticadores."
+  ],
+  "data": "2026-12-20"
+}
