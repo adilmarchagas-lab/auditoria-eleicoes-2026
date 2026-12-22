@@ -49,12 +49,26 @@ main{padding:33px 0 60px}.section-heading{margin-bottom:20px;display:flex;justif
 <div class="rule"></div><p class="label">1º turno</p><p class="prior">1 de 499.176 seções</p>
 <p class="split">A presença da mensagem não demonstra falha física da mídia nem alteração de votos.</p>
 </div></div></section>
-<nav class="navband" aria-label="Seções do portal"><div class="shell"><a href="#resultados">Visão geral</a><a href="#horarios">Horários</a><a href="#dados">Por UF</a><a href="#revisao">Revisão dos casos</a><a href="#acervo">Relatórios e código</a></div></nav>
+<nav class="navband" aria-label="Seções do portal"><div class="shell"><a href="#resultados">Visão geral</a><a href="#atualizacoes">Atualizações</a><a href="#horarios">Horários</a><a href="#dados">Por UF</a><a href="#revisao">Revisão dos casos</a><a href="#acervo">Relatórios e código</a></div></nav>
 <main class="shell" id="conteudo">
 <section id="resultados" aria-labelledby="h-resultados">
 <div class="section-heading"><div><h2 id="h-resultados">Resultados nacionais</h2><p>56 lotes, incluindo todas as unidades federativas e o exterior. Seções por turno e eventos são medidas distintas.</p></div></div>
 <div class="stat-grid"><div class="stat"><strong>998.354</strong><span>Seções-turno VOTA lidas nos dois turnos</span></div><div class="stat"><strong>531.987</strong><span>Eventos brutos A no 2º turno</span></div><div class="stat"><strong>531.983</strong><span>Eventos únicos A no 2º turno</span></div><div class="stat"><strong>212</strong><span>Seções com a mensagem B no 2º turno</span></div></div>
 <div class="note"><strong>Escopo:</strong> A = “Problema ao desmontar a MR”; B = “Falha ao desmontar mídia de resultado”. São mensagens literais encontradas nos logs. As 60 entradas SA foram inventariadas separadamente. A causa operacional permanece indeterminada.</div>
+</section>
+<section class="area" id="atualizacoes" aria-labelledby="h-atualizacoes">
+<div class="section-heading"><div><h2 id="h-atualizacoes">Atualizações da investigação</h2><p>21/12/2026 · Início da divulgação pública do módulo MR.</p></div></div>
+<div class="panel">
+<h3>Primeiro conteúdo de divulgação publicado</h3>
+<p>Em 21 de dezembro de 2026, a OIE iniciou a divulgação pública da auditoria da mídia de resultado. O relatório integrado 18N.7 R2 e seu acervo de reprodução permanecem preservados como referência documental desta etapa.</p>
+<h3 style="margin-top:1.2rem">Investigações complementares em andamento</h3>
+<ul style="padding-left:1.3rem;margin:0.7rem 0;line-height:1.65">
+<li><strong>18N.15 — Validação nacional:</strong> revalidação da rastreabilidade dos registros e das transições entre as fases GAP e VOTA nos dois turnos.</li>
+<li><strong>Censo nacional de identificadores de MR:</strong> comparação entre os dois turnos, considerando a origem dos registros, o contexto de uso e as possíveis repetições de histórico. A coincidência de identificadores, isoladamente, não comprova reutilização física da mídia.</li>
+<li><strong>Questões operacionais:</strong> investigar as condições de montagem e desmontagem da mídia, o significado das mensagens, as rotinas de recuperação e a evidência disponível sobre a integridade dos dados.</li>
+</ul>
+<div class="note"><strong>Questão central:</strong> por que a mensagem “Problema ao desmontar a MR” aparece em 99,70% das seções com log lido no segundo turno e em apenas uma seção no primeiro? A dimensão do contraste exige esclarecimento técnico verificável. Os registros, isoladamente, não demonstram alteração de votos. As análises complementares ainda não têm fechamento nacional publicado.</div>
+</div>
 </section>
 <section class="area" id="horarios" aria-labelledby="h-horas">
 <div class="section-heading"><div><h2 id="h-horas">Quando os registros aparecem?</h2><p>Distribuição por hora registrada no log. Horário do equipamento não é sinônimo de horário oficial de votação.</p></div><a href="../reproducao-mr-v1/dados/R3_HORAS.csv" download>Baixar CSV de horários ↓</a></div>
