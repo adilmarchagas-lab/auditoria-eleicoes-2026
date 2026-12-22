@@ -1,0 +1,20 @@
+{
+  "lote": "SP2",
+  "chave": "7235401800026",
+  "urna": "02327885",
+  "comparacao": "CONFERE",
+  "campos": {
+    "A_destino_VOTA2_5L5S": "4",
+    "A_dia": "1",
+    "A_dia2_principal": "1",
+    "A_entre_principal": "3",
+    "B_dia": "0",
+    "sha256_jez": "284cae63873e956c664681035b6f113b6e2f4e655c14ab17f467a1516cd780ec",
+    "sha256_logd": "1582188825fcbf75884daf25cf7686a85cae38cfe876df5d4929cbf55c30fcb3"
+  },
+  "sha256_produto": "778c3dfa3d2fa909d12b65f424eaf79ddb7189ee95d7c7302c8988e82a5bc8f8",
+  "sha256_seal": "9ee2552f9514516164be5240e66cfc4d45b86af9cfb6954efd04f5940c5b6792",
+  "sha256_zip_18n15": "21a68c1670586d5487cabac71525e266cd37e255026c13c72cbde0ebc6a3b810",
+  "sha256_18n16": "2260c8c3c92b151464b74364f90753d2559a9dc3392a3f42d60b60189ac47409",
+  "observacao": "A 18N16 congelada registrava 83/84. Conferência suplementar após o fechamento da 18N15, sem alterar o arquivo original."
+}

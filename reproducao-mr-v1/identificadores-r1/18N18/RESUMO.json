@@ -1,0 +1,43 @@
+{
+  "estado": "LEITURA_COMPLETA",
+  "flags_ocorrencias": {
+    "GERACAO_POSTERIOR_AO_REGISTRO": 9,
+    "INICIO_FORA_DA_LISTA": 2,
+    "INICIO_NAO_ASSOCIADO": 66,
+    "SOLICITACAO_AUSENTE_OU_AMBIGUA": 65
+  },
+  "fontes": {
+    "DRIVE": 972,
+    "PORTAL": 9
+  },
+  "inicio_comum_por_app": {
+    "ADH": 19,
+    "ATUE": 2,
+    "RED": 2,
+    "VPP": 224
+  },
+  "logs_conferidos": 981,
+  "logs_esperados": 981,
+  "motor_sha256": "29319f9f25af1a44a3dfd0b38969bd5efc4035813243058e28121270bed6905d",
+  "ocorrencias_conferidas": 1113,
+  "ocorrencias_esperadas": 1113,
+  "pendencias": 0,
+  "referencia_18N16_sha256": "2260c8c3c92b151464b74364f90753d2559a9dc3392a3f42d60b60189ac47409",
+  "seriais_cobertura_completa": 286,
+  "seriais_contexto_declarado_completo": 286,
+  "seriais_total": 286,
+  "tipos_por_ocorrencia": {
+    "ADH": 133,
+    "OUTRAS": 11,
+    "VOTA": 4,
+    "VPP": 965
+  },
+  "utc": "2026-12-22T11:40:19.702193+00:00",
+  "versao": "18N18_R1_20261222",
+  "vota_declarado_ambos": 0,
+  "vota_iniciado_ambos": 0,
+  "vota_iniciado_geracao_comum": 0,
+  "vota_iniciado_mesma_urna": 0,
+  "vota_iniciado_urnas_diferentes": 0,
+  "vota_turno_coerente_ambos": 0
+}

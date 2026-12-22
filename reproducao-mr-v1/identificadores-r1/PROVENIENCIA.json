@@ -1,0 +1,12 @@
+{
+  "emissao": "2026-12-22",
+  "originais_sha256": {
+    "censo": "fb5bdab55243aa676b8ec23cba006038ab715c70c3d674ebb0c56c28975c7b63",
+    "18N16": "2260c8c3c92b151464b74364f90753d2559a9dc3392a3f42d60b60189ac47409",
+    "18N18": "17c478d3884c2d632c685de01470717ed3cb73e82d2795353b46be5d65b3b2d3",
+    "18N15": "21a68c1670586d5487cabac71525e266cd37e255026c13c72cbde0ebc6a3b810"
+  },
+  "pdf_relogios_sha256": "234ff36b09bfa282a8c425947cd06c324265cae8d0b8ef4dfaa5e850534f59de",
+  "norma": "https://www.tse.jus.br/legislacao/compilada/res/2026/resolucao-no-23-751-de-26-de-fevereiro-de-2026?texto=compilado",
+  "nota": "Os originais congelados permanecem no acervo OIE. A referência 18N16 registra 83/84; o confronto suplementar verifica o 84º posteriormente. O pacote novo não altera esses arquivos. PROVAS_SEM_ID_DRIVE tem os IDs privados de arquivo removidos; seu SHA difere intencionalmente do produto original."
+}

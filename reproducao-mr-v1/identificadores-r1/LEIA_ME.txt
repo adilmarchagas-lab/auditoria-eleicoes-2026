@@ -1,0 +1,22 @@
+OIE • ACUrna / V7 • Relatório de identificadores MR nos dois turnos R1
+Desenvolvimento Adilmar Chagas • 22/12/2026
+
+1. Leia o PDF. Os dados CSV têm separador ; e campos de identificação textuais:
+   importe serial, urna e chave como texto para preservar zeros à esquerda.
+2. As pastas censo, 18N16, 18N18 e 18N15 contêm produtos selecionados da base original.
+   A prova estruturada da 18N18 teve apenas o campo de ID privado de arquivo Drive removido.
+   A lista de 42 pares preserva o estado histórico da 18N16; SP2 foi conferido depois em
+   CONFRONTO_SUPLEMENTAR_SP2.json. A lista de candidatos VOTA estritos está vazia por
+   não haver serial com início VOTA em ambos os períodos; não significa inexistência
+   de toda ocorrência VOTA ou de toda reutilização física.
+3. ADH_19.csv é a interseção dos inícios ADH nos dois períodos; RELOGIO_... contém
+   o cruzamento de recuos do material fornecido com quatro provas diretas selecionadas.
+4. Extraia a pasta e rode python verificar.py. O programa confere os hashes e
+   reconta os produtos exportados. Atesta consistência interna, não assinatura
+   eleitoral, localização física ou autenticidade material da MR. Para repetir
+   a análise a partir de arquivos brutos, consulte os originais referenciados
+   por SHA-256 em PROVENIENCIA.json e os logs públicos correspondentes.
+5. Não redistribuímos arquivos de log completos, credenciais, identificadores
+   privados de Drive ou dados de eleitor. Não há publicação automática nem
+   solicitação externa nesta entrega. Os achados permanecem sujeitos a esclarecimentos
+   normativos e documentais. Não inferem fraude ou alteração de votos.

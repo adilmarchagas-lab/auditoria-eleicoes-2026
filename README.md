@@ -68,3 +68,10 @@ A versão de consulta não inclui o acervo privado, os oito motores históricos,
 - [Relatório OIE anterior, preservado](reproducao-mr-v1/documentos/Relatorio_MR_2026_vertical.pdf) · [confronto dos 28 lotes](reproducao-mr-v1/dados/COMPARACAO_OIE_UF_2T.csv).
 
 A leitura de 998.354 seções-turno VOTA identificou 497.702 seções com a mensagem A no segundo turno (99,70%) e 531.983 eventos únicos. O fechamento é computacional com ressalvas: oito casos mantêm diferenças de mensagens de LOG, não votos perdidos; causa operacional indeterminada. A publicação não certifica a eleição nem demonstra interferência ou alteração de votos. A reexecução integral requer os insumos originais; o verificador local recalcula a referência tabular e os agregados públicos.
+
+## Relatório I — Identificadores de MR nos dois turnos (22/12/2026)
+
+- [Relatório técnico R1 (13 páginas)](reproducao-mr-v1/identificadores-r1/OIE_V7_RELATORIO_MR_ID_DOIS_TURNOS_R1.pdf) · [acervo de evidências e recontagem](reproducao-mr-v1/identificadores-r1/OIE_V7_MR_ID_DOIS_TURNOS_ACERVO_R1.zip).
+- [Metodologia, tabelas e código histórico](reproducao-mr-v1/identificadores-r1/README.md) · [Portal MR: identificadores](https://adilmarchagas-lab.github.io/auditoria-eleicoes-2026/mr/#identificadores).
+
+286 identificadores textuais comuns às janelas dos dois turnos; 285 com ao menos uma geração registrada coincidente; 19 com início de ADH associado nos dois períodos. Dois casos de ajuste explícito de relógio nos dois dias de votação foram conferidos nos logs originais. Releitura do recorte completa: 981 logs, 1.113 ocorrências; 84/84 comparações com a 18N.15 após complemento SP2. O estudo não demonstra reutilização física irregular, alteração de votos ou divergência na totalização. O relatório de códigos de erro da 18N.15 e o cruzamento posterior constituem frentes separadas.

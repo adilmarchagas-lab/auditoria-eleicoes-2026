@@ -49,7 +49,7 @@ main{padding:33px 0 60px}.section-heading{margin-bottom:20px;display:flex;justif
 <div class="rule"></div><p class="label">1º turno</p><p class="prior">1 de 499.176 seções</p>
 <p class="split">A presença da mensagem não demonstra falha física da mídia nem alteração de votos.</p>
 </div></div></section>
-<nav class="navband" aria-label="Seções do portal"><div class="shell"><a href="#resultados">Visão geral</a><a href="#atualizacoes">Atualizações</a><a href="#horarios">Horários</a><a href="#dados">Por UF</a><a href="#revisao">Revisão dos casos</a><a href="#acervo">Relatórios e código</a><a href="../#escopo">Auditoria AC Urna</a></div></nav>
+<nav class="navband" aria-label="Seções do portal"><div class="shell"><a href="#resultados">Visão geral</a><a href="#atualizacoes">Atualizações</a><a href="#identificadores">Identificadores de MR</a><a href="#horarios">Horários</a><a href="#dados">Por UF</a><a href="#revisao">Revisão dos casos</a><a href="#acervo">Relatórios e código</a><a href="../#escopo">Auditoria AC Urna</a></div></nav>
 <main class="shell" id="conteudo">
 <section id="resultados" aria-labelledby="h-resultados">
 <div class="section-heading"><div><h2 id="h-resultados">Resultados nacionais</h2><p>56 lotes, incluindo todas as unidades federativas e o exterior. Seções por turno e eventos são medidas distintas.</p></div></div>
@@ -57,18 +57,27 @@ main{padding:33px 0 60px}.section-heading{margin-bottom:20px;display:flex;justif
 <div class="note"><strong>Escopo:</strong> A = “Problema ao desmontar a MR”; B = “Falha ao desmontar mídia de resultado”. São mensagens literais encontradas nos logs. As 60 entradas SA foram inventariadas separadamente. A causa operacional permanece indeterminada.</div>
 </section>
 <section class="area" id="atualizacoes" aria-labelledby="h-atualizacoes">
-<div class="section-heading"><div><h2 id="h-atualizacoes">Atualizações da investigação</h2><p>21/12/2026 · Início da divulgação pública do módulo MR.</p></div></div>
+<div class="section-heading"><div><h2 id="h-atualizacoes">Atualizações da investigação</h2><p>22/12/2026 · Relatório I publicado; frente de códigos de erro em análise.</p></div></div>
 <div class="panel">
 <h3>Primeiro conteúdo de divulgação publicado</h3>
 <p>Em 21 de dezembro de 2026, a OIE iniciou a divulgação pública da auditoria da mídia de resultado. O relatório integrado 18N.7 R2 e seu acervo de reprodução permanecem preservados como referência documental desta etapa.</p>
-<h3 style="margin-top:1.2rem">Investigações complementares em andamento</h3>
+<h3 style="margin-top:1.2rem">Investigações complementares</h3>
 <ul style="padding-left:1.3rem;margin:0.7rem 0;line-height:1.65">
-<li><strong>18N.15 — Validação nacional:</strong> revalidação da rastreabilidade dos registros e das transições entre as fases GAP e VOTA nos dois turnos.</li>
-<li><strong>Censo nacional de identificadores de MR:</strong> comparação entre os dois turnos, considerando a origem dos registros, o contexto de uso e as possíveis repetições de histórico. A coincidência de identificadores, isoladamente, não comprova reutilização física da mídia.</li>
+<li><strong>18N.15 — Validação nacional:</strong> execução nacional concluída (56/56 lotes, 998.354 logs). A publicação específica dos códigos de erro será tratada separadamente.</li>
+<li><strong>Censo nacional de identificadores de MR:</strong> censo e releitura do recorte concluídos; <a href="#identificadores">Relatório I e acervo de reprodução publicados</a>. A coincidência de identificadores, isoladamente, não comprova reutilização física da mídia.</li>
 <li><strong>Questões operacionais:</strong> investigar as condições de montagem e desmontagem da mídia, o significado das mensagens, as rotinas de recuperação e a evidência disponível sobre a integridade dos dados.</li>
 </ul>
-<div class="note"><strong>Questão central:</strong> por que a mensagem “Problema ao desmontar a MR” aparece em 99,70% das seções com log lido no segundo turno e em apenas uma seção no primeiro? A dimensão do contraste exige esclarecimento técnico verificável. Os registros, isoladamente, não demonstram alteração de votos. As análises complementares ainda não têm fechamento nacional publicado.</div>
+<div class="note"><strong>Questão central:</strong> por que a mensagem “Problema ao desmontar a MR” aparece em 99,70% das seções com log lido no segundo turno e em apenas uma seção no primeiro? A dimensão do contraste exige esclarecimento técnico verificável. Os registros, isoladamente, não demonstram alteração de votos. A frente de identificadores tem relatório próprio; a análise dos códigos de erro e o cruzamento entre os estudos serão apresentados em documentos separados.</div>
 </div>
+</section>
+<section class="area" id="identificadores" aria-labelledby="h-identificadores">
+<div class="section-heading"><div><h2 id="h-identificadores">Relatório I — Identificadores de MR nos dois turnos</h2><p>22/12/2026 · Censo nacional, rastreabilidade, aplicativo ADH e correlação com ajustes de relógio. Edição R1.</p></div></div>
+<div class="stat-grid"><div class="stat"><strong>286</strong><span>Identificadores textuais comuns aos dois períodos</span></div><div class="stat"><strong>285</strong><span>Com horário de geração coincidente</span></div><div class="stat"><strong>19</strong><span>Com início ADH nos dois períodos</span></div><div class="stat"><strong>981/981</strong><span>Logs do recorte relidos</span></div></div>
+<div class="panel" style="margin-top:18px"><h3>Dois casos de ajuste do relógio nos dois dias de votação</h3><p class="muted" style="margin:8px 0 14px">Mesmo identificador registrado e horário de geração associado, em MT e SP; quatro eventos de ajuste explícito confirmados nos logs originais.</p>
+<div class="table-scroll"><table><thead><tr><th>UF / serial</th><th>Recuo no 1º turno</th><th>Recuo no 2º turno</th></tr></thead><tbody><tr><td>MT · 49654372</td><td>15min50s</td><td>5min35s</td></tr><tr><td>SP · 40DC0213</td><td>12min53s</td><td>12min09s</td></tr></tbody></table></div>
+<div class="note"><strong>Limite da interpretação:</strong> o art. 107 da Resolução TSE nº 23.751/2026 estabelece vedação ao uso no segundo turno das MR usadas no primeiro. Os registros requerem esclarecimentos quanto à identidade física, às finalidades auxiliares e às autorizações aplicáveis. Não comprovam por si sós descumprimento procedimental, fraude ou alteração de votos. O recorte não apresenta início VOTA associado ao mesmo serial nos dois períodos.</div>
+<div class="acervo-actions"><a class="btn onlight" href="../reproducao-mr-v1/identificadores-r1/OIE_V7_RELATORIO_MR_ID_DOIS_TURNOS_R1.pdf">Ler relatório PDF</a><a class="btn subtle" href="../reproducao-mr-v1/identificadores-r1/OIE_V7_MR_ID_DOIS_TURNOS_ACERVO_R1.zip" download>Baixar acervo R1</a><a class="btn subtle" href="../reproducao-mr-v1/identificadores-r1/OIE_V7_MR_ID_DOIS_TURNOS_CODIGO_PUBLICO_R1.zip" download>Baixar código histórico</a><a class="btn subtle" href="https://github.com/adilmarchagas-lab/auditoria-eleicoes-2026/tree/main/reproducao-mr-v1/identificadores-r1">Consultar tabelas no GitHub</a></div>
+<p class="hash" style="margin-top:14px">SHA-256 do ZIP de evidências: 660d56c475e83600f70b8cdccae71f38407ab74d93b9f5fc25f2eb095e219713</p></div>
 </section>
 <section class="area" id="horarios" aria-labelledby="h-horas">
 <div class="section-heading"><div><h2 id="h-horas">Quando os registros aparecem?</h2><p>Distribuição por hora registrada no log. Horário do equipamento não é sinônimo de horário oficial de votação.</p></div><a href="../reproducao-mr-v1/dados/R3_HORAS.csv" download>Baixar CSV de horários ↓</a></div>
