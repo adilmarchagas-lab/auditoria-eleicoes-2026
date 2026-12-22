@@ -62,6 +62,7 @@ A versão de consulta não inclui o acervo privado, os oito motores históricos,
 
 ## Auditoria nacional da mídia de resultado — MR (18N.7 R2)
 
+- [Portal público do módulo MR](https://adilmarchagas-lab.github.io/auditoria-eleicoes-2026/mr/) · [atualizações da investigação e divulgação](https://adilmarchagas-lab.github.io/auditoria-eleicoes-2026/mr/#atualizacoes).
 - [Relatório técnico integrado da OIE (12 páginas)](reproducao-mr-v1/documentos/V7_18N7_RELATORIO_INTEGRADO_OIE_MR_R2.pdf) · [texto e metodologia](reproducao-mr-v1/RELATORIO.md).
 - [Acervo de reprodução MR](reproducao-mr-v1/README.md) · [dados](reproducao-mr-v1/dados/) · [verificador SHA-256 e recontagem](reproducao-mr-v1/VERIFICAR_MR.py) · [notebooks](reproducao-mr-v1/codigo/).
 - [Relatório OIE anterior, preservado](reproducao-mr-v1/documentos/Relatorio_MR_2026_vertical.pdf) · [confronto dos 28 lotes](reproducao-mr-v1/dados/COMPARACAO_OIE_UF_2T.csv).
