@@ -1,0 +1,22 @@
+{
+  "etapa": "18N.15",
+  "versao_execucao": "18N15_R1_20261221",
+  "status": "COMPLETO",
+  "resultados_origem_sha256": "21a68c1670586d5487cabac71525e266cd37e255026c13c72cbde0ebc6a3b810",
+  "fonte_r3_sha256": "19cdeee97e18a57dcca836771ee1282e969293d8dec79ff799789963d1f6e6c1",
+  "evidencias_por_secao_origem_sha256": "6dc0eb05eb4b13996179a7b8136d8c2077a3bb6bba8ff731bfe1a7e763a9ae43",
+  "codigo_execucao_sha256": "51d2bddb3f212866881c6fafccf4c2ce3e1f0083aa2852deb655e76f6f701a60",
+  "lotes": 56,
+  "logs": 998354,
+  "sa_fora_releitura": 60,
+  "pendencias_de_leitura": 0,
+  "hashes_agregados_originais": {
+    "ADJACENCIA_EVENTOS.csv": "5c323bb254055371d0495f7494ac72dd44db4b4dbde9f9090806b1ad0f3184f3",
+    "LITERAIS_ESCOPO.csv": "0547f2ca2fc4e42ccfe049591c06ea4eb15549b1839b33574724a83273a06ca3",
+    "LITERAIS_UNICOS.csv": "e5cfbc22ffe6a4c5207fe6da21a1812999ba8b67999d59d5f03a692c00476729",
+    "SESSOES_GAP.csv": "a70fb18393446c0e24e90208b097115c83318e64a90723f0631d5bc41111785b",
+    "SESSOES_MR_METADADOS.csv": "bbe6747039a05e255fc9817bd139736476d8668dd0f1a830d743504d4f9e8821",
+    "MARCOS_OPERACIONAIS.csv": "6765b7cc22d5203a74ebfe03a8859ccbaa731a4db537194053a14ae8c01ebf21",
+    "METRICAS_POR_LOTE.csv": "d5f68cd8671a83813c1c1292b4d7706542946046170ba9ab8948786a46b7ba0e"
+  }
+}

@@ -1,0 +1,25 @@
+name: Integridade 18N.15 — Mensagens da MR
+
+on:
+  push:
+    paths:
+      - 'reproducao-mr-v1/mensagens-r1/**'
+      - '.github/workflows/integridade-mensagens-mr.yml'
+  pull_request:
+    paths:
+      - 'reproducao-mr-v1/mensagens-r1/**'
+      - '.github/workflows/integridade-mensagens-mr.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Conferir manifesto e recontar tabelas
+        run: python reproducao-mr-v1/mensagens-r1/verificar.py

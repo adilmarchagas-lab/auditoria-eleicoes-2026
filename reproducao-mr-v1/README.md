@@ -5,6 +5,7 @@ Edição pública integrada, computacionalmente concluída **com ressalvas**. Co
 
 ## Relatórios e evidências
 
+- [18N.15 R1 — Mensagens da mídia de resultado](mensagens-r1/README.md) · [PDF](mensagens-r1/OIE_V7_18N15_RELATORIO_MENSAGENS_MR_R1.pdf) · [Tabelas e recontagem](mensagens-r1/README.md#acervo-e-verificação).
 - [Relatório técnico integrado da OIE (PDF, 12 páginas)](documentos/V7_18N7_RELATORIO_INTEGRADO_OIE_MR_R2.pdf) · [versão textual](RELATORIO.md).
 - [Relatório original da equipe de 09/12/2026](documentos/Relatorio_MR_2026_vertical.pdf) · [fechamento V7 R1](documentos/V7_18N7_RELATORIO_FINAL_MR.pdf).
 - [Proveniência dos documentos OIE e correspondência](dados/PROVENIENCIA_OIE.json) · [confronto dos 28 lotes](dados/COMPARACAO_OIE_UF_2T.csv).
