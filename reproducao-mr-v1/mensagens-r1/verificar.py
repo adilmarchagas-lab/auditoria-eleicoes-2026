@@ -117,6 +117,25 @@ def verify_national():
                     key = f'{literal}_{period.lower()}_{suffix}'
                     require(int(r[key]) == scope_uf[uf, literal, period, scope_type], f'Tabela por UF divergente: {uf} {key}')
 
+    compare = rows('CONFRONTO_V7_18N15_2T.csv')
+    require(len(compare) == len({r['uf'] for r in compare}) == 28, 'Confronto com a V7 incompleto')
+    for r in compare:
+        c = by_lot[r['uf'] + '2']
+        require(r['logs_18n15'] == c['lidas'] == r['logs_v7_r3'], f"Cobertura de confronto divergente: {r['uf']}")
+        for literal in ('A','B'):
+            require(r[f'eventos_{literal}_18n15'] == c[f'{literal}_dia_turno_fonte'] == r[f'eventos_{literal}_v7_r3'],
+                    f"Confronto de {literal} divergente: {r['uf']}")
+    require(sum(int(r['secoes_A_v7_r3']) for r in compare) == 497702, 'Incidência A da V7 divergente')
+    require(sum(int(r['secoes_B_v7_r3']) for r in compare) == 212, 'Incidência B da V7 divergente')
+    integrated = ROOT.parent / 'dados' / 'COMPARACAO_OIE_UF_2T.csv'
+    if integrated.is_file():
+        with integrated.open(encoding='utf-8-sig', newline='') as stream:
+            previous = {r['uf']:r for r in csv.DictReader(stream,delimiter=';')}
+        for r in compare:
+            original = previous[r['uf']]
+            require((r['logs_v7_r3'],r['secoes_A_v7_r3'],r['secoes_B_v7_r3']) ==
+                    (original['v7_lidas'],original['v7_A'],original['v7_B']), f"Referência 18N.7 divergente: {r['uf']}")
+
     selected = [r for r in rows('SESSOES_MR_METADADOS.csv')
                 if (r['destino'],r['resultado'],r['janela'],r['app_inicio']) == ('VOTA_2T','SEM_A_FECHADA','FECHADA','VOTA')]
     require(totals(selected, ('periodo',)) == {('ENTRE_TURNOS',): 12, ('DIA_2T',): 4}, 'Contagem nacional de sessões sem A divergente')

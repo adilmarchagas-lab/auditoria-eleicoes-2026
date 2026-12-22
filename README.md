@@ -76,10 +76,10 @@ A leitura de 998.354 seções-turno VOTA identificou 497.702 seções com a mens
 
 286 identificadores textuais comuns às janelas dos dois turnos; 285 com ao menos uma geração registrada coincidente; 19 com início de ADH associado nos dois períodos. Dois casos de ajuste explícito de relógio nos dois dias de votação foram conferidos nos logs originais. Releitura do recorte completa: 981 logs, 1.113 ocorrências; 84/84 comparações com a 18N.15 após complemento SP2. O estudo não demonstra reutilização física irregular, alteração de votos ou divergência na totalização. O cruzamento com as mensagens A e B permanece uma etapa posterior.
 
-## Relatório técnico 18N.15 — Mensagens da mídia de resultado (R1)
+## Relatório técnico 18N.15 — Mensagens da mídia de resultado (R1 revisada)
 
 Validação nacional de **998.354 logs em 56 lotes**, com tabelas por UF, período, modelo e escopo do log. A edição documenta as duas exceções de adjacência da mensagem A, as 16 sessões com início do VOTA sem A após o reconhecimento da mídia e a releitura de 47 ocorrências da mensagem B.
 
-- [Relatório em PDF](reproducao-mr-v1/mensagens-r1/OIE_V7_18N15_RELATORIO_MENSAGENS_MR_R1.pdf) · [Método, resultados e quesitos técnicos](reproducao-mr-v1/mensagens-r1/README.md)
+- [Relatório em PDF](reproducao-mr-v1/mensagens-r1/OIE_V7_18N15_RELATORIO_MENSAGENS_MR_R1.pdf) · [Método, confronto com a V7 e ressalvas](reproducao-mr-v1/mensagens-r1/README.md)
 - [Ocorrências por UF](reproducao-mr-v1/mensagens-r1/dados/OCORRENCIAS_POR_UF.csv) · [Sessões GAP](reproducao-mr-v1/mensagens-r1/dados/SESSOES_GAP.csv) · [Sessões com metadados de MR](reproducao-mr-v1/mensagens-r1/dados/SESSOES_MR_METADADOS.csv)
 - [Verificador](reproducao-mr-v1/mensagens-r1/verificar.py) · [Manifesto SHA-256](reproducao-mr-v1/mensagens-r1/SHA256SUMS.txt) · [Proveniência](reproducao-mr-v1/mensagens-r1/dados/PROVENIENCIA.json)
