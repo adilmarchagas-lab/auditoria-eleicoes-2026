@@ -83,3 +83,7 @@ Validação nacional de **998.354 logs em 56 lotes**, com tabelas por UF, perío
 - [Relatório em PDF](reproducao-mr-v1/mensagens-r1/OIE_V7_18N15_RELATORIO_MENSAGENS_MR_R1.pdf) · [Método, confronto com a V7 e ressalvas](reproducao-mr-v1/mensagens-r1/README.md)
 - [Ocorrências por UF](reproducao-mr-v1/mensagens-r1/dados/OCORRENCIAS_POR_UF.csv) · [Sessões GAP](reproducao-mr-v1/mensagens-r1/dados/SESSOES_GAP.csv) · [Sessões com metadados de MR](reproducao-mr-v1/mensagens-r1/dados/SESSOES_MR_METADADOS.csv)
 - [Verificador](reproducao-mr-v1/mensagens-r1/verificar.py) · [Manifesto SHA-256](reproducao-mr-v1/mensagens-r1/SHA256SUMS.txt) · [Proveniência](reproducao-mr-v1/mensagens-r1/dados/PROVENIENCIA.json)
+
+## Complemento 18N.15 — Universo nacional A/B (23/12/2026)
+
+A recontagem de todos os períodos registrados nas fontes 18N.15 totaliza **1.635.371 registros A/B** (1.634.684 A e 687 B), incluindo 1.103.097 entre turnos e 532.195 no dia do 2T. Eventos deduplicados dentro de cada LOG.JEZ, não globalmente entre fontes; não equivalem a falhas físicas ou votos. [Nota técnica, tabela e verificador](reproducao-mr-v1/universo-r1/README.md) · [Portal MR — universo nacional](https://adilmarchagas-lab.github.io/auditoria-eleicoes-2026/mr/#universo-mensagens).
