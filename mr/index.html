@@ -49,7 +49,7 @@ main{padding:33px 0 60px}.section-heading{margin-bottom:20px;display:flex;justif
 <div class="rule"></div><p class="label">1º turno</p><p class="prior">1 de 499.176 seções</p>
 <p class="split">A presença da mensagem não demonstra falha física da mídia nem alteração de votos.</p>
 </div></div></section>
-<nav class="navband" aria-label="Seções do portal"><div class="shell"><a href="#resultados">Visão geral</a><a href="#atualizacoes">Atualizações</a><a href="#identificadores">Identificadores de MR</a><a href="#mensagens-18n15">Mensagens A e B</a><a href="#universo-mensagens">Total A/B</a><a href="#horarios">Horários</a><a href="#dados">Por UF</a><a href="#revisao">Revisão dos casos</a><a href="#acervo">Relatórios e código</a><a href="../#escopo">Auditoria AC Urna</a></div></nav>
+<nav class="navband" aria-label="Seções do portal"><div class="shell"><a href="#resultados">Visão geral</a><a href="#atualizacoes">Atualizações</a><a href="#identificadores">Identificadores de MR</a><a href="#mensagens-18n15">Mensagens A e B</a><a href="#universo-mensagens">Total A/B</a><a href="#recorrencia-mr">Recorrência</a><a href="#horarios">Horários</a><a href="#dados">Por UF</a><a href="#revisao">Revisão dos casos</a><a href="#acervo">Relatórios e código</a><a href="../#escopo">Auditoria AC Urna</a></div></nav>
 <main class="shell" id="conteudo">
 <section id="resultados" aria-labelledby="h-resultados">
 <div class="section-heading"><div><h2 id="h-resultados">Resultados nacionais</h2><p>56 lotes, incluindo todas as unidades federativas e o exterior. Seções por turno e eventos são medidas distintas.</p></div></div>
@@ -57,12 +57,13 @@ main{padding:33px 0 60px}.section-heading{margin-bottom:20px;display:flex;justif
 <div class="note"><strong>Escopo:</strong> A = “Problema ao desmontar a MR”; B = “Falha ao desmontar mídia de resultado”. São mensagens literais encontradas nos logs. As 60 entradas SA foram inventariadas separadamente. A causa operacional permanece indeterminada.</div>
 </section>
 <section class="area" id="atualizacoes" aria-labelledby="h-atualizacoes">
-<div class="section-heading"><div><h2 id="h-atualizacoes">Atualizações da investigação</h2><p>Relatório I de identificadores e relatório 18N.15 de mensagens A e B disponíveis.</p></div></div>
+<div class="section-heading"><div><h2 id="h-atualizacoes">Atualizações da investigação</h2><p>Relatórios de identificadores, mensagens A/B e recorrência nacional disponíveis.</p></div></div>
 <div class="panel">
 <h3>Primeiro conteúdo de divulgação publicado</h3>
 <p>Em 21 de dezembro de 2026, a OIE iniciou a divulgação pública da auditoria da mídia de resultado. O relatório integrado 18N.7 R2 e seu acervo de reprodução permanecem preservados como referência documental desta etapa.</p>
 <h3 style="margin-top:1.2rem">Investigações complementares</h3>
 <ul style="padding-left:1.3rem;margin:0.7rem 0;line-height:1.65">
+<li><strong>23/12/2026 — 18N.19 R1:</strong> 496.844 urnas com 2+ mensagens no recorte principal; 145 com 10+ e 664 com A e B. <a href="#recorrencia-mr">Relatório, anexos estaduais e acervo integral</a>.</li>
 <li><strong>23/12/2026 — Universo nacional:</strong> 1.635.371 registros A/B em todos os períodos. <a href="#universo-mensagens">Veja os totais e a recontagem</a>.</li>
 <li><strong>18N.15 — Validação nacional:</strong> execução concluída em 56 lotes, com 998.354 logs. <a href="#mensagens-18n15">Consultar relatório, tabelas por UF, sessões e verificação</a>.</li>
 <li><strong>Censo nacional de identificadores de MR:</strong> censo e releitura do recorte concluídos; <a href="#identificadores">Relatório I e acervo de reprodução publicados</a>. A coincidência de identificadores, isoladamente, não comprova reutilização física da mídia.</li>
@@ -97,6 +98,44 @@ main{padding:33px 0 60px}.section-heading{margin-bottom:20px;display:flex;justif
 <div class="note"><strong>Como interpretar:</strong> a contagem agrega os dois literais deduplicados por linha dentro de cada LOG.JEZ, não entre arquivos ou turnos-fonte. São registros documentados, não uma contagem de falhas físicas independentes, urnas distintas ou votos. A causa e o impacto operacional não estão determinados. A recontagem não é uma nova leitura primária dos logs.</div>
 <div class="acervo-actions"><a class="btn onlight" href="https://github.com/adilmarchagas-lab/auditoria-eleicoes-2026/blob/main/reproducao-mr-v1/universo-r1/README.md">Ler nota técnica</a><a class="btn subtle" href="../reproducao-mr-v1/universo-r1/TOTAIS_POR_PERIODO.csv" download>Baixar tabela CSV</a><a class="btn subtle" href="https://github.com/adilmarchagas-lab/auditoria-eleicoes-2026/tree/main/reproducao-mr-v1/universo-r1">Código e manifesto</a></div></div>
 </section>
+
+<section class="area" id="recorrencia-mr" aria-labelledby="h-recorrencia-mr">
+<div class="section-heading"><div><h2 id="h-recorrencia-mr">Recorrência nacional por urna — 18N.19 R1</h2><p>23/12/2026 · Relatório técnico de 37 páginas, recontagem derivada da validação 18N.15 e referência R3.</p></div></div>
+<div class="stat-grid">
+<div class="stat"><strong>499.178</strong><span>Seções e IDs BWEB distintos do 2º turno</span></div>
+<div class="stat"><strong>496.844</strong><span>Com 2+ mensagens no principal (99,53%)</span></div>
+<div class="stat"><strong>145</strong><span>Com 10+ mensagens no principal</span></div>
+<div class="stat"><strong>664</strong><span>Com ambas as mensagens A e B</span></div>
+</div>
+<div class="panel" style="margin-top:18px">
+<h3>Ocorrências no equipamento principal: entre turnos e dia do 2º turno</h3><p style="margin-top:8px">São 1.622.680 mensagens A e 676 B (1.623.356 no total). Há 14 urnas com 15 ou mais mensagens, três com 20 ou mais e 11 com pelo menos duas mensagens B. A atribuição é feita ao ID principal BWEB; cópias históricas e outros períodos ficam fora desse ranking.</p>
+<div class="table-scroll" style="margin-top:14px"><table><thead><tr><th>UF</th><th>Município (cód. TSE)</th><th>Zona</th><th>Seção</th><th>Urna BWEB</th><th>A</th><th>B</th><th>Total</th></tr></thead><tbody><tr><td>BA</td><td>38490</td><td>0004</td><td>0199</td><td>02352650</td><td>24</td><td>0</td><td>24</td></tr><tr><td>SP</td><td>69671</td><td>0183</td><td>0042</td><td>02330250</td><td>22</td><td>0</td><td>22</td></tr><tr><td>PR</td><td>74969</td><td>0203</td><td>0132</td><td>02266448</td><td>20</td><td>0</td><td>20</td></tr><tr><td>MT</td><td>98930</td><td>0043</td><td>0307</td><td>02002878</td><td>17</td><td>0</td><td>17</td></tr><tr><td>PR</td><td>76074</td><td>0034</td><td>0088</td><td>02090816</td><td>17</td><td>0</td><td>17</td></tr></tbody></table></div>
+<p style="margin-top:8px" class="muted"><small>Maiores concentrações do recorte principal; empates preservados no relatório. Todos os identificadores são mantidos como texto nos arquivos.</small></p>
+<div class="note"><strong>Somente o dia do segundo turno:</strong> 21.884 urnas principais registraram 2+ mensagens e 210 tiveram A e B. No log completo da seção, que pode conter históricos de outros equipamentos, são 23.554 seções com 2+ e 212 com A e B. Os números não são intercambiáveis.</div>
+<h3 style="margin-top:22px">Consolidado por UF e exterior</h3>
+<details style="margin-top:10px"><summary style="color:var(--teal-dark);cursor:pointer;font-weight:650">Consultar as 28 unidades — contagens e incidência por recorte</summary><div class="table-scroll" style="margin-top:12px"><table><thead><tr><th>UF</th><th>Lidas</th><th>2+ principal</th><th>A e B principal</th><th>10+ principal</th><th>2+ no dia, principal</th><th>A e B no dia, principal</th><th>A+B principal</th></tr></thead><tbody><tr><th scope="row">AC</th><td>2.270</td><td>2.267</td><td>0</td><td>1</td><td>82</td><td>0</td><td>7.002</td></tr><tr><th scope="row">AL</th><td>7.101</td><td>7.072</td><td>21</td><td>1</td><td>333</td><td>6</td><td>22.249</td></tr><tr><th scope="row">AM</th><td>8.157</td><td>8.078</td><td>8</td><td>5</td><td>298</td><td>2</td><td>25.338</td></tr><tr><th scope="row">AP</th><td>1.914</td><td>1.910</td><td>0</td><td>0</td><td>83</td><td>0</td><td>4.269</td></tr><tr><th scope="row">BA</th><td>35.476</td><td>35.259</td><td>54</td><td>18</td><td>2.141</td><td>20</td><td>116.939</td></tr><tr><th scope="row">CE</th><td>23.765</td><td>23.686</td><td>24</td><td>8</td><td>1.038</td><td>9</td><td>73.146</td></tr><tr><th scope="row">DF</th><td>6.969</td><td>6.954</td><td>4</td><td>3</td><td>383</td><td>3</td><td>21.917</td></tr><tr><th scope="row">ES</th><td>9.844</td><td>9.792</td><td>12</td><td>0</td><td>399</td><td>5</td><td>40.415</td></tr><tr><th scope="row">GO</th><td>15.686</td><td>15.625</td><td>11</td><td>4</td><td>696</td><td>3</td><td>49.318</td></tr><tr><th scope="row">MA</th><td>18.093</td><td>17.984</td><td>16</td><td>10</td><td>870</td><td>4</td><td>55.677</td></tr><tr><th scope="row">MG</th><td>52.062</td><td>51.897</td><td>47</td><td>12</td><td>2.133</td><td>10</td><td>160.946</td></tr><tr><th scope="row">MS</th><td>7.106</td><td>7.062</td><td>14</td><td>3</td><td>246</td><td>5</td><td>21.345</td></tr><tr><th scope="row">MT</th><td>8.287</td><td>8.257</td><td>11</td><td>2</td><td>371</td><td>3</td><td>25.570</td></tr><tr><th scope="row">PA</th><td>20.827</td><td>20.632</td><td>56</td><td>11</td><td>1.040</td><td>22</td><td>67.174</td></tr><tr><th scope="row">PB</th><td>10.712</td><td>10.665</td><td>14</td><td>3</td><td>451</td><td>2</td><td>33.115</td></tr><tr><th scope="row">PE</th><td>21.418</td><td>21.347</td><td>44</td><td>4</td><td>1.018</td><td>13</td><td>67.972</td></tr><tr><th scope="row">PI</th><td>10.225</td><td>10.131</td><td>12</td><td>2</td><td>425</td><td>1</td><td>30.320</td></tr><tr><th scope="row">PR</th><td>27.142</td><td>27.013</td><td>29</td><td>10</td><td>1.215</td><td>8</td><td>88.248</td></tr><tr><th scope="row">RJ</th><td>37.675</td><td>37.505</td><td>42</td><td>11</td><td>1.671</td><td>8</td><td>134.931</td></tr><tr><th scope="row">RN</th><td>8.115</td><td>8.088</td><td>1</td><td>3</td><td>367</td><td>0</td><td>27.649</td></tr><tr><th scope="row">RO</th><td>4.698</td><td>4.673</td><td>0</td><td>0</td><td>148</td><td>0</td><td>15.686</td></tr><tr><th scope="row">RR</th><td>1.519</td><td>1.438</td><td>0</td><td>0</td><td>63</td><td>0</td><td>3.684</td></tr><tr><th scope="row">RS</th><td>27.547</td><td>27.449</td><td>23</td><td>7</td><td>891</td><td>7</td><td>111.651</td></tr><tr><th scope="row">SC</th><td>17.326</td><td>17.239</td><td>30</td><td>2</td><td>584</td><td>9</td><td>53.475</td></tr><tr><th scope="row">SE</th><td>5.923</td><td>5.882</td><td>7</td><td>1</td><td>248</td><td>1</td><td>18.463</td></tr><tr><th scope="row">SP</th><td>103.656</td><td>103.290</td><td>183</td><td>24</td><td>4.479</td><td>68</td><td>329.298</td></tr><tr><th scope="row">TO</th><td>4.384</td><td>4.379</td><td>0</td><td>0</td><td>137</td><td>0</td><td>13.642</td></tr><tr><th scope="row">ZZ</th><td>1.281</td><td>1.270</td><td>1</td><td>0</td><td>74</td><td>1</td><td>3.917</td></tr><tr><th scope="row">TOTAL</th><td>499.178</td><td>496.844</td><td>664</td><td>145</td><td>21.884</td><td>210</td><td>1.623.356</td></tr></tbody></table></div></details>
+<div class="note amber"><strong>Limites e perguntas técnicas:</strong> mensagens registradas não equivalem automaticamente a falhas independentes, mídias danificadas ou alteração de votos. Sete registros de reconciliação LOG/BWEB integram as ressalvas. O relatório questiona a recorrência, os critérios de recuperação e os controles de integridade; não estabelece causa ou impacto eleitoral.</div>
+<div class="acervo-actions">
+<a class="btn onlight" href="../reproducao-mr-v1/recorrencia-r1/OIE_V7_18N19_RELATORIO_RECORRENCIA_MR_R1.pdf">Abrir relatório PDF</a>
+<button class="btn subtle" id="baixar-acervo-recorrencia" type="button">Baixar acervo integral ZIP (48,4 MiB)</button>
+<a class="btn subtle" href="https://github.com/adilmarchagas-lab/auditoria-eleicoes-2026/tree/main/reproducao-mr-v1/recorrencia-r1">Acervo no GitHub</a>
+</div>
+<p id="progresso-acervo-recorrencia" aria-live="polite" role="status" class="muted" style="font-size:.9rem;margin-top:9px"></p>
+<p style="font-size:.86rem;margin-top:8px">O ZIP é reconstruído no navegador, a partir de 25 partes verificadas por SHA-256. Se o download não funcionar, <a href="https://github.com/adilmarchagas-lab/auditoria-eleicoes-2026/blob/main/reproducao-mr-v1/recorrencia-r1/README.md">veja a reconstrução com Python</a>.</p>
+<ul class="download-list">
+<li><a href="../reproducao-mr-v1/recorrencia-r1/dados/CONSOLIDADO_UF.csv" download>Consolidado de todos os estados e exterior</a><small>CSV</small></li>
+<li><a href="../reproducao-mr-v1/recorrencia-r1/dados/ALTA_RECORRENCIA_10MAIS.csv" download>145 urnas com dez ou mais mensagens</a><small>CSV</small></li>
+<li><a href="../reproducao-mr-v1/recorrencia-r1/dados/AMBOS_A_B_PRINCIPAL.csv" download>664 urnas com A e B</a><small>CSV</small></li>
+<li><a href="../reproducao-mr-v1/recorrencia-r1/dados/B_2MAIS_PRINCIPAL.csv" download>11 urnas com duas ou mais B</a><small>CSV</small></li>
+<li><a href="../reproducao-mr-v1/recorrencia-r1/dados/AMBOS_A_B_DIA2_PRINCIPAL.csv" download>210 urnas com A e B no dia do 2º turno</a><small>CSV · principal</small></li>
+<li><a href="../reproducao-mr-v1/recorrencia-r1/dados/ALTA_RECORRENCIA_DIA2_PRINCIPAL_10MAIS.csv" download>33 urnas com 10+ no dia do 2º turno</a><small>CSV · principal</small></li>
+<li><a href="../reproducao-mr-v1/recorrencia-r1/dados/RESSALVAS_LOG_BWEB.csv" download>Sete ressalvas de reconciliação LOG/BWEB</a><small>CSV</small></li>
+<li><a href="../reproducao-mr-v1/recorrencia-r1/verificar.py" download>Verificador e recontagem</a><small>Python</small></li>
+<li><a href="../reproducao-mr-v1/recorrencia-r1/PARTES.json" download>Manifesto do ZIP original</a><small>JSON</small></li>
+</ul>
+<p class="hash">SHA-256 do ZIP integral: <code>a8a0a6051068f6c403227947f08bdd62c02f66d85e29e2f1b9d9903499e55dd2</code></p>
+</div>
+</section>
 <section class="area" id="horarios" aria-labelledby="h-horas">
 <div class="section-heading"><div><h2 id="h-horas">Quando os registros aparecem?</h2><p>Distribuição por hora registrada no log. Horário do equipamento não é sinônimo de horário oficial de votação.</p></div><a href="../reproducao-mr-v1/dados/R3_HORAS.csv" download>Baixar CSV de horários ↓</a></div>
 <div class="panel">
@@ -126,6 +165,7 @@ main{padding:33px 0 60px}.section-heading{margin-bottom:20px;display:flex;justif
 </section>
 <section id="acervo" class="area" aria-labelledby="h-acervo"><div class="section-heading"><div><h2 id="h-acervo">Relatórios, evidências e reprodução</h2><p>Consulte as fontes e os materiais estruturados para verificação independente.</p></div></div>
 <div class="files-grid">
+<article class="file feature"><div><h3>Recorrência nacional MR — 18N.19 R1</h3><p>37 páginas; ranking por urna, presença conjunta A/B, consolidado UF e acervo integral de 52 arquivos.</p></div><a href="#recorrencia-mr">Consultar relatório e baixar acervo ↗</a></article>
 <article class="file feature"><div><h3>Relatório técnico integrado — R2</h3><p>Edição da OIE, 20/12/2026. Metodologia, resultados nacionais, análise temporal, revisão dos casos e limites do estudo. PDF, 12 páginas.</p></div><a href="../reproducao-mr-v1/documentos/V7_18N7_RELATORIO_INTEGRADO_OIE_MR_R2.pdf">Abrir relatório PDF ↗</a></article>
 <article class="file"><div><h3>Relatório original da equipe</h3><p>Documento de 09/12/2026, preservado e confrontado com os novos resultados.</p></div><a href="../reproducao-mr-v1/documentos/Relatorio_MR_2026_vertical.pdf">Abrir relatório original ↗</a></article>
 <article class="file"><div><h3>Fechamento técnico anterior — R1</h3><p>Registro de consolidação da etapa V7 18N.7.</p></div><a href="../reproducao-mr-v1/documentos/V7_18N7_RELATORIO_FINAL_MR.pdf">Consultar fechamento R1 ↗</a></article>
@@ -184,5 +224,52 @@ function renderPhases(){
 renderHours();renderUF();renderPhases();
 })();
 </script>
+
+<script>
+(function(){
+  "use strict";
+  const button=document.getElementById("baixar-acervo-recorrencia");
+  const status=document.getElementById("progresso-acervo-recorrencia");
+  if(!button||!status) return;
+  const base=new URL("../reproducao-mr-v1/recorrencia-r1/",document.baseURI);
+  const expected="a8a0a6051068f6c403227947f08bdd62c02f66d85e29e2f1b9d9903499e55dd2";
+  const size=50740018;
+  const file="OIE_V7_18N19_ACERVO_RECORRENCIA_MR_R1.zip";
+  async function sha256(bytes){return Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",bytes)),v=>v.toString(16).padStart(2,"0")).join("");}
+  button.addEventListener("click",async function(){
+    button.disabled=true;
+    status.textContent="Verificando manifesto…";
+    try{
+      if(!globalThis.crypto?.subtle) throw new Error("Verificação criptográfica indisponível neste navegador.");
+      const response=await fetch(new URL("PARTES.json",base),{cache:"no-store"});
+      if(!response.ok) throw new Error("Não foi possível obter o manifesto.");
+      const manifest=await response.json();
+      if(manifest.bytes!==size||manifest.sha256!==expected||manifest.arquivo!==file||manifest.partes.length!==25) throw new Error("Manifesto divergente.");
+      const all=new Uint8Array(size);
+      let offset=0;
+      for(let i=0;i<manifest.partes.length;i++){
+        const part=manifest.partes[i];
+        if(part.arquivo!=="partes/acervo.zip.part-"+String(i).padStart(2,"0")) throw new Error("Ordem de partes divergente.");
+        const res=await fetch(new URL(part.arquivo,base));
+        if(!res.ok) throw new Error("Parte "+(i+1)+" indisponível.");
+        const data=new Uint8Array(await res.arrayBuffer());
+        if(data.byteLength!==part.bytes||offset+data.byteLength>size||await sha256(data)!==part.sha256) throw new Error("Integridade da parte "+(i+1)+" não confere.");
+        all.set(data,offset);offset+=data.byteLength;
+        status.textContent="Verificadas "+(i+1)+"/25 partes — "+Math.round(offset/size*100)+"%.";
+      }
+      status.textContent="Verificando SHA-256 integral…";
+      if(offset!==size||await sha256(all)!==expected) throw new Error("SHA-256 do acervo não confere.");
+      const link=document.createElement("a");
+      const url=URL.createObjectURL(new Blob([all],{type:"application/zip"}));
+      link.href=url;link.download=file;document.body.appendChild(link);link.click();link.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),60000);
+      status.textContent="ZIP íntegro. Download solicitado ao navegador.";
+    }catch(e){
+      status.textContent="Não foi possível concluir o download verificado. "+(e instanceof Error?e.message:"Tente novamente.")+" Consulte as instruções de reconstrução com Python.";
+    }finally{button.disabled=false;}
+  });
+})();
+</script>
+
 </body>
 </html>

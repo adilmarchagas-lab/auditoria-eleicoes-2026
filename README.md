@@ -87,3 +87,11 @@ Validação nacional de **998.354 logs em 56 lotes**, com tabelas por UF, perío
 ## Complemento 18N.15 — Universo nacional A/B (23/12/2026)
 
 A recontagem de todos os períodos registrados nas fontes 18N.15 totaliza **1.635.371 registros A/B** (1.634.684 A e 687 B), incluindo 1.103.097 entre turnos e 532.195 no dia do 2T. Eventos deduplicados dentro de cada LOG.JEZ, não globalmente entre fontes; não equivalem a falhas físicas ou votos. [Nota técnica, tabela e verificador](reproducao-mr-v1/universo-r1/README.md) · [Portal MR — universo nacional](https://adilmarchagas-lab.github.io/auditoria-eleicoes-2026/mr/#universo-mensagens).
+
+
+## Relatório 18N.19 R1 — Recorrência nacional de MR (23/12/2026)
+
+Recontagem de 499.178 seções/IDs BWEB distintos do 2º turno. No principal, nos períodos entre turnos e dia 2T: **496.844 urnas com 2+ mensagens, 145 com 10+, 664 com A e B**. Somente no dia do segundo turno, são 21.884 com 2+ e 210 com A e B no principal. As contagens não são falhas independentes nem demonstram alteração de votos.
+
+- [Portal MR — recorrência nacional](https://adilmarchagas-lab.github.io/auditoria-eleicoes-2026/mr/#recorrencia-mr)
+- [Relatório técnico (37 páginas)](reproducao-mr-v1/recorrencia-r1/OIE_V7_18N19_RELATORIO_RECORRENCIA_MR_R1.pdf) · [acervo, tabelas por UF e reprodução](reproducao-mr-v1/recorrencia-r1/README.md).

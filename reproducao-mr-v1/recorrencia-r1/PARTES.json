@@ -1,0 +1,132 @@
+{
+  "arquivo": "OIE_V7_18N19_ACERVO_RECORRENCIA_MR_R1.zip",
+  "bytes": 50740018,
+  "sha256": "a8a0a6051068f6c403227947f08bdd62c02f66d85e29e2f1b9d9903499e55dd2",
+  "partes": [
+    {
+      "arquivo": "partes/acervo.zip.part-00",
+      "bytes": 2097152,
+      "sha256": "7e87fbebc2119d333feee7b008a8af1e08e93b5586a1e2d652bb8cbf74c973e8"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-01",
+      "bytes": 2097152,
+      "sha256": "fbb97e900945ae10816917371fb784b9d7985b8ab6f3e74f840793a1b1c7d5b4"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-02",
+      "bytes": 2097152,
+      "sha256": "6f491646131034d3486aead2814d21a8e938ae44c87deeb4cdb891ec38b21d88"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-03",
+      "bytes": 2097152,
+      "sha256": "623b5b4b8559343c7bbce1d143555a578312bdb6db4d44887f3686a30dcb41eb"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-04",
+      "bytes": 2097152,
+      "sha256": "410eb6fbed263cd76c35b17aedb3f7e8ce66e7cff9e7f04f348740c58181cfab"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-05",
+      "bytes": 2097152,
+      "sha256": "b75f023f6e329926a97b2ce88d2f66382549c32603cb0486d94c073927c57332"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-06",
+      "bytes": 2097152,
+      "sha256": "ecec6d356ee04d69bd3160af107e2c01e38ccf32950ec37977f6567fc859059c"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-07",
+      "bytes": 2097152,
+      "sha256": "c34f9e8145c1b29f207e326d8a782ced9eb83af97294af429bd45c983f4ddc4a"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-08",
+      "bytes": 2097152,
+      "sha256": "b9a7ea8a8b3ccd7ea5548ea9f2660ba8818a32154e285679ef85dedd1db1b929"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-09",
+      "bytes": 2097152,
+      "sha256": "44a3322691877058e1d3a7300092acef7ff44caa10ce182bdc21cb35a83e0a53"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-10",
+      "bytes": 2097152,
+      "sha256": "caef69370865bb3e39c334946ebc345ce42bb82527dd9642c6c8e4ef7cc00d03"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-11",
+      "bytes": 2097152,
+      "sha256": "340ff6ad15ae856d511e20eb5b7feeda5425374c2b7845b0834cfb3b1975d7c3"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-12",
+      "bytes": 2097152,
+      "sha256": "dedeedfebfad95a50402d7b345f1aba48f7d7943640df4bae2783fd3554c54ec"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-13",
+      "bytes": 2097152,
+      "sha256": "ab21b602cd59d9b3d81dca1b57049d1824d73f8f7d986efd0da8fbc73fdd0a7e"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-14",
+      "bytes": 2097152,
+      "sha256": "ff02addbb921690c1667275ec3b1582562e3f29a1018a15bbc4cf558d6f8dd5f"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-15",
+      "bytes": 2097152,
+      "sha256": "d79c60af1ef304b4193706bc3f7251941ef33f64878bf2c45e8471c1f9705e9d"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-16",
+      "bytes": 2097152,
+      "sha256": "6e12ec67eab30fcea10ee2e5265b8ad3a0115316720419de29d5a975fedde867"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-17",
+      "bytes": 2097152,
+      "sha256": "a614245b65c0aa392d0766e2e22d85d881836deeef388ac8b7d96b8cd75e83ef"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-18",
+      "bytes": 2097152,
+      "sha256": "8023ff399dc4456cf90dc5701153ba3b3a9d5043d1ec4047565cb29e118050ee"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-19",
+      "bytes": 2097152,
+      "sha256": "2780aac7ad23cead3b9adc43e8d12adc143ffa145a3686c4cc2d5284ad7cae69"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-20",
+      "bytes": 2097152,
+      "sha256": "28cc824d3cc5af820dad79721f21b65d731d58a3d2c110edf8ec139a4253003d"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-21",
+      "bytes": 2097152,
+      "sha256": "a44e10dbc14b3061237d0d6953926dba3691250adef0c89e3e8dc46302590d57"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-22",
+      "bytes": 2097152,
+      "sha256": "50046245c03c5688e6725b0a3b2701de344c1e15ec108f6bf0b1764010decdba"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-23",
+      "bytes": 2097152,
+      "sha256": "aa999f7da96a1054cf4c7f945c50f310245e5a7de4c47b982658984c04b5dc88"
+    },
+    {
+      "arquivo": "partes/acervo.zip.part-24",
+      "bytes": 408370,
+      "sha256": "efe86b20e6dca1ba83667e67e19bb4896b187693da831f50296d33ad8ba66d08"
+    }
+  ]
+}

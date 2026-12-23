@@ -5,6 +5,7 @@ Edição pública integrada, computacionalmente concluída **com ressalvas**. Co
 
 ## Relatórios e evidências
 
+- [18N.19 R1 — Recorrência nacional de MR (23/12/2026)](recorrencia-r1/README.md) · [PDF de 37 páginas](recorrencia-r1/OIE_V7_18N19_RELATORIO_RECORRENCIA_MR_R1.pdf) · [Consolidado UF](recorrencia-r1/dados/CONSOLIDADO_UF.csv) · [Verificador](recorrencia-r1/verificar.py).
 - [Complemento 18N.15 — Universo nacional A/B em todos os períodos (23/12/2026)](universo-r1/README.md) · [tabela de totais](universo-r1/TOTAIS_POR_PERIODO.csv) · [recontagem verificável](universo-r1/verificar.py).
 - [18N.15 R1 revisada — Mensagens da mídia de resultado](mensagens-r1/README.md) · [PDF](mensagens-r1/OIE_V7_18N15_RELATORIO_MENSAGENS_MR_R1.pdf) · [Tabelas e recontagem](mensagens-r1/README.md#acervo-e-verificação).
 - [Relatório técnico integrado da OIE (PDF, 12 páginas)](documentos/V7_18N7_RELATORIO_INTEGRADO_OIE_MR_R2.pdf) · [versão textual](RELATORIO.md).
