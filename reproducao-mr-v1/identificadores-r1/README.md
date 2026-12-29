@@ -4,6 +4,10 @@
 
 Complemento independente ao relatório integrado 18N.7 R2. O estudo de identificadores, a análise de códigos de erro e o futuro cruzamento são documentos distintos.
 
+## Complemento de 29/12/2026 — votação presidencial
+
+[Relatório complementar R1, tabelas de 924 seções e consolidação por UF](../identificadores-votacao-r1/README.md). Cruzamento tabular com a V04B dos dois turnos; 42 pares de serial coincidente, 389 seções com votação nominal individualizada de todos os candidatos no 1T e 535 pendentes desse detalhamento. Complemento distinto do censo e da análise de mensagens A/B.
+
 ## Arquivos para consulta e reprodução
 
 - [Relatório técnico PDF (13 páginas)](OIE_V7_RELATORIO_MR_ID_DOIS_TURNOS_R1.pdf)

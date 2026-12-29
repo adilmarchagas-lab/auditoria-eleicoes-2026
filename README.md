@@ -76,6 +76,12 @@ A leitura de 998.354 seções-turno VOTA identificou 497.702 seções com a mens
 
 286 identificadores textuais comuns às janelas dos dois turnos; 285 com ao menos uma geração registrada coincidente; 19 com início de ADH associado nos dois períodos. Dois casos de ajuste explícito de relógio nos dois dias de votação foram conferidos nos logs originais. Releitura do recorte completa: 981 logs, 1.113 ocorrências; 84/84 comparações com a 18N.15 após complemento SP2. O estudo não demonstra reutilização física irregular, alteração de votos ou divergência na totalização. O cruzamento com as mensagens A e B permanece uma etapa posterior.
 
+## Relatório complementar — Identificadores de MR × votação presidencial (29/12/2026)
+
+**924 seções distintas** cruzadas com as tabelas derivadas da V04B nos dois turnos, incluindo os **42 pares** publicados com serial textual coincidente. O acervo reúne os votos por seção, a consolidação territorial e o detalhamento nominal do 1T em 389 seções (535 pendentes). O cruzamento não demonstra reutilização física da mídia nem alteração de votos.
+
+- [Relatório PDF (8 páginas)](reproducao-mr-v1/identificadores-votacao-r1/OIE_Relatorio_MR_Identificadores_Votacao_Dois_Turnos_R1.pdf) · [Tabelas e evidências ZIP](reproducao-mr-v1/identificadores-votacao-r1/OIE_MR_ID_VOTACAO_DOIS_TURNOS_BASES_R1.zip) · [Metodologia, fontes e manifesto](reproducao-mr-v1/identificadores-votacao-r1/README.md) · [Portal MR](https://adilmarchagas-lab.github.io/auditoria-eleicoes-2026/mr/#identificadores-votacao).
+
 ## Relatório técnico 18N.15 — Mensagens da mídia de resultado (R1 revisada)
 
 Validação nacional de **998.354 logs em 56 lotes**, com tabelas por UF, período, modelo e escopo do log. A edição documenta as duas exceções de adjacência da mensagem A, as 16 sessões com início do VOTA sem A após o reconhecimento da mídia e a releitura de 47 ocorrências da mensagem B.
