@@ -101,3 +101,14 @@ Recontagem de 499.178 seções/IDs BWEB distintos do 2º turno. No principal, no
 
 - [Portal MR — recorrência nacional](https://adilmarchagas-lab.github.io/auditoria-eleicoes-2026/mr/#recorrencia-mr)
 - [Relatório técnico (37 páginas)](reproducao-mr-v1/recorrencia-r1/OIE_V7_18N19_RELATORIO_RECORRENCIA_MR_R1.pdf) · [acervo, tabelas por UF e reprodução](reproducao-mr-v1/recorrencia-r1/README.md).
+
+## Consolidação pública V7 R3 — 31/12/2026
+
+**Fechamento técnico com ressalvas · Homologação integral: NÃO.**
+
+- [Índice e dados da edição R3](relatorios-consolidados-r3/README.md)
+- [Relatório consolidado nacional — PDF](relatorios-consolidados-r3/OIE_V7_R3_RELATORIO_CONSOLIDADO_PUBLICO.pdf)
+- [Mesários multisseção — relatório atualizado](relatorios-consolidados-r3/OIE_V7_R3_03_MESARIOS_MULTISSECAO.pdf)
+- [Quesitos técnicos ao TSE e TREs](relatorios-consolidados-r3/OIE_V7_R3_06_QUESITOS.pdf)
+
+A edição preserva as fontes e os fechamentos anteriores. Coincidências textuais e divergências de leitura não constituem prova de fraude, duplicidade de votos ou presença simultânea.

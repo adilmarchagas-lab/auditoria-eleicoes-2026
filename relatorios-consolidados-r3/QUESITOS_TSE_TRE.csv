@@ -1,0 +1,16 @@
+﻿id;frente;achado;quesito_documento;destinatario;prioridade;fonte
+Q01;Certificação;54 DER / 98 ocorrências;Política vigente, exceção, emissão, instalação, âncora, revogação e verificador de produção.;TSE;Prioritária;S1/S2
+Q02;Certificação;"120 auxiliares; 784 D2";Disponibilizar fontes históricas restantes ou esclarecer sua indisponibilidade.;TSE;Documental;S2
+Q03;MR;"1.623.356 A/B no principal; 99,53% com 2+";Dicionário de A/B, condições de disparo, severidade, versões, recuperação e contexto temporal.;TSE;Prioritária;S3–S5
+Q04;MR;"8 diferenças textuais; 106 mensagens; 7 ressalvas 2T";"Explicar discrepâncias LOG/comparecimento, continuidade/histórico; BA1/BA2 versões e hashes.";TSE/TREs;Documental;S3/S4
+Q05;MR;"286 seriais comuns; 504.662 união lógica";"Especificação do serial, unicidade, persistência, inventário físico e custódia; distinguir PRE/POS.";TSE/TREs;Prioritária;S2/S12
+Q06;GEDAI;"36 seriais; 10.045 registros sem vínculo localizado";Fornecer logs completos, versões, atas, extratos, associação estação/conta/mídia/seção e regra da lacuna.;TSE/TREs;Prioritária;S5/S11
+Q07;Códigos 9390/70;"42 replays / triplos; 29 mesma hora";Esclarecer código, aplicativo, fase, impacto, cronologia e relação com A/B.;TSE;Documental;S6
+Q08;Mesários multisseção;"12.477 identificadores-turno; 13.212 pares";"Semântica do identificador/registro; atas, designações e substituições; revisar pares entre localidades.";TSE/TREs;Prioritária;S7/S8
+Q09;M10.20;"42.256 QA; 27.286 ajuste F5";"Definir unidade literal de registro e multiplicidade de IDs; explicar fluxos, fases e contadores.";TSE;Documental;S9
+Q10;M10.20;968 H excessivo, 6 V deficitário;"Explicar habilitações únicas, suspensões, comparecimento e aptos temporários; registros de casos priorizados.";TSE/TREs;Prioritária;S9
+Q11;M10.20;CE1, MA2, RR1, RR2;"Inventários diários originais ou justificativa; preservar as referências complementares.";TSE/TREs;Documental;S9
+Q12;M10.20;1 escopo adicional pendente, MT;"Fonte tabular oficial da consulta plebiscitária em Cotriguaçu; versão, hash e confronto BU/RDV.";TRE-MT/TSE;Documental;S9
+Q13;Terminal;"4.563 seções; 19 VOTA ressalvadas";"Definição LCD/LED/BEEP; associação de assinante e equipamento; documentos dos 19 fluxos.";TSE/TREs;Prioritária;S10
+Q14;Históricos;"ES: 304 V no fragmento comum; BA: lacuna de próprio contexto";Atas e registros de recuperação, contingência, associação dos históricos e cadeia de custódia.;TRE-ES/TRE-BA/TSE;Prioritária;S9/S10/S13
+Q15;Preservação;67 linhas no controle R9;"Preservar fontes, manifestos, logs e arquivos de resultado; resposta individualizada, sem dados pessoais publicamente.";TSE/TREs;Prioritária;S14

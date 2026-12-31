@@ -1,0 +1,382 @@
+{
+  "versao": "V7 R3",
+  "data": "2026-12-31",
+  "homologacao_integral": false,
+  "escopo": "consolidacao de produtos; não nova leitura nacional",
+  "multissecao": {
+    "identificadores_turno": 12477,
+    "referencias_distintas": 12175,
+    "ambos_turnos": 302,
+    "participacoes_identificador_secao": 25274,
+    "recontagem_portal": {
+      "source_blob": "c55509b51ccc98bffe294f8805959dc53bfdad06",
+      "turns": {
+        "1": {
+          "lines": 6338,
+          "pairs": 7937,
+          "sections": 11390,
+          "scope": {
+            "MESMO_MUNICIPIO": 7897,
+            "UFS_DISTINTAS": 13,
+            "MUNICIPIOS_MESMA_UF": 26,
+            "BRASIL_EXTERIOR": 1
+          },
+          "zones": {
+            "MESMA_CIDADE_E_ZONA": 7889,
+            "LOCALIDADES_DISTINTAS": 40,
+            "MESMA_CIDADE_ZONAS_DISTINTAS": 8
+          },
+          "distance_groups": 39,
+          "distance_max": 2451.65
+        },
+        "2": {
+          "lines": 3594,
+          "pairs": 5275,
+          "sections": 6384,
+          "scope": {
+            "MESMO_MUNICIPIO": 5248,
+            "MUNICIPIOS_MESMA_UF": 20,
+            "UFS_DISTINTAS": 7
+          },
+          "zones": {
+            "MESMA_CIDADE_E_ZONA": 5245,
+            "MESMA_CIDADE_ZONAS_DISTINTAS": 3,
+            "LOCALIDADES_DISTINTAS": 27
+          },
+          "distance_groups": 25,
+          "distance_max": 3372.58
+        }
+      },
+      "uf": {
+        "AC": {
+          "logs1": 2270,
+          "logs2": 2270,
+          "mentions1": 2270,
+          "mentions2": 2270,
+          "part1": 39,
+          "part2": 27,
+          "pairs1": 39,
+          "pairs2": 27
+        },
+        "AL": {
+          "logs1": 7101,
+          "logs2": 7101,
+          "mentions1": 7101,
+          "mentions2": 7101,
+          "part1": 183,
+          "part2": 103,
+          "pairs1": 186,
+          "pairs2": 103
+        },
+        "AM": {
+          "logs1": 8157,
+          "logs2": 8157,
+          "mentions1": 8154,
+          "mentions2": 8157,
+          "part1": 176,
+          "part2": 129,
+          "pairs1": 182,
+          "pairs2": 138
+        },
+        "AP": {
+          "logs1": 1914,
+          "logs2": 1914,
+          "mentions1": 1914,
+          "mentions2": 1914,
+          "part1": 100,
+          "part2": 49,
+          "pairs1": 100,
+          "pairs2": 49
+        },
+        "BA": {
+          "logs1": 35476,
+          "logs2": 35476,
+          "mentions1": 35475,
+          "mentions2": 35475,
+          "part1": 616,
+          "part2": 458,
+          "pairs1": 622,
+          "pairs2": 465
+        },
+        "CE": {
+          "logs1": 23765,
+          "logs2": 23765,
+          "mentions1": 23765,
+          "mentions2": 23764,
+          "part1": 441,
+          "part2": 260,
+          "pairs1": 441,
+          "pairs2": 280
+        },
+        "DF": {
+          "logs1": 6969,
+          "logs2": 6969,
+          "mentions1": 6969,
+          "mentions2": 6969,
+          "part1": 169,
+          "part2": 89,
+          "pairs1": 215,
+          "pairs2": 109
+        },
+        "ES": {
+          "logs1": 9844,
+          "logs2": 9844,
+          "mentions1": 9843,
+          "mentions2": 9844,
+          "part1": 173,
+          "part2": 140,
+          "pairs1": 177,
+          "pairs2": 150
+        },
+        "GO": {
+          "logs1": 15686,
+          "logs2": 15686,
+          "mentions1": 15686,
+          "mentions2": 15686,
+          "part1": 203,
+          "part2": 125,
+          "pairs1": 203,
+          "pairs2": 133
+        },
+        "MA": {
+          "logs1": 18093,
+          "logs2": 18093,
+          "mentions1": 18091,
+          "mentions2": 18092,
+          "part1": 316,
+          "part2": 278,
+          "pairs1": 320,
+          "pairs2": 300
+        },
+        "MG": {
+          "logs1": 52060,
+          "logs2": 52062,
+          "mentions1": 52060,
+          "mentions2": 52061,
+          "part1": 537,
+          "part2": 530,
+          "pairs1": 584,
+          "pairs2": 563
+        },
+        "MS": {
+          "logs1": 7106,
+          "logs2": 7106,
+          "mentions1": 7105,
+          "mentions2": 7106,
+          "part1": 58,
+          "part2": 28,
+          "pairs1": 58,
+          "pairs2": 28
+        },
+        "MT": {
+          "logs1": 8287,
+          "logs2": 8287,
+          "mentions1": 8287,
+          "mentions2": 8287,
+          "part1": 150,
+          "part2": 144,
+          "pairs1": 164,
+          "pairs2": 155
+        },
+        "PA": {
+          "logs1": 20827,
+          "logs2": 20827,
+          "mentions1": 20824,
+          "mentions2": 20826,
+          "part1": 262,
+          "part2": 173,
+          "pairs1": 266,
+          "pairs2": 183
+        },
+        "PB": {
+          "logs1": 10712,
+          "logs2": 10712,
+          "mentions1": 10712,
+          "mentions2": 10712,
+          "part1": 101,
+          "part2": 45,
+          "pairs1": 109,
+          "pairs2": 47
+        },
+        "PE": {
+          "logs1": 21418,
+          "logs2": 21418,
+          "mentions1": 21416,
+          "mentions2": 21418,
+          "part1": 286,
+          "part2": 358,
+          "pairs1": 337,
+          "pairs2": 387
+        },
+        "PI": {
+          "logs1": 10225,
+          "logs2": 10225,
+          "mentions1": 10225,
+          "mentions2": 10225,
+          "part1": 138,
+          "part2": 135,
+          "pairs1": 138,
+          "pairs2": 135
+        },
+        "PR": {
+          "logs1": 27142,
+          "logs2": 27142,
+          "mentions1": 27142,
+          "mentions2": 27142,
+          "part1": 743,
+          "part2": 361,
+          "pairs1": 847,
+          "pairs2": 387
+        },
+        "RJ": {
+          "logs1": 37675,
+          "logs2": 37675,
+          "mentions1": 37675,
+          "mentions2": 37675,
+          "part1": 494,
+          "part2": 314,
+          "pairs1": 512,
+          "pairs2": 328
+        },
+        "RN": {
+          "logs1": 8115,
+          "logs2": 8115,
+          "mentions1": 8115,
+          "mentions2": 8115,
+          "part1": 117,
+          "part2": 69,
+          "pairs1": 119,
+          "pairs2": 77
+        },
+        "RO": {
+          "logs1": 4698,
+          "logs2": 4698,
+          "mentions1": 4698,
+          "mentions2": 4698,
+          "part1": 25,
+          "part2": 21,
+          "pairs1": 26,
+          "pairs2": 21
+        },
+        "RR": {
+          "logs1": 1519,
+          "logs2": 1519,
+          "mentions1": 1519,
+          "mentions2": 1518,
+          "part1": 11,
+          "part2": 9,
+          "pairs1": 11,
+          "pairs2": 9
+        },
+        "RS": {
+          "logs1": 27547,
+          "logs2": 27547,
+          "mentions1": 27541,
+          "mentions2": 27546,
+          "part1": 278,
+          "part2": 145,
+          "pairs1": 316,
+          "pairs2": 161
+        },
+        "SC": {
+          "logs1": 17326,
+          "logs2": 17326,
+          "mentions1": 17326,
+          "mentions2": 17326,
+          "part1": 221,
+          "part2": 90,
+          "pairs1": 233,
+          "pairs2": 94
+        },
+        "SE": {
+          "logs1": 5923,
+          "logs2": 5923,
+          "mentions1": 5923,
+          "mentions2": 5923,
+          "part1": 118,
+          "part2": 33,
+          "pairs1": 118,
+          "pairs2": 39
+        },
+        "SP": {
+          "logs1": 103656,
+          "logs2": 103656,
+          "mentions1": 103654,
+          "mentions2": 103656,
+          "part1": 1486,
+          "part2": 812,
+          "pairs1": 1556,
+          "pairs2": 852
+        },
+        "TO": {
+          "logs1": 4384,
+          "logs2": 4384,
+          "mentions1": 4384,
+          "mentions2": 4384,
+          "part1": 38,
+          "part2": 24,
+          "pairs1": 38,
+          "pairs2": 24
+        },
+        "ZZ": {
+          "logs1": 1281,
+          "logs2": 1281,
+          "mentions1": 1281,
+          "mentions2": 1281,
+          "part1": 34,
+          "part2": 34,
+          "pairs1": 34,
+          "pairs2": 38
+        }
+      }
+    }
+  },
+  "M10_20": {
+    "secoes_VOTA": 998354,
+    "QA": 42256,
+    "contextuais": 5235,
+    "prioritarios": 974,
+    "excesso_H_secoes": 968,
+    "delta_H_textual": 1703,
+    "deficit_V_secoes": 6,
+    "delta_V_textual": -68,
+    "presidente_conferem": 5235,
+    "escopo_adicional_conferem": 5234,
+    "pendencia_escopo_adicional": 1
+  },
+  "terminal": {
+    "SA_sem_LOGD_separadas": 60,
+    "VOTA_elegiveis": 998335,
+    "VOTA_inventario": 998354,
+    "VOTA_ressalvas_documentais": 19,
+    "classes_R14": {
+      "V_ID_BWEB_IGUAL_COMPARECIMENTO_SEM_VOTA_ASSINANTE": 15,
+      "V_ID_BWEB_IGUAL_COM_OUTROS_FLUXOS": 1,
+      "V_TOTAL_IGUAL_ID_BWEB_DIFERE": 3
+    },
+    "fila_recuperada": 2283,
+    "indicador_principal_mensagens": 5835,
+    "indicador_principal_secoes_turno": 4563,
+    "lotes_reconciliados": 56,
+    "marcadores_R15": {
+      "MENCAO_CONTINGENCIA_NAO_CLASSIFICADA": 54,
+      "PREFIXO_DETECTADA_MV_URNA_CONTINGENCIA": 20,
+      "PREFIXO_IDENTIFICADA_URNA_CONTINGENCIA": 20,
+      "PREFIXO_URNA_DE_CONTINGENCIA": 2
+    },
+    "mencoes": 54,
+    "pendencias_leitura_fila": 0,
+    "prefixos_especificos": 42,
+    "provas_membros": 4566,
+    "registros_literais_fragmento": 304,
+    "replays_R14_R15": 19,
+    "secoes_turno_inventario": 998414,
+    "total_marcadores": 96
+  },
+  "controle_protocolos": {
+    "total": 67,
+    "com_comprovante_historico": 15,
+    "minutas": 52,
+    "novos_protocolos": 0
+  }
+}

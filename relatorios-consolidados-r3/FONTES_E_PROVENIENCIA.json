@@ -1,0 +1,114 @@
+[
+  {
+    "id": "S1",
+    "descricao": "V7 edição pública R1/R2; complemento 18K–18L.5 (17/12); README e nota técnica",
+    "url_publica": "https://github.com/adilmarchagas-lab/auditoria-eleicoes-2026/tree/main/reproducao-v1",
+    "arquivo": "V7_R2_nota.pdf",
+    "digest": "b8a3ee44a77899b9282bcf8099d4ade3c2ae751ffe47d9cbd7ffb2dca3060f27",
+    "nota": "Nota local; edição pública anterior mantida."
+  },
+  {
+    "id": "S2",
+    "descricao": "V7 matriz de fechamento R2 (28/12), incluindo inventário lógico nacional MR",
+    "url_publica": "",
+    "arquivo": "OIE_V7_MATRIZ_FECHAMENTO_E_RESSALVAS_R2.json",
+    "digest": "9e6b1c16481afb766f61bbcf96afa3984d0d7493216588fc0210121da09c96c8",
+    "nota": "A posição do terminal foi atualizada por S10; não publicar matriz interna."
+  },
+  {
+    "id": "S3",
+    "descricao": "18N.7 R2, 18N.15 e 18N.19; portal e acervo público MR",
+    "url_publica": "https://github.com/adilmarchagas-lab/auditoria-eleicoes-2026/tree/main/reproducao-mr-v1",
+    "arquivo": "18N7.pdf",
+    "digest": "ab91216d089807cfc9d1692fe7327405c052329b4e523dcaad4b873a19ca8ccf",
+    "nota": "Relatório nacional 18N.7 confrontado; acervo público tem versões próprias."
+  },
+  {
+    "id": "S4",
+    "descricao": "18N.19 recorrência (23/12)",
+    "url_publica": "https://github.com/adilmarchagas-lab/auditoria-eleicoes-2026/tree/main/reproducao-mr-v1/recorrencia-r1",
+    "arquivo": "18N19.pdf",
+    "digest": "bb89555b25e1c1c402cd5a5a77a2e6ee41594a817361a84af3d0276f83f73d5f",
+    "nota": "Recorrência por equipamento principal associado ao BWEB."
+  },
+  {
+    "id": "S5",
+    "descricao": "18N.21 R1.2.1 (26/12); identificadores e geração",
+    "url_publica": "",
+    "arquivo": "18N21.pdf",
+    "digest": "ea54c6f254d34911aad47db5442d1ee975667b26e5c931ce57e7afea8c6457b2",
+    "nota": "Fechamento documental, sem releitura de todos os brutos nesta edição."
+  },
+  {
+    "id": "S6",
+    "descricao": "18N.20 R3/R4/R5 e união de 86 casos com M10",
+    "url_publica": "",
+    "arquivo": "OIE_FECHAMENTO_CONFERENCIA_M10_R26B_R12_V7_18N20_R5_R1.json",
+    "digest": "7e707bd92f5c10fdfee13be39e50a740f08c0bd7028a5091731beefdbbf6045f",
+    "nota": "Conferência dos vetores persistidos."
+  },
+  {
+    "id": "S7",
+    "descricao": "Relatório nacional M10 V1.5, 11/12, pp. 1, 3–13 e 118–120",
+    "url_publica": "",
+    "arquivo": "M10_RELATORIO_NACIONAL_V1_5_PADRAO_V7.pdf",
+    "digest": "60386d7687bd346238e71e0d4c8d0f06dc0c94e9f899a9cd3697db9b39b0983f",
+    "nota": "Texto consultado via Drive; digest informado pelo Drive, não calculado localmente."
+  },
+  {
+    "id": "S8",
+    "descricao": "Portal M10.21 V1.2, revisão da base agregada (commit de 30/12)",
+    "url_publica": "https://github.com/adilmarchagas-lab/auditoria-eleicoes-2026/blob/6fbcabf3321c96587e5be25ef3c3cd1bd9e9dfad/mesarios/index.html",
+    "arquivo": "index.html",
+    "digest": "c55509b51ccc98bffe294f8805959dc53bfdad06",
+    "nota": "Git blob SHA-1, não SHA-256. Recontagem direta da estrutura pública records."
+  },
+  {
+    "id": "S9",
+    "descricao": "M10.20 termo e matriz R2.9 E (29/12)",
+    "url_publica": "",
+    "arquivo": "OIE_M10_20_MATRIZ_FECHAMENTO_E_RESSALVAS_R1.json",
+    "digest": "c7270642c5ff8c98418b25a721561d0c13b45fac92f887234960e203dc36b541",
+    "nota": "Matriz e resultados R2.4/R2.5/R2.8/R2.9 lidos; sem publicar arquivos restritos."
+  },
+  {
+    "id": "S10",
+    "descricao": "V7 18M.2 R1.6 (31/12), pacote consolidado",
+    "url_publica": "",
+    "arquivo": "OIE_18M2_R16_FECHAMENTO_TECNICO_COM_RESSALVAS.zip",
+    "digest": "5dbdca2cec4c7f3e7c1bacb3c1abdf105f34501654ffb682cab909333499118c",
+    "nota": "R1.2–R1.5 verificados na R1.6; recorte atualizado."
+  },
+  {
+    "id": "S11",
+    "descricao": "Relatório híbrido GEDAI/MR R2 (30/12), pp. 2–12",
+    "url_publica": "",
+    "arquivo": "OIE_Relatorio_Hibrido_GEDAI_MR_2026_R2.pdf",
+    "digest": "",
+    "nota": "Documento recebido e recontagem de anexos no estudo anterior; leitura do relatório; não nova varredura GEDAI."
+  },
+  {
+    "id": "S12",
+    "descricao": "Relatório I e MR × votação presidencial R1 (29/12)",
+    "url_publica": "https://github.com/adilmarchagas-lab/auditoria-eleicoes-2026/tree/main/reproducao-mr-v1/identificadores-votacao-r1",
+    "arquivo": "OIE_Relatorio_MR_Identificadores_Votacao_Dois_Turnos_R1.pdf",
+    "digest": "",
+    "nota": "Relatório público e texto conferido."
+  },
+  {
+    "id": "S13",
+    "descricao": "Estudo fornecido: Urnas em seções diferentes, 29/12, pp. 1–8",
+    "url_publica": "",
+    "arquivo": "Urnas_em_secoes_diferentes_2026.pdf",
+    "digest": "",
+    "nota": "Material de terceiro; leitura do método e síntese. Comparação localizada com S9/S10."
+  },
+  {
+    "id": "S14",
+    "descricao": "Controle integrado R9 de 31/12",
+    "url_publica": "",
+    "arquivo": "OIE_CONTROLE_INTEGRADO_MR_MESARIOS_R9.csv",
+    "digest": "ee5bdd80d9d8a4af4702cfdc5c49e50a359b85fb7b99ac6947a327043116282a",
+    "nota": "Somente totais de status são públicos; sem números de protocolo, links privados ou comprovantes."
+  }
+]
