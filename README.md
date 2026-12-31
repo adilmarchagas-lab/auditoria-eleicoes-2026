@@ -106,7 +106,7 @@ Recontagem de 499.178 seções/IDs BWEB distintos do 2º turno. No principal, no
 
 **Fechamento técnico com ressalvas · Homologação integral: NÃO.**
 
-- [Índice e dados da edição R3](relatorios-consolidados-r3/README.md)
+- [Página HTML da edição R3](https://adilmarchagas-lab.github.io/auditoria-eleicoes-2026/relatorios-consolidados-r3/) · [Índice e dados no GitHub](relatorios-consolidados-r3/README.md)
 - [Relatório consolidado nacional — PDF](relatorios-consolidados-r3/OIE_V7_R3_RELATORIO_CONSOLIDADO_PUBLICO.pdf)
 - [Mesários multisseção — relatório atualizado](relatorios-consolidados-r3/OIE_V7_R3_03_MESARIOS_MULTISSECAO.pdf)
 - [Quesitos técnicos ao TSE e TREs](relatorios-consolidados-r3/OIE_V7_R3_06_QUESITOS.pdf)
